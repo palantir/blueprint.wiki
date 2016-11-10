@@ -35,15 +35,3 @@ gulp karma-blueprint-components
 ```
 
 Alternatively, `gulp karma-unit-<project-name>` runs tests in Chrome where you can debug them more easily.
-
-### Developer priorities
-
-1. Fix the build if you broke it.
-1. Have lunch/dinner.
-1. Fix P0 issues.
-1. Leave the office.
-1. Review others' pull requests.
-1. Update an existing pull request based on the code reviewer's feedback.
-1. Fix P1 issues.
-1. Fix issues blocking others (in case they aren't already P1).
-1. Write new code (ERs, FRs, tasks).
