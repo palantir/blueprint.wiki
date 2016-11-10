@@ -1,6 +1,6 @@
 ## Development workflow
 
-1. Follow [`README.md`](https://github.palantir.build/elements/blueprint/blob/develop/README.md) instructions for setting up the dev environment.
+1. Follow [`README.md`](https://github.com/palantir/blueprint/blob/master/README.md) instructions for setting up the dev environment.
 1. Create a local feature branch off the latest `develop` and switch to it.
   - Use the naming scheme `<initials>/<short-kebab-case-description>` (example: `gg/hot-buttons`). This reduces potential conflicts and signifies a responsible party for the branch so that it can be deleted when stale.
   - If starting a collaborative or long-lived feature branch, use the naming scheme `feature/<short-description>`.
