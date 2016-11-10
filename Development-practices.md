@@ -27,7 +27,7 @@
 
 ## Running unit tests
 
-`gulp karma` runs all the unit tests in PhantomJS. You may run a specific sub-project's tests via:
+`gulp karma` runs all the unit tests in [Phantom](http://phantomjs.org/). You may run a specific sub-project's tests via:
 
 ```
 gulp karma-blueprint-components
