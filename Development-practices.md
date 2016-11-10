@@ -10,7 +10,7 @@
 1. Write code.
   - The dev server will hot-swap CSS changes.
   - If you edit KSS markup or TypeScript code, you will need to refresh the page.
-  - Follow our [Coding Guidelines](https://github.com/palantir/blueprint/wiki/Coding-guidelines).
+  - Follow our [coding guidelines](https://github.com/palantir/blueprint/wiki/Coding-guidelines).
 1. Watch the `gulp` console output for compilation & linting errors; fix them.
 1. Write unit tests for your change.
 1. Commit your code with a descriptive message.
