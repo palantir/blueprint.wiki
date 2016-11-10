@@ -20,7 +20,7 @@
   * Our most frequently used features (by a longshot, in order) are variables, mixins and nesting.
   * We've run into a number of issues with placeholders, most significantly when circumventing the `PlaceholderInExtend` scss-lint rule. We're trying to reduce usage of placeholders in general because they can be difficult to reason about.
 
-#### CSS selectors
+### CSS selectors
 
 _Which selectors are OK? Which are too slow? Which cause problems in the long run?_
 
@@ -85,10 +85,10 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
   * Callback-based refs are strongly typed. See [this blog post](https://medium.com/@basarat/strongly-typed-refs-for-react-typescript-9a07419f807#.3tfo38r3m)
   * Enforced by the [tslint-react](https://github.com/palantir/tslint-react) rule `jsx-no-string-ref`.
 
-### Browser compatibility tips
+## Browser compatibility tips
 
 * Avoid `someDomElement.children` and instead use `someDomElement.childNodes`. [SVG elements in IE don't have a `children` property](http://stackoverflow.com/q/22498045/3124288), so trying to access it will cause a runtime error.
 
-### References & further reading
+## References & further reading
 
 * [Swift API Design Guidelines](https://swift.org/documentation/api-design-guidelines/)
