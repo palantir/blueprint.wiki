@@ -21,8 +21,8 @@
 1. Get approval from the Blueprint team.
   - When addressing feedback, push additional commits with just the revisions. Be descriptive in your commit messages: prefer "fix style nits" to "address CR feedback" every day because the former provides context at a glance.
   - Each successful build will trigger a comment on the PR with a link to the compiled artifacts on Circle. This notification is usually enough to signal reviewers that there are new changes.
-1. Squash & Merge
-  - We use [GitHub's Squash & Merge feature](https://github.com/blog/2141-squash-your-commits) to maintain clean history on `develop`. It's great.
+1. Squash & merge.
+  - We use [GitHub's squash & merge feature](https://github.com/blog/2141-squash-your-commits) to maintain clean history on `develop`. It's great.
   - If you're not a core contributor, please let a team member merge your PR.
 
 ## Running unit tests
@@ -30,7 +30,6 @@
 `gulp karma` runs all the unit tests in PhantomJS. You may run a specific sub-project's tests via:
 
 ```
-gulp karma-blueprint-angular
 gulp karma-blueprint-components
 ...
 ```
@@ -39,12 +38,12 @@ Alternatively, `gulp karma-unit-<project-name>` runs tests in Chrome where you c
 
 ### Developer priorities
 
-1. fix the build if you broke it
-1. have lunch/dinner
-1. fix P0 issues
-1. leave the office
-1. review others' pull requests
-1. update an existing pull request based on the code reviewer's feedback
-1. fix P1 issues
-1. fix issues blocking others (in case they aren't already P1)
-1. write new code (ERs, FRs, tasks)
+1. Fix the build if you broke it.
+1. Have lunch/dinner.
+1. Fix P0 issues.
+1. Leave the office.
+1. Review others' pull requests.
+1. Update an existing pull request based on the code reviewer's feedback.
+1. Fix P1 issues.
+1. Fix issues blocking others (in case they aren't already P1).
+1. Write new code (ERs, FRs, tasks).
