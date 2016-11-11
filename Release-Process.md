@@ -24,11 +24,13 @@ _Note: releases are coordinated by the team. This page exists to protect our san
     git commit -a -m "Prepare Release v[1.0.0]"
     ```
 
-## Review the Relesae PR
+## Review the Release PR
 
 1. Create a PR on GitHub. Write the release notes in the description.
+1. This PR _must_ change the contents of the `docs/` folder, or it will fail. This folder should contain the latest documentation site which will be available at http://blueprintjs.com/docs.
 1. Perform regression pass on the release artifacts.
 1. Merge the release PR!
+1. At this point, the site has been updated since it uses the contents of the `docs/` folder.
 
 ## Publish to NPM
 
