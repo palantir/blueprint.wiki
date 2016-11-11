@@ -1,0 +1,39 @@
+_Note: releases are coordinated by the team. This page exists to protect our sanity._
+
+## Prepare the Release Commit
+
+1. Ensure all relevant PRs have merged to `master`.
+1. Create release branch based off latest `master`.
+
+   ```
+   git checkout master
+   git pull
+   git checkout -b release/[1.0.0]
+   ```
+
+1. Run the `prepRelease` script to interactively bump package versions and build the documentation site.
+
+   ```
+   ./scripts/prepRelease.sh
+   ```
+
+1. Update the root `package.json` version accordingly (lerna doesn't handle that one).
+1. Review and commit the changes.
+   
+    ```
+    git commit -a -m "Prepare Release v[1.0.0]"
+    ```
+
+## Review the Relesae PR
+
+1. Create a PR on GitHub. Write the release notes in the description.
+1. Perform regression pass on the release artifacts.
+1. Merge the release PR!
+
+## Publish to NPM
+
+1. Draft a new release on GitHub. Use the release notes from the PR description.
+1. The release tag must be in the format `release-*`, such as `release-1.0.0`.
+1. Release target should be the `master` branch.
+1. Release title should be `v[1.0.0]`.
+1. Publish the release! CircleCI will automatically publish the appropriate packages to NPM.
