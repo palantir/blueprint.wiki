@@ -8,7 +8,11 @@ No, you can consume Blueprint with plain old JavaScript. Of course, you'll get a
 
 ![image](https://cloud.githubusercontent.com/assets/723999/20248759/bdbae87c-a9b8-11e6-8008-8f88a60d23cd.png)
 
-### 3. What about inline styles&mdash;those are all the rage these days, right?
+### 3. Can I use Blueprint with another UI view library like Angular, Vue.js, etc?
+
+Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [Components Usage docs](http://blueprintjs.com/docs/#components.usage.vanilla) for more information.
+
+### 4. What about inline styles&mdash;those are all the rage these days, right?
 
 We decided to ship Blueprint with a traditional global CSS stylesheet for a few reasons:
 
