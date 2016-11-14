@@ -17,6 +17,6 @@ We decided to ship Blueprint with a traditional global CSS stylesheet for a few 
 
 Additional notes:
 
-- This doesn't prevent you from using inline styles for _your own_ application built on top of Blueprint.
+- This approach doesn't prevent you from using inline styles for _your own_ application built on top of Blueprint.
 - We've generally been able to circumvent CSS collision issues with proper namespacing.
 - That said, we are considering something like [CSS Modules](https://github.com/css-modules/css-modules) for future major versions of Blueprint.
