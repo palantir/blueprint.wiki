@@ -1,6 +1,6 @@
 _Note: releases are coordinated by the team. This page exists to protect our sanity._
 
-## Prepare the Release Commit
+## Prepare the release commit
 
 1. Ensure all relevant PRs have merged to `master`.
 1. Create release branch based off latest `master`.
@@ -24,7 +24,7 @@ _Note: releases are coordinated by the team. This page exists to protect our san
     git commit -a -m "Prepare Release v[1.0.0]"
     ```
 
-## Review the Release PR
+## Review the release PR
 
 1. Create a PR on GitHub. Write the release notes in the description.
 1. This PR _must_ change the contents of the `docs/` folder, or it will fail. This folder should contain the latest documentation site which will be available at http://blueprintjs.com/docs.
