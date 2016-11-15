@@ -4,7 +4,7 @@ Blueprint was designed from the ground up for desktop applications. It has not b
 
 ### 2. Do I need to write TypeScript to consume Blueprint?
 
-No, you can consume Blueprint with plain old JavaScript. Of course, you'll get a better development experience if you _do_ use TypeScript&mdash;autocompletion, in-editor props validation & docs, the works!
+No, you can consume Blueprint with plain old JavaScript and/or CSS. Of course, you'll get a better development experience if you _do_ use TypeScript&mdash;autocompletion, in-editor props validation & docs, the works!
 
 ![image](https://cloud.githubusercontent.com/assets/723999/20248759/bdbae87c-a9b8-11e6-8008-8f88a60d23cd.png)
 
