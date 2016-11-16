@@ -24,3 +24,7 @@ Additional notes:
 - This approach doesn't prevent you from using inline styles for _your own_ application built on top of Blueprint.
 - We've generally been able to circumvent CSS collision issues with proper namespacing.
 - That said, we are considering something like [CSS Modules](https://github.com/css-modules/css-modules) for future major versions of Blueprint.
+
+#### 5. Does Blueprint support server-side rendering?
+
+Not yet, but we're interested in supporting this. Follow this issue: https://github.com/palantir/blueprint/issues/131
