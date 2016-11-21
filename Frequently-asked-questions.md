@@ -28,3 +28,8 @@ Additional notes:
 #### 5. Does Blueprint support server-side rendering?
 
 Not yet, but we're interested in supporting this. Follow this issue: https://github.com/palantir/blueprint/issues/131
+
+#### 6. How do I disable / minimize CSS transitions on components?
+
+- __Popover__: check out [minimal popovers](http://blueprintjs.com/docs/#components.popover.js.minimal) with the `popoverClassName="pt-minimal"`
+- __Dialog__: TODO
