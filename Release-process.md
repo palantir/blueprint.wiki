@@ -21,7 +21,7 @@ _Note: releases are coordinated by the team. This page exists to protect our san
 1. Review and commit the changes.
    
     ```
-    git commit -a -m "Prepare Release v[1.0.0]"
+    git commit -a -m "Prepare release v[1.0.0]"
     ```
 
 ## Review the release PR
