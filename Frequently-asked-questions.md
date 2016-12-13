@@ -27,7 +27,9 @@ Additional notes:
 
 ### 5. Does Blueprint support server-side rendering?
 
-Not yet, but we're interested in supporting this. Follow issue [#131](https://github.com/palantir/blueprint/issues/131).
+Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0.
+
+~~Not yet, but we're interested in supporting this. Follow issue [#131](https://github.com/palantir/blueprint/issues/131).~~
 
 ### 6. How do I disable / minimize CSS transitions on components?
 
