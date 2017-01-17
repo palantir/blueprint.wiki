@@ -35,7 +35,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 
 * Prefer explicit, static language constructs over implicit, dynamic ones. This makes the code base easier to approach for newcomers. Generally follow the advice of *JavaScript: The Good Parts*. 
 * Avoid implicit type coercion, particularly when testing existence.
-    ```ts
+    ```tsx
     // bad
     if (x) { ... }
     // good
