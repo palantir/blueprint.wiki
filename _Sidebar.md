@@ -1,6 +1,7 @@
 ### General
 
-
+- [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
+- [Release process](https://github.com/palantir/blueprint/wiki/Release-process)
 
 ### Development
 
