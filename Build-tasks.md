@@ -38,7 +38,7 @@ TODO
 #### `gulp/typescript.js`
 
 - Compiles and lints TypeScript code.
-- Bundles CommonJS modules into a browser-ready global package & its associated typings (via [global-typings-bundler](https://github.com/palantir/global-typings-bundler)).
+- Bundles CommonJS modules into a browser-ready global package and its associated typings (via [global-typings-bundler](https://github.com/palantir/global-typings-bundler)).
 
 #### `gulp/webpack.js`
 
