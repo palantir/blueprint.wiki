@@ -1,6 +1,7 @@
 ## Custom KSS processing
 
 [KSS](https://github.com/kneath/kss) is used to parse KSS blocks in Sass files and extract raw documentation data, which then goes through some custom processing. Each section is processed like so:
+
 1. Description is rendered as Markdown.
   - Code blocks are parsed using [Highlights](https://github.com/atom/highlights)
   - The default language for code blocks is TSX.
