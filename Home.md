@@ -1,1 +1,1 @@
-Welcome to the blueprint wiki!
+Welcome to the Blueprint wiki!
