@@ -35,12 +35,13 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 
 * Prefer explicit, static language constructs over implicit, dynamic ones. This makes the code base easier to approach for newcomers. Generally follow the advice of *JavaScript: The Good Parts*. 
 * Avoid implicit type coercion, particularly when testing existence.
-    ```tsx
+    ```ts
     // bad
     if (x) { ... }
     // good
     if (x != null) { ... }
     ```
+
 * Leverage the type system to push as many possible programming errors as possible from *runtime* to *compile time*. TypeScript is not strongly-typed (rather, it is a gradually typed language with very high interoperability with regular JavaScript), so you can't go all the way with this. You will still have to rely on good unit test coverage to verify your code.
     * Use the `--noImplicitAny` compiler option.
     * Should go without saying, but try to avoid casting to `any`.
@@ -69,6 +70,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
       }
     }
     ```
+
 * Use the `@PureRender` decorator to improve performance of components.
 * Use callback-based refs on components instead of string-based refs.
   * React is deprecating string-based refs soon.
