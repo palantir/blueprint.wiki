@@ -74,7 +74,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 * Use the `@PureRender` decorator to improve performance of components.
 * Use callback-based refs on components instead of string-based refs.
   * React is deprecating string-based refs soon.
-  * Callback-based refs are strongly typed. See [this blog post](https://medium.com/@basarat/strongly-typed-refs-for-react-typescript-9a07419f807#.3tfo38r3m)
+  * Callback-based refs are strongly typed. See [this blog post](https://medium.com/@basarat/strongly-typed-refs-for-react-typescript-9a07419f807).
   * Enforced by the [tslint-react](https://github.com/palantir/tslint-react) rule `jsx-no-string-ref`.
 
 ## Browser compatibility tips
