@@ -26,7 +26,7 @@ TODO
 
 #### `gulp/karma.js`
 
-- Configures tests to run in Phantom and Chrome via the Karma test runner.
+- Configures tests to run in [Phantom](http://phantomjs.org/) and Chrome via the Karma test runner.
 - Reports code coverage info to `coveralls.palantir.build`.
 
 #### `gulp/sass.js`
