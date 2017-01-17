@@ -3,20 +3,20 @@
 * **Code comments** should attempt to explain _why_ a change was made, instead of _what_ the change is. Let the code speak for itself.
 * **Commit messages** should be descriptive and useful to anyone at any point in time. Avoid "respond to comments" which only makes sense in the immediate context of the PR, prefer "style fixes + better naming" which is accurate and helpful.
 * Don't be afraid to split a change into multiple commits (or even multiple PRs) if it promotes readability and would ease the review burden.
-* **TODOs** should generally not appear in committed code. If that is completely unavoidable then create a Github issue to track resolving the TODO. If it is a hack, use HACKHACK instead (for easier searchability).
+* **TODO**s should generally not appear in committed code. If that is completely unavoidable then create a GitHub issue to track resolving the TODO. If it is a hack, use HACKHACK instead (for easier searchability).
 
 ## Sass
 
-* All class names begin with `pt-`. This is our simple trick for avoiding naming collisions, and it's worked perfectly.
+* All class names begin with `pt-`. This is a simple trick for avoiding naming collisions.
 * Source files should be named as `_snake-case.scss`. Note the leading underscore; this is a Sass convention to denote a partial file that will be imported by another file. Each project has one non-underscore-prefixed "root" file.
 * Sass variables should be named according to the following pattern: `$[theme]-[component]-[property]-[variant]`.
-  * `[theme]` is typically `dark` or omåitted.
+  * `[theme]` is typically `dark` or omitted.
   * `[component]` is the name of component to which the variable applies, such as `button` or `input-group`.
   * `[property]` is the CSS property the variable should be used for and a hint to the type of the variable, such as `height` or `background-color`.
   * `[variant]` is a modifier such as `large` or `hover` where the variable needs a different value. if a variable exists with a `-variant` then one without a variant should exist as well (for instance, `$pt-font-size` and `$pt-font-size-large`).
 * We rely _heavily_ on [stylelint](http://stylelint.io) to ensure consistent formatting across our stylesheets.
-* We use a slightly modified version of [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) for property ordering with tweaks made to better suit the `box-sizing: border-box` model. See the full configuration in our external [stylelint-config-palantir](https://github.com/palantir/stylelint-config-palantir) repo.
-* "Public" variables exposed in `variables.{scss,less}` (via the "sass-variables" gulp task) should have the `pt-` prefix, while local variables should not.
+* We use a slightly modified version of [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) for property ordering with tweaks made to better suit the `box-sizing: border-box` model. See the full configuration in the [stylelint-config-palantir](https://github.com/palantir/stylelint-config-palantir) repo.
+* "Public" variables exposed in `variables.scss` (via the "sass-variables" gulp task) should have the `pt-` prefix, while local variables should not.
 * Prefer limited usage of Sass's language features. Stick closer to regular CSS. Many Sass features are overly expressive and complicate the language, making it difficult to debug code architecture or performance issues.
   * Our most frequently used features (by a longshot, in order) are variables, mixins and nesting.
   * We've run into a number of issues with placeholders, most significantly when circumventing the `PlaceholderInExtend` scss-lint rule. As a result we try to use mixins instead of placeholders.
@@ -48,7 +48,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 * Having private fields signifies the strongest intent of encapsulation, and should be the first modifier to consider when writing a new method or field. It is fine to make them public if they're either used outside the class or if they're _absolutely_ necessary for tests.
 * Public interfaces must have JSDoc comments.
 * Source files should be `camelCased.ts`.
-* Prefer __user-defined type guards__ instead of __explicit type assertions__ (either the `<>` or `as` syntax). While these constructs are similar in strictness, type guards are easier to read. [TSLint rule suggestion here](https://github.com/palantir/tslint/issues/1228).
+* Prefer __user-defined type guards__ instead of __explicit type assertions__ (either the `<>` or `as` syntax). While these constructs are similar in strictness, type guards are easier to read. See the [TSLint rule suggestion](https://github.com/palantir/tslint/issues/1228).
 * Our source files are written as modules in various folders. Exports from these modules are funneled through `index.ts`, which re-exports the public API of a package (for example, see `core/src/index.ts`).
   * __Any entities which are not funneled through this entry point but are `export`ed for usage across modules (sometimes just for testing) should be marked as `/** @internal */` to elide them from the generated typings__.
   * This makes it easy to tell at a glance what is part of the public API and what isn't.
@@ -81,4 +81,4 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 
 ## References & further reading
 
-* [Swift API Design Guidelines](https://swift.org/documentation/api-design-guidelines/)
+* [Swift API design guidelines](https://swift.org/documentation/api-design-guidelines/)
