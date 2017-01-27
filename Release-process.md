@@ -32,6 +32,21 @@ _Note: releases are coordinated by the team. This page exists to protect our san
 1. Merge the release PR!
 1. At this point, the site has been updated since it uses the contents of the `docs/` folder.
 
+## Writing release notes
+
+See other releases for example format. We typically describe changes using the following groups:
+
+1. 🔥 __BREAKING__
+1. __NEW__
+1. __Fixed__
+1. __Changed__
+1. __Deprecated__
+
+A 🌟 is used to indicate release highlights: features or fixes of particular note.
+
+A useful way to determine exactly what happened in a release is to diff the commits with the previous version:
+https://github.com/palantir/blueprint/compare/release-[version]...master
+
 ## Publish to NPM
 
 1. Draft a new release on GitHub. Use the release notes from the PR description.
