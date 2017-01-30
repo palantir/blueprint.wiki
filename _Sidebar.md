@@ -17,7 +17,3 @@
 ### Release
 
 - [Release process](https://github.com/palantir/blueprint/wiki/Release-process)
-
-# Design
-
-- [Blueprint Kit](https://github.com/palantir/blueprint/wiki/Blueprint-Kit)
