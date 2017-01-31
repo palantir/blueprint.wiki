@@ -4,7 +4,7 @@
 
 Install the plugin for your editor of choice. Our [`.editorconfig`](https://github.palantir.build/elements/blueprint/blob/develop/.editorconfig) file should kick in once you do.
 
-### Visual Studio Code
+### 🌟  Visual Studio Code
 
 [VS Code](https://code.visualstudio.com/) is Microsoft's latest entrant in its grand old Visual Studio line. It's free, mostly open-source, and Electron-based (like Atom, only much faster). It supports a huge library of extensions and developing your own is easy and well-documented.
 
