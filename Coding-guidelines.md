@@ -14,7 +14,7 @@
   * `[component]` is the name of component to which the variable applies, such as `button` or `input-group`.
   * `[property]` is the CSS property the variable should be used for and a hint to the type of the variable, such as `height` or `background-color`.
   * `[variant]` is a modifier such as `large` or `hover` where the variable needs a different value. if a variable exists with a `-variant` then one without a variant should exist as well (for instance, `$pt-font-size` and `$pt-font-size-large`).
-* We rely _heavily_ on [stylelint](http://stylelint.io) to ensure consistent formatting across our stylesheets.
+* We rely _heavily_ on [Stylelint](http://stylelint.io) to ensure consistent formatting across our stylesheets.
 * We use a slightly modified version of [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) for property ordering with tweaks made to better suit the `box-sizing: border-box` model. See the full configuration in the [stylelint-config-palantir](https://github.com/palantir/stylelint-config-palantir) repo.
 * "Public" variables exposed in `variables.scss` (via the "sass-variables" gulp task) should have the `pt-` prefix, while local variables should not.
 * Prefer limited usage of Sass's language features. Stick closer to regular CSS. Many Sass features are overly expressive and complicate the language, making it difficult to debug code architecture or performance issues.
