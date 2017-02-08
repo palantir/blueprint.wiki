@@ -12,7 +12,7 @@
 
 ### Tooling
 
-- [Build tasks](https://github.com/palantir/blueprint/wiki/Build-tasks)
+- [Gulp build tasks](https://github.com/palantir/blueprint/wiki/Gulp-build-tasks)
 - [KSS documentation](https://github.com/palantir/blueprint/wiki/KSS-documentation)
 
 ### Release
