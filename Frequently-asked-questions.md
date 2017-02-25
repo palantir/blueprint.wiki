@@ -12,18 +12,18 @@ No, you can consume Blueprint with plain old JavaScript and/or CSS. Of course, y
 
 Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [Components Usage docs](http://blueprintjs.com/docs/#components.usage.vanilla) for more information.
 
-### 4. What about inline styles&mdash;those are all the rage these days, right?
+### 4. What about inline styles?
 
-We decided to ship Blueprint with a traditional global CSS stylesheet for a few reasons:
+Blueprint ships with a traditional global CSS stylesheet for a few reasons:
 
-- Tooling for inline styles is still pretty nascent, while Sass and Stylelint are wonderful tools we love using.
-- Regular CSS is easier to for consumers override and theme&mdash;this is especially important when authoring a _library_ instead of an _application_. We have some use cases where we want to allow consumers to do this _after_ build time, which is nearly impossible to do with inline styles that are applied in an application's JS bundle.
+- In 2016, tooling for inline styles was pretty nascent, while Sass and Stylelint are wonderful tools we love using.
+- Regular CSS is easier for consumers override and theme&mdash;this is especially important when authoring a _library_ instead of an _application_. We have some use cases where we want to allow consumers to do this _after_ build time, which is cumbersome to do with inline styles that are applied in an application's JS bundle.
 
 Additional notes:
 
 - This approach doesn't prevent you from using inline styles for _your own_ application built on top of Blueprint.
 - We've generally been able to circumvent CSS collision issues with proper namespacing.
-- That said, we are considering something like [CSS Modules](https://github.com/css-modules/css-modules) for future major versions of Blueprint. There are also other approaches we might consider as per the discussion in [#248](https://github.com/palantir/blueprint/issues/248).
+- That said, we are considering something like [CSS Modules](https://github.com/css-modules/css-modules) for future major versions of Blueprint. There are also other approaches we might consider as per the discussion in [#248](https://github.com/palantir/blueprint/issues/248), but it's not a high priority at the moment.
 
 ### 5. Does Blueprint support server-side rendering?
 
