@@ -49,7 +49,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 * Having private fields signifies the strongest intent of encapsulation, and should be the first modifier to consider when writing a new method or field. It is fine to make them public if they're either used outside the class or if they're _absolutely_ necessary for tests.
 * Public interfaces must have JSDoc comments.
 * Source files should be `camelCased.ts`.
-* Prefer __user-defined type guards__ instead of __explicit type assertions__ (either the `<>` or `as` syntax). While these constructs are similar in strictness, type guards are easier to read. See the [TSLint rule suggestion](https://github.com/palantir/tslint/issues/1228).
+* Prefer __user-defined type guards__ instead of __explicit type assertions__ (e.g. `someValue as SomeType`). While these constructs are similar in strictness, type guards are easier to read. See the [TSLint rule suggestion](https://github.com/palantir/tslint/issues/1228).
 * Our source files are written as modules in various folders. Exports from these modules are funneled through `index.ts`, which re-exports the public API of a package (for example, see `core/src/index.ts`).
   * __Any entities which are not funneled through this entry point but are `export`ed for usage across modules (sometimes just for testing) should be marked as `/** @internal */` to elide them from the generated typings__.
   * This makes it easy to tell at a glance what is part of the public API and what isn't.
@@ -57,7 +57,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 ## React
 
 * Leverage the type system to check your JSX as much as possible. Prefer defining stricter props interfaces over runtime validation of props. Do not use React's built-in runtime type checking mechanism of `propTypes` — it is redundant in TypeScript.
-* Bind component class methods upon declaration, not in the `render()` method. The latter approach is less performant and results in greater garbage collection than is necessary.
+* Bind component class methods upon declaration, not in the `render()` method. Using dynamically-bound handlers is less performant because (in the absence of any performance tuning) it will cause the React reconciler to trigger more re-renders.
     ```tsx
     class Button {
       public render() {
@@ -71,7 +71,8 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
     }
     ```
 
-* Use the `@PureRender` decorator to improve performance of components.
+* In general, use the `@PureRender` decorator to improve performance of components, especially for leaf nodes in the virtual DOM.
+  * This will switch to `React.PureComponent` in v2 ([#144](https://github.com/palantir/blueprint/issues/144))
 * Use callback-based refs on components instead of string-based refs.
   * React is deprecating string-based refs soon.
   * Callback-based refs are strongly typed. See [this blog post](https://medium.com/@basarat/strongly-typed-refs-for-react-typescript-9a07419f807).
