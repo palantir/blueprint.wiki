@@ -42,8 +42,7 @@ See other releases for example format. We typically describe changes using the f
 
 A 🌟 is used to indicate release highlights: features or fixes of particular note.
 
-A useful way to determine exactly what happened in a release is to diff the commits with the previous version:
-https://github.com/palantir/blueprint/compare/release-[version]...master
+A useful way to determine exactly what happened in a release is to [diff the commits with the previous version](https://github.com/palantir/blueprint/compare/release-1.10.0...release-1.11.0) or use the relevant [milestone](https://github.com/palantir/blueprint/milestones).
 
 ## Publish to NPM
 
