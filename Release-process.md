@@ -1,5 +1,3 @@
-_Note: releases are coordinated by the team. This page exists to protect our sanity._
-
 ## Prepare the release commit
 
 1. Ensure all relevant PRs have merged to `master`.
