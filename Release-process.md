@@ -48,7 +48,7 @@ A useful way to determine exactly what happened in a release is to [diff the com
 ## Publish to NPM
 
 1. Draft a new release on GitHub. Use the release notes from the PR description.
-1. The release tag must be in the format `release-*`, such as `release-1.0.0`.
+1. The release tag must be in the format `release-[version number]`, such as `release-1.0.0`.
 1. Release target should be the `master` branch.
 1. Release title should be `v[version number]`, such as `v1.0.0`.
 1. Publish the release! CircleCI will automatically publish the appropriate packages to NPM.
