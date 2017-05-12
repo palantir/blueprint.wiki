@@ -1,7 +1,7 @@
 ## Prepare the release commit
 
 1. Ensure all relevant PRs have merged to `master`.
-1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three number are required).
+1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
 
    ```
    git checkout master
