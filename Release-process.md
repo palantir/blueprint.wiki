@@ -1,12 +1,12 @@
 ## Prepare the release commit
 
 1. Ensure all relevant PRs have merged to `master`.
-1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `v[major].[minor].[patch]` (all three number are required).
+1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three number are required).
 
    ```
    git checkout master
    git pull
-   git checkout -b release/[version number]
+   git checkout -b release/v[version number]
    ```
 
 1. Run the `prepRelease` script to interactively bump package versions and build the documentation site. Only bump packages that have changed!
