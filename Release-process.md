@@ -1,25 +1,26 @@
 ## Prepare the release commit
 
 1. Ensure all relevant PRs have merged to `master`.
-1. Create release branch based off latest `master`.
+1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `v[major].[minor].[patch]` (all three number are required).
 
    ```
    git checkout master
    git pull
-   git checkout -b release/[1.0.0]
+   git checkout -b release/[version number]
    ```
 
-1. Run the `prepRelease` script to interactively bump package versions and build the documentation site.
+1. Run the `prepRelease` script to interactively bump package versions and build the documentation site. Only bump packages that have changed!
 
    ```
    ./scripts/prepRelease.sh
    ```
 
-1. Update the root `package.json` version accordingly (lerna doesn't handle that one).
+1. Manually audit the dependencies between packages. This is an important step as not all packages need to depend on the latest version of the core package.
+1. Update the root `package.json` version accordingly (Lerna doesn't handle that one).
 1. Review and commit the changes.
    
     ```
-    git commit -a -m "Prepare release v[1.0.0]"
+    git commit -a -m "Prepare release v[version number]"
     ```
 
 ## Review the release PR
@@ -49,5 +50,5 @@ A useful way to determine exactly what happened in a release is to [diff the com
 1. Draft a new release on GitHub. Use the release notes from the PR description.
 1. The release tag must be in the format `release-*`, such as `release-1.0.0`.
 1. Release target should be the `master` branch.
-1. Release title should be `v[1.0.0]`.
+1. Release title should be `v[version number]`, such as `v1.0.0`.
 1. Publish the release! CircleCI will automatically publish the appropriate packages to NPM.
