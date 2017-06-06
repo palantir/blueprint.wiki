@@ -7,7 +7,7 @@ The easiest way to understand the aliases is to [peek at the source](https://git
 - `gulp check` &ndash; Lints all source files.
 - `gulp compile` &ndash; Compiles all source code _except_ docs Webpack.
 - `gulp docs` &ndash; Generates docs data files (does not compile it).
-- `gulp test` &ndash; Runs all test suites.
+- `gulp test` &ndash; Runs all test suites. You must run `build` first or the `test-dist` tasks will fail.
 
 ## Task groups
 
@@ -26,7 +26,7 @@ Each of the following tasks also provides a `<name>-<package>` subtask for each 
 - `stylelint` &ndash; Lints `.scss` files using Stylelint.
 - `isotest` &ndash; Tests isomorphic (server-side) rendering of React components.
 - `karma` &ndash; Runs unit tests and code coverage in Karma & Phantom.
-- `test-dist` &ndash; Tests presence of declared "main" distribution files.
+- `test-dist` &ndash; Tests presence of declared "main" distribution files created by `gulp build`.
 
 ## Simple tasks
 
