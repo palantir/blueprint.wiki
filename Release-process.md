@@ -6,7 +6,7 @@
    ```
    git checkout master
    git pull
-   git checkout -b release/v[version number]
+   git checkout -b release/[version number]
    ```
 
 1. Run the `prepRelease` script to interactively bump package versions and build the documentation site. Only bump packages that have changed!
