@@ -3,10 +3,10 @@
 [KSS](https://github.com/kneath/kss) is used to parse KSS blocks in Sass files and extract raw documentation data, which then goes through some custom processing. Each section is processed like so:
 
 1. Description is rendered as Markdown.
-  - Code blocks are parsed using [Highlights](https://github.com/atom/highlights).
-  - The default language for code blocks is TSX.
+    - Code blocks are parsed using [Highlights](https://github.com/atom/highlights).
+    - The default language for code blocks is TSX.
 1. Markup is highlighted the same way as code blocks.
-  - This happens at compile time, so the browser receives pre-highlighted HTML code.
+    - This happens at compile time, so the browser receives pre-highlighted HTML code.
 1. Modifiers and parameters are *not* rendered as Markdown, but they are rendered "dangerously" in React so inline HTML is supported.
 1. A number of `@flags` are supported in the description to augment the data object (detailed below)
 
