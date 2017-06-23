@@ -10,24 +10,24 @@ No, you can consume Blueprint with plain old JavaScript and/or CSS. Of course, y
 
 ### 3. Can I use Blueprint with another UI view library like Angular, Vue.js, etc?
 
-Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [Components Usage docs](http://blueprintjs.com/docs/#components.usage.vanilla) for more information.
+Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [Components Usage docs](http://blueprintjs.com/docs/#blueprint.vanilla-js-apis) for more information.
 
-### 4. What about inline styles?
+### 4. What about CSS-in-JS and inline styles?
 
 Blueprint ships with a traditional global CSS stylesheet for a few reasons:
 
-- In 2016, tooling for inline styles was pretty nascent, while Sass and Stylelint are wonderful tools we love using.
-- Regular CSS is easier for consumers override and theme&mdash;this is especially important when authoring a _library_ instead of an _application_. We have some use cases where we want to allow consumers to do this _after_ build time, which is cumbersome to do with inline styles that are applied in an application's JS bundle.
+- Tooling for inline styles is pretty nascent (as of 2016, there is no clear standard for CSS in JS), while Sass and Stylelint are great tools we loved using.
+- Regular CSS is easier for developers to override and theme&mdash;this is especially important when authoring a _library_ instead of an _application_. We have some use cases where we want to allow consumers to do this _after_ build time, which is cumbersome to do with inline styles that are applied in an application's JS bundle.
 
 Additional notes:
 
 - This approach doesn't prevent you from using inline styles for _your own_ application built on top of Blueprint.
-- We've generally been able to circumvent CSS collision issues with proper namespacing.
+- We've generally been able to circumvent CSS class name collision issues with proper namespacing.
 - That said, we are considering something like [CSS Modules](https://github.com/css-modules/css-modules) for future major versions of Blueprint. There are also other approaches we might consider as per the discussion in [#248](https://github.com/palantir/blueprint/issues/248), but it's not a high priority at the moment.
 
 ### 5. Does Blueprint support server-side rendering?
 
-Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0.
+Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0. Please file issues if you notice any regressions in SSR support.
 
 ~~Not yet, but we're interested in supporting this. Follow issue [#131](https://github.com/palantir/blueprint/issues/131).~~
 
