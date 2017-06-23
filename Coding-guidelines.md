@@ -3,11 +3,11 @@
 * **Code comments** should attempt to explain _why_ a change was made, instead of _what_ the change is. Let the code speak for itself.
 * **Commit messages** should be descriptive and useful to anyone at any point in time. Avoid "respond to comments" which only makes sense in the immediate context of the PR, prefer "style fixes + better naming" which is accurate and helpful.
 * Don't be afraid to split a change into multiple commits (or even multiple PRs) if it promotes readability and would ease the review burden.
-* **TODO**s should generally not appear in committed code. If that is completely unavoidable then create a GitHub issue to track resolving the TODO. If it is a hack, use HACKHACK instead (for easier searchability).
+* **TODO**s should generally not appear in committed code. If that is completely unavoidable then create a GitHub issue to track resolving the TODO. If it is a hack with a clear plan for paying down the technical debt in the future, mark it as a `// HACKHACK <with explanation>` instead ("HACKHACK" token used easy searchability).
 
 ## Sass
 
-* All class names begin with `pt-`. This is a simple trick for avoiding naming collisions.
+* All class names begin with `pt-`. This is a simple principle that helps avoid naming collisions.
 * Source files should be named as `_snake-case.scss`. Note the leading underscore; this is a Sass convention to denote a partial file that will be imported by another file. Each project has one non-underscore-prefixed "root" file.
 * Sass variables should be named according to the following pattern: `$[theme]-[component]-[property]-[variant]`.
   * `[theme]` is typically `dark` or omitted.
@@ -18,8 +18,8 @@
 * We use a slightly modified version of [Concentric CSS](http://rhodesmill.org/brandon/2011/concentric-css/) for property ordering with tweaks made to better suit the `box-sizing: border-box` model. See the full configuration in the [stylelint-config-palantir](https://github.com/palantir/stylelint-config-palantir) repo.
 * "Public" variables exposed in `variables.scss` (via the "sass-variables" gulp task) should have the `pt-` prefix, while local variables should not.
 * Prefer limited usage of Sass's language features. Stick closer to regular CSS. Many Sass features are overly expressive and complicate the language, making it difficult to debug code architecture or performance issues.
-  * Our most frequently used features (by a longshot, in order) are variables, mixins and nesting.
-  * We've run into a number of issues with placeholders, most significantly when circumventing the `PlaceholderInExtend` scss-lint rule. As a result we try to use mixins instead of placeholders.
+  * Our most frequently used Sass features are variables, mixins and nesting.
+  * Historically, we've experienced a number of issues with placeholders, most often when circumventing the `PlaceholderInExtend` scss-lint rule. As a result, we prefer using mixins instead of placeholders.
 
 ### CSS selectors
 
@@ -34,7 +34,7 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 ## TypeScript
 
 * Prefer explicit, static language constructs over implicit, dynamic ones. This makes the code base easier to approach for newcomers. Generally follow the advice of *JavaScript: The Good Parts*. 
-* Avoid implicit type coercion, particularly when testing existence.
+* Avoid implicit type coercion, particularly when testing existence. The [strict-boolean-expressions](https://palantir.github.io/tslint/rules/strict-boolean-expressions/) lint rule helps with this.
     ```ts
     // bad
     if (x) { ... }
@@ -57,14 +57,13 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 ## React
 
 * Leverage the type system to check your JSX as much as possible. Prefer defining stricter props interfaces over runtime validation of props. Do not use React's built-in runtime type checking mechanism of `propTypes` — it is redundant in TypeScript.
-* Bind component class methods upon declaration, not in the `render()` method. Using dynamically-bound handlers is less performant because (in the absence of any performance tuning) it will cause the React reconciler to trigger more re-renders.
+* Bind component class methods upon declaration, not in the `render()` method. Using dynamically-bound handlers is less performant because it will cause the React reconciler to trigger more re-renders.
     ```tsx
     class Button {
       public render() {
         return <button onClick={this.handleClick} />;
       }
-    
-      // good
+
       private handleClick = (e: React.SyntheticEvent) => {
         ...
       }
@@ -81,7 +80,3 @@ _Which selectors are OK? Which are too slow? Which cause problems in the long ru
 ## Browser compatibility tips
 
 * Avoid `someDomElement.children` and instead use `someDomElement.childNodes`. [SVG elements in IE don't have a `children` property](http://stackoverflow.com/q/22498045/3124288), so trying to access it will cause a runtime error.
-
-## References & further reading
-
-* [Swift API design guidelines](https://swift.org/documentation/api-design-guidelines/)
