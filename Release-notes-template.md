@@ -1,3 +1,4 @@
+```md
 :fireworks: **Highlights**: 
 
 :book: **Latest docs**: [blueprintjs.com/docs](http://blueprintjs.com/docs)
@@ -42,4 +43,4 @@
 
 
 ## Documentation
-
+```
