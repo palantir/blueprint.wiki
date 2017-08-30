@@ -18,4 +18,4 @@
 ### Release
 
 - [Release process](https://github.com/palantir/blueprint/wiki/Release-process)
-- [Release process](https://github.com/palantir/blueprint/wiki/Release-notes-template)
+- [Release notes template](https://github.com/palantir/blueprint/wiki/Release-notes-template)
