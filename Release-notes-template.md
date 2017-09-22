@@ -8,38 +8,38 @@
 
 ## `@blueprintjs/core 1.XX.0`
 
-### 💎  New features
+### 💎 New features
 - #XXXX `ComponentName` here is a description of what changed (🎩 @[externalContributorName])
 
-### 🐛  Bug fixes
+### 🐛 Bug fixes
 
 
 ## `@blueprintjs/docs 0.XX.0`
 
-### 💎  New features
+### 💎 New features
 
-### 🐛  Bug fixes
+### 🐛 Bug fixes
 
 
 ## `@blueprintjs/datetime 1.XX.0`
 
-### 💎  New features
+### 💎 New features
 
-### 🐛  Bug fixes
+### 🐛 Bug fixes
 
 
 ## `@blueprintjs/table 1.XX.0`
 
-### 💎  New features
+### 💎 New features
 
-### 🐛  Bug fixes
+### 🐛 Bug fixes
 
 
 ## `@blueprintjs/labs 0.XX.0`
 
-### 💎  New features
+### 💎 New features
 
-### 🐛  Bug fixes
+### 🐛 Bug fixes
 
 
 ## Documentation
