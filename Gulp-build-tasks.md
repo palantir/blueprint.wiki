@@ -1,3 +1,7 @@
+## ⚠️ Deprecation notice
+
+Blueprint's build system no longer uses Gulp as of https://github.com/palantir/blueprint/pull/1741. Please use NPM scripts listed in the root `package.json` and in each package's `package.json` for development workflows.
+
 ## Aliases
 
 The easiest way to understand the aliases is to [peek at the source](https://github.com/palantir/blueprint/blob/master/gulp/aliases.js).
