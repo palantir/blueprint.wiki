@@ -4,13 +4,10 @@
 1. Create a local feature branch off the latest `master` and switch to it.
     - Use the naming scheme `<initials>/<short-kebab-case-description>` (example: `gg/hot-buttons`). This reduces potential conflicts and signifies a responsible party for the branch so that it can be deleted when stale.
     - If starting a collaborative or long-lived feature branch, use the naming scheme `feature/<short-description>`.
-1. Run `gulp`.
+1. Run `yarn verify`.
     - Fix any console errors (caused by merge conflicts, broken unit tests, failed linting, etc.) until the server starts successfully.
-1. Go to the local LiveReload server at [localhost:9000/packages/docs/dist/](http://localhost:9000/packages/docs/dist/).
+1. Use the development script relevant to your work (detailed in the README).
 1. Write code.
-    - The dev server will hot-swap CSS changes.
-    - If you edit KSS markup or TypeScript code, you will need to refresh the page.
-    - Follow our [coding guidelines](https://github.com/palantir/blueprint/wiki/Coding-guidelines).
 1. Rely on your editor for real-time feedback by setting up the appropriate linter and compiler plugins.
 1. Write unit tests for your change.
 1. Commit your code with a descriptive message.
@@ -27,7 +24,4 @@
 
 ## Running unit tests
 
-`gulp karma` runs all the unit tests in [Phantom](http://phantomjs.org/). 
-
-You may run a specific sub-project's tests via `gulp karma-<name>`.
-Alternatively, `gulp karma-unit-<name>` runs tests in Chrome (and re-runs them on file changes) where you can debug them more easily.
+`yarn test` runs unit tests in each package.
