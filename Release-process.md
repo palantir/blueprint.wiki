@@ -42,7 +42,7 @@ A useful way to determine exactly what happened in a release is to [diff the com
 
 ## Publish to NPM
 
-1. Run `lerna publish --skip-npm --scope '@blueprintjs/{core,datetime,labs,table}' (or some appropriate subset of the packages).
+1. Run `lerna publish --skip-npm --scope '@blueprintjs/{core,datetime,labs,table}'` (or some appropriate subset of the packages).
 1. Interactively pick version numbers.
 1. Review the commit which Lerna just produced.
   - __Manually audit the dependencies between packages.__ This is an important step as not all packages need to depend on the latest version of the core package. 
