@@ -9,17 +9,18 @@
    git checkout -b release/[version number]
    ```
 
+1. Compile the monorepo with `yarn compile-libs`.
 1. Run the `prepRelease` script to interactively bump package versions and build the documentation site. Only bump packages that have changed!
 
    ```
-   ./scripts/prepRelease.sh
+   ./scripts/prep-release
    ```
 
 1. __Manually audit the dependencies between packages.__ This is an important step as not all packages need to depend on the latest version of the core package. 
     - ⚠️  Lerna updates package dependency versions, so you'll need to revert those changes (unless `datetime` does actually require the latest version of `core`, for instance).
 1. Update the root `package.json` version accordingly (Lerna doesn't handle that one).
 1. Review and commit the changes.
-   
+
     ```
     git commit -a -m "Prepare release v[version number]"
     ```
