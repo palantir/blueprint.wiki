@@ -10,7 +10,7 @@
    ```
 
 1. Compile the monorepo with `yarn compile-libs`.
-1. Compile the publishable distributions with `yarn dist`.
+1. Compile the publishable distributions and copy over artifacts to the gh-pages folder with `yarn dist`.
 1. Update the root `package.json` version (match core's version, or bump a patch version if core wasn't changed).
 1. Review and commit the changes.
 
