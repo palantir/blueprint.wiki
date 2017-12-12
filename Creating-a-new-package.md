@@ -83,10 +83,14 @@ Now we'll setup the `src/` folder.
 
 Now that the package itself is setup, there's just a few steps to get it working within the entire Blueprint monorepo.
 
-Firstly, `lerna` will automatically pick up `loremipsum` as a package and run commands on it by virtue of it being inside `/packages`/. You'll now want to add a `dev` command for it in the top-level `/package.json` file:
+You'll want to add a few things to the top-level `/package.json` file:
 ```diff
   "scripts": {
-+   "dev:loremipusm": "lerna run dev --parallel --scope '@blueprintjs/{core,loremipsum}'",
+// add a dev task for your package (include other blueprint dependencies within the scope)
++    "dev:loremipusm": "lerna run dev --parallel --scope '@blueprintjs/{core,loremipsum}'",
+-    "dist:libs": "lerna run dist --parallel --scope '@blueprintjs/{core,datetime,docs,labs,table}'",
+// add your package to the dist:libs task
++    "dist:libs": "lerna run dist --parallel --scope '@blueprintjs/{core,datetime,docs,labs,loremipusm,table}'",
   }
 ```
 
