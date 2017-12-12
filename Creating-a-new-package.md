@@ -73,9 +73,9 @@ Now we'll setup the `src/` folder.
     ```
 
 ## test/
-The only things you really have to do here are:
 1. Create a `test/tsconfig.json` file (you can copy/paste the `datetime` one).
 2. Have an `index.ts` file that imports or otherwise runs all your tests.
+3. Copy/paste `test/isotest.js` from `datetime`. You can usually just use it as is (replacing the DateTime package name). This is to hook up blueprint's isomorphic testing framework to ensure your package components can render from the server-side.
 
 # blueprint-wide setup
 
