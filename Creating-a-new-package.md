@@ -45,21 +45,41 @@ Copy/paste the `webpack.config.js` from `datetime` and change things accordingly
 
 ## src/
 Now we'll setup the `src/` folder.
-1. Copy/paste the `tsconfig.json`, `tsconfig.cjs.json`, and `index.md` from `datetime`. Modify the `index.md` to suit the new package.
+1. Copy/paste the `tsconfig.json`, `tsconfig.cjs.json` from `datetime`. 
 2. Write your main package export in `src/index.ts`.
 3. Write your main styles in `src/blueprint-loremipsum.scss`.
+4. Add an `index.md` file (copy from `datetime`). Modify the `index.md` to suit the new package. Our docs files conform to [Documentalist](https://palantir.github.io/documentalist/).
+5. Add a link to your docs page in `/packages/docs-app/src/_nav.md`:
+    ```diff
+    # this will look for loremipsum/src/index.md
+    +@page loremipsum
+    ```
 
-💁 Confirm that things are hooked up by running `yarn lerna run compile --scope '@blueprintjs/loremipsum'` in the top-level folder.
+## Updating the docs application
+1. Add examples in /packages/docs-app/src/examples (e.g. creating a `loremipsum-examples` directory).
+2. Add `@blueprintjs/loremipsum` as a dependency in `/packages/docs-app/package.json`.
+3. run `yarn` from the top-level folder to link `loremipsum` to `docs-app`.
+4. Update `/packages/docs-app/src/tags/reactExamples.ts` to include your examples:
+    ```diff
+     import * as LabsExamples from "../examples/labs-examples";
+    +import * as LoremIpsumExamples from "../examples/loremipsum-examples";
+     import * as TableExamples from "../examples/table-examples";
 
+    ...
+
+     addPackageExamples("labs", LabsExamples as any);
+    +addPackageExamples("loremipsum", LoremIpsumExamples as any);
+     addPackageExamples("table", TableExamples as any);
+    ```
 
 ## test/
 The only things you really have to do here are:
 1. Create a `test/tsconfig.json` file (you can copy/paste the `datetime` one).
 2. Have an `index.ts` file that imports or otherwise runs all your tests.
 
-💁 Confirm that things are hooked up by running `yarn lerna run test --scope '@blueprintjs/loremipsum'` in the top-level folder.
-
 # blueprint-wide setup
+
+💁 Confirm that things are hooked up by running `yarn verify` from the top-level folder.
 
 Now that the package itself is setup, there's just a few steps to get it working within the entire Blueprint monorepo.
 
