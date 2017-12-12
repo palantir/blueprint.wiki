@@ -56,8 +56,13 @@ Now we'll setup the `src/` folder.
     ```
 
 ## Updating the docs application
-1. Add examples in /packages/docs-app/src/examples (e.g. creating a `loremipsum-examples` directory).
+1. Create a `loremipsum-examples` directory in `/packages/docs-app/src/examples`, and add example usage components.
 2. Add `@blueprintjs/loremipsum` as a dependency in `/packages/docs-app/package.json`.
+    ```diff
+       "dependencies": {
+    +    "@blueprintjs/loremipsum": "^1.0.0",
+       }
+    ```
 3. run `yarn` from the top-level folder to link `loremipsum` to `docs-app`.
 4. Update `/packages/docs-app/src/tags/reactExamples.ts` to include your examples:
     ```diff
@@ -70,6 +75,10 @@ Now we'll setup the `src/` folder.
      addPackageExamples("labs", LabsExamples as any);
     +addPackageExamples("loremipsum", LoremIpsumExamples as any);
      addPackageExamples("table", TableExamples as any);
+    ```
+5. Import the styles in `docs-app/src/index.scss`:
+    ```diff
+    +@import "~@blueprintjs/select/dist/blueprint-select.css";
     ```
 
 ## test/
