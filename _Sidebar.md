@@ -9,6 +9,7 @@
 - [Coding guidelines](https://github.com/palantir/blueprint/wiki/Coding-guidelines)
 - [Development practices](https://github.com/palantir/blueprint/wiki/Development-practices)
 - [Editor integration](https://github.com/palantir/blueprint/wiki/Editor-integration)
+- [Creating a new package](https://github.com/palantir/blueprint/wiki/Creating-a-new-package)
 
 ### Tooling
 
