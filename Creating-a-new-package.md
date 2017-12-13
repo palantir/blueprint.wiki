@@ -1,10 +1,10 @@
-This document describes how to create and publish a new Blueprint package to npm (e.g. @blueprintjs/core, @blueprintjs/table, etc).
+This document describes how to create and publish a new Blueprint package to NPM (e.g. `@blueprintjs/core`, `@blueprintjs/table`, etc).
 
 To start, create a new directory in `/packages/`, e.g. `/packages/loremipsum`.
 
 # Package setup
 
-Copy the following files from the `datetime` package into the loremipsum package, leaving them untouched:
+Copy the following files from the `datetime` package into the `loremipsum` package, leaving them untouched:
 * `.npmignore`
 * `LICENSE`
 * `karma.conf.js`
@@ -18,12 +18,12 @@ Copy/paste the `package.json` from the `datetime` package and change things acco
 * `"unpkg"` - `dist/loremipsum.bundle.js`.
 * `"keywords"` - keep at least `"palantir"` and `"blueprint"`, and add other relevant keywords.
 * `"dependencies"` - make sure to add `"@blueprintjs/core"` as a dependency to `loremipsum` - this gives us access to core features. keep/delete other packages as needed (quick note - `"tslib"` is an easy win that emits smaller bundles; best to leave it in).
-* `"peerDependencies"` - delete this since core (which is a dependency) specifies the relevant peer deps.
+* `"peerDependencies"` - delete this since core (which is a dependency) specifies the relevant peer dependencies.
 
 ## README.md
-Add a `README.md` to document the responsibilities of that package - you can probably copy/paste from `table` or `datetime` and modify accordingly.
+Add a `README.md` to document the responsibilities of that package—you can probably copy/paste from `table` or `datetime` and modify accordingly.
 
-Be aware that the npmjs.com listing uses the README in its UI - for example: https://www.npmjs.com/package/@blueprintjs/table.
+Be aware that the npmjs.com listing uses the README in its UI—for example: https://www.npmjs.com/package/@blueprintjs/table.
 
 ## webpack.config.js
 Copy/paste the `webpack.config.js` from `datetime` and change things accordingly:
@@ -44,6 +44,7 @@ Copy/paste the `webpack.config.js` from `datetime` and change things accordingly
     ```
 
 ## src/
+
 Now we'll setup the `src/` folder.
 1. Copy/paste the `tsconfig.json`, `tsconfig.cjs.json` from `datetime`. 
 2. Write your main package export in `src/index.ts`.
@@ -63,7 +64,7 @@ Now we'll setup the `src/` folder.
     +    "@blueprintjs/loremipsum": "^1.0.0",
        }
     ```
-3. run `yarn` from the top-level folder to link `loremipsum` to `docs-app`.
+3. Run `yarn` from the top-level folder to link `loremipsum` to `docs-app`.
 4. Update `/packages/docs-app/src/tags/reactExamples.ts` to include your examples:
     ```diff
      import * as LabsExamples from "../examples/labs-examples";
@@ -84,9 +85,9 @@ Now we'll setup the `src/` folder.
 ## test/
 1. Create a `test/tsconfig.json` file (you can copy/paste the `datetime` one).
 2. Have an `index.ts` file that imports or otherwise runs all your tests.
-3. Copy/paste `test/isotest.js` from `datetime`. You can usually just use it as is (replacing the DateTime package name). This is to hook up blueprint's isomorphic testing framework to ensure your package components can render from the server-side.
+3. Copy/paste `test/isotest.js` from `datetime`. You can usually just use it as is (replacing the `datetime` package name). This is to hook up Blueprint's isomorphic testing framework to ensure your package components can render from the server-side.
 
-# blueprint-wide setup
+# Blueprint-wide setup
 
 💁 Confirm that things are hooked up by running `yarn verify` from the top-level folder.
 
@@ -103,7 +104,7 @@ You'll want to add a few things to the top-level `/package.json` file:
   }
 ```
 
-## publishing your new package from CircleCI
+## Publishing your new package from CircleCI
 
 Lastly you'll want to modify the CircleCI build script to a) run the package's tests and b) publish the new package. Open up `/.circleci/config.yml` and make the following changes:
 ```diff
