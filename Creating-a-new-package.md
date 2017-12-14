@@ -7,7 +7,6 @@ To start, create a new directory in `/packages/`, e.g. `/packages/loremipsum`.
 Copy the following files from the `datetime` package into the `loremipsum` package, leaving them untouched:
 * `.npmignore`
 * `LICENSE`
-* `karma.conf.js`
 
 ## package.json
 Copy/paste the `package.json` from the `datetime` package and change things accordingly:
@@ -27,21 +26,31 @@ Be aware that the npmjs.com listing uses the README in its UI—for example: htt
 
 ## webpack.config.js
 Copy/paste the `webpack.config.js` from `datetime` and change things accordingly:
+```diff
+    entry: {
+-        core: ...
++        loremipsum: ...
+    },
+    ...,
+    output: {
+-       library: ["Blueprint", "Core"],
++       library: ["Blueprint", "Loremipsum"],
+    }
+```
 
-1. Replace
-    ```diff
-        entry: {
-    -        core: ...
-    +        loremipsum: ...
-        }
-    ```
-2. Replace
-    ```diff
-        output: {
-    -       library: ["Blueprint", "Core"],
-    +       library: ["Blueprint", "Loremipsum"],
-        }
-    ```
+## karma.conf.js
+Copy/paste the `karma.config.js` from `datetime` and change things accordingly:
+```diff
+         webpack: Object.assign({}, baseConfig.webpack, {
+             entry: {
+-                datetime: [
++                loremipsum: [
+                     ...,
+-                    path.resolve(__dirname, "dist/blueprint-datetime.css"),
++                    path.resolve(__dirname, "dist/blueprint-loremipsum.css"),
+                 ],
+             },
+```
 
 ## src/
 
