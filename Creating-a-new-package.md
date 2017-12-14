@@ -50,13 +50,13 @@ Now we'll setup the `src/` folder.
 2. Write your main package export in `src/index.ts`.
 3. Write your main styles in `src/blueprint-loremipsum.scss`.
 4. Add an `index.md` file (copy from `datetime`). Modify the `index.md` to suit the new package. Our docs files conform to [Documentalist](https://palantir.github.io/documentalist/).
-5. Add a link to your docs page in `/packages/docs-app/src/_nav.md`:
+
+## Updating the docs application
+1. Add a link to your docs page in `/packages/docs-app/src/_nav.md`:
     ```diff
     # this will look for loremipsum/src/index.md
     +@page loremipsum
     ```
-
-## Updating the docs application
 1. Create a `loremipsum-examples` directory in `/packages/docs-app/src/examples`, and add example usage components.
 2. Add `@blueprintjs/loremipsum` as a dependency in `/packages/docs-app/package.json`.
     ```diff
