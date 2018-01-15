@@ -21,10 +21,9 @@
 ## Review the release PR
 
 1. Create a PR on GitHub. Write the release notes in the description.
-1. This PR _must_ change the contents of the `docs/` folder, or it will fail. This folder should contain the latest documentation site which will be available at http://blueprintjs.com/docs.
-1. Perform regression pass on the release artifacts.
-1. Merge the release PR!
-1. At this point, the site has been updated since it uses the contents of the `docs/` folder.
+1. Perform regression pass on the release preview artifacts.
+1. Merge the release PR.
+1. With the latest docs built locally (`yarn dist`), run `yarn deploy` to push changes to the live site hosted from the `master` branch.
 
 ## Writing release notes
 
