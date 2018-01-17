@@ -1,7 +1,7 @@
 ## Prepare the release commit
 
-1. Ensure all relevant PRs have merged to `master`.
-1. Create release branch based off latest `master`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
+1. Ensure all relevant PRs have merged to `develop`.
+1. Create release branch based off latest `develop`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
 
    ```
    git checkout master
@@ -9,7 +9,7 @@
    git checkout -b release/[version number]
    ```
 
-1. Compile the monorepo with `yarn compile-libs`.
+1. Compile the monorepo with `yarn compile`.
 1. Compile the publishable distributions and copy over artifacts to the (git-ignored) `docs/` folder with `yarn dist`.
 1. Update the root `package.json` version (match core's version, or bump a patch version if core wasn't changed).
 1. Review and commit the changes.
@@ -23,7 +23,18 @@
 1. Create a PR on GitHub. Write the release notes in the description.
 1. Perform regression pass on the release preview artifacts.
 1. Merge the release PR.
-1. With the latest docs built locally (`yarn dist`), run `yarn deploy` to push changes to the live site hosted from the `master` branch.
+1. With the latest docs built locally (`yarn dist`), run `yarn deploy` to push changes to the live site hosted on the `master` branch.
+
+## Making a 1.x release
+
+The main branch of this repository contains 2.x code. Making a 1.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
+
+- Build the 1.x docs with `yarn dist` on `release/1.x`.
+  - Make sure you have the right `node_modules` and have run `yarn clean` at the root to avoid picking up any 2.x built assets).
+- Copy the git-ignored `docs/docs/` (__note the nested folder path!__) folder outside the repo.
+- Switch to `develop`, start a new branch.
+- Paste the contents of the folder you just copied into `docs-static/docs/v1/`. __Replace all existing contents__ of the folder (there will be old files with md5-hashed names that are now dead code).
+- Make a PR against `develop` with the changes to the static assets you just made.
 
 ## Writing release notes
 
