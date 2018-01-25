@@ -29,7 +29,7 @@
 1. Interactively pick version numbers.
 1. Review the commit which Lerna just produced.
     - If there are blocking issues, you should delete the commit (`reset HEAD^`) and delete any tags that were created.
-1. Push to master with tags: `git push origin master --follow-tags`.
+1. Push to `develop` with tags: `git push develop --follow-tags`.
 1. Attach release notes to the new tags which were produced in the Github UI.
 
 ## Update documentation site
