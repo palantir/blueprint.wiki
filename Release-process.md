@@ -4,15 +4,13 @@
 1. Create release branch based off latest `develop`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
 
    ```
-   git checkout master
+   git checkout develop
    git pull
    git checkout -b release/[version number]
    ```
 
-1. Compile the monorepo with `yarn compile`.
-1. Compile the publishable distributions and copy over artifacts to the (git-ignored) `docs/` folder with `yarn dist`.
 1. Update the root `package.json` version (match core's version, or bump a patch version if core wasn't changed).
-1. Review and commit the changes.
+1. Commit the changes and create a PR.
 
     ```
     git commit -a -m "Prepare release v[version number]"
@@ -20,10 +18,25 @@
 
 ## Review the release PR
 
-1. Create a PR on GitHub. Write the release notes in the description.
-1. Perform regression pass on the release preview artifacts.
+1. After creating the PR, write release notes in the PR description.
+1. Perform a regression pass on the release preview artifacts.
 1. Merge the release PR.
-1. With the latest docs built locally (`yarn dist`), run `yarn deploy` to push changes to the live site hosted on the `master` branch.
+1. On `develop`, run `lerna 
+
+## Publish to NPM
+
+1. Run `lerna publish --skip-npm --scope '@blueprintjs/{core,datetime,labs,table}'` (or some appropriate subset of the packages).
+1. Interactively pick version numbers.
+1. Review the commit which Lerna just produced.
+    - If there are blocking issues, you should delete the commit (`reset HEAD^`) and delete any tags that were created.
+1. Push to master with tags: `git push origin master --follow-tags`.
+1. Attach release notes to the new tags which were produced in the Github UI.
+
+## Update documentation site
+
+1. After publishing to NPM, run `yarn compile` and `yarn dist` on `develop`.
+1. Run a local web server from the root of the `docs/` folder and do a quick spot check to make sure the static assets got built correctly with the updated release versions.
+1. Run `yarn deploy` to push changes to the live site hosted on the `master` branch.
 
 ## Making a 1.x release
 
@@ -49,13 +62,3 @@ See other releases for example format. We typically describe changes using the f
 A 🌟 is used to indicate release highlights: features or fixes of particular note.
 
 A useful way to determine exactly what happened in a release is to [diff the commits with the previous version](https://github.com/palantir/blueprint/compare/release-1.10.0...release-1.11.0) or use the relevant [milestone](https://github.com/palantir/blueprint/milestones).
-
-## Publish to NPM
-
-1. Run `lerna publish --skip-npm --scope '@blueprintjs/{core,datetime,labs,table}'` (or some appropriate subset of the packages).
-1. Interactively pick version numbers.
-1. Review the commit which Lerna just produced.
-    - __Manually audit the dependencies between packages.__ This is an important step as not all packages need to depend on the latest version of the core package. 
-    - ⚠️  Lerna updates transitive package dependencies, so you'll need to revert those changes (unless `datetime` does actually require the latest version of `core`, for instance).
-1. Push to master with tags: `git push origin master --follow-tags`.
-1. Attach release notes to the new tags which were produced in the Github UI.
