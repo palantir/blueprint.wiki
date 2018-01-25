@@ -21,7 +21,6 @@
 1. After creating the PR, write release notes in the PR description.
 1. Perform a regression pass on the release preview artifacts.
 1. Merge the release PR.
-1. On `develop`, run `lerna 
 
 ## Publish to NPM
 
