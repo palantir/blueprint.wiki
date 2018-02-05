@@ -96,4 +96,6 @@ Breaking changes are highlighted with icons:
 ## Migration Path
 
 - Use the provided migration script to refactor Sass, JS, and TS code automatically to address some of the API breaks.
-- If you are using labs components, upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
+- If you are using labs components:
+  - First upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
+  - Then refactor your `@blueprintjs/labs` imports statements to import from `@blueprintjs/core` or `@blueprintjs/select` accordingly.
