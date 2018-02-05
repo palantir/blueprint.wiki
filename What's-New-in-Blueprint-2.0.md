@@ -8,13 +8,10 @@ Keep reading below for the highlights, a full changelog, and a recommended migra
 
 - The minimum version of React is now 16.2.0.
 - `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
-- Icons have been moved from `@blueprintjs/core` to a new `@blueprintjs/icons` package.
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
-  - This also means that you can _provide your own SVG icon set_ for all components.
+  - This also means that you can _provide your own SVG icons for all components_.
 - `Popover2` is now the default `Popover`. It uses [Popper.js](https://popper.js.org/) instead of [Tether](http://tether.io/), which provides much better auto-positioning capabilities and solves a number of outstanding bugs out-of-the-box.
-- Datetime packages now use [date-fns](https://date-fns.org/) for manipulating dates instead of [moment.js](https://momentjs.com/). If you don't import moment anywhere else, this can reduce your bundle size by 430kb (unminified) / 220kb (minified).
 - All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
-- The `@blueprintjs/docs` package has been renamed to `@blueprintjs/docs-theme` to more accurately reflect its contents.
 
 ## 📝 Full changelog
 
@@ -59,12 +56,13 @@ Breaking changes are highlighted with icons:
 ### `@blueprintjs/icons`
 
 - __New__ package for icon resources and CSS.
+- :fire: Make sure to import `@blueprintjs/icons/lib/css/blueprint-icons.css` to retain icons support during the upgrade.
 
 ### `@blueprintjs/datetime`
 
 - :art: Upgrade `react-day-picker` dependency to `7.x` (#2055)
-- `DateRangePicker` shows new shortcuts "Yesterday" and "Today" when `allowSingleDayRange` is enabled (#2025)
 - :warning: `DateInput` removed support for deprecated `popoverPosition` prop (#2073)
+- `DateRangePicker` shows new shortcuts "Yesterday" and "Today" when `allowSingleDayRange` is enabled (#2025)
 
 ### `@blueprintjs/table`
 
@@ -86,6 +84,14 @@ Breaking changes are highlighted with icons:
 
 - __New__ package for `Select`, `MultiSelect`, `QueryList`, and `Omnibar` (formerly `Omnibox`) components from labs
 - `QueryList` support for `itemRenderer` prop and `renderItem` method (#1877)
+
+### `@blueprintjs/timezone`
+
+- __New__ package for timezone-related datetime components.
+
+### `@blueprintjs/docs-theme`
+
+- Renamed from `@blueprintjs/docs` to more accurately reflect the package contents.
 
 ## Migration Path
 
