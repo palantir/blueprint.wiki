@@ -1,12 +1,66 @@
 # Blueprint 2.0
 
+Blueprint 2.0 features JavaScript API refactors, smaller & more modular packages, and very few changes to the CSS API.
+
 ## Major changes
 
+- The minimum version of React is now 16.2.0.
+- `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
+- Icons have been moved from `@blueprintjs/core` to a new `@blueprintjs/icons` package.
+- Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
+- All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
 
 ## Full changelog
 
-- Add Yesterday and Today shortcuts when allowSingleDayRange enabled (#2025)
-- QueryList itemRenderer prop & renderItem method (#1877)
+Breaking changes are highlighted with icons:
+
+- ⚠️ indicates deprecations which produced warnings in Blueprint 1.x.
+- 🔥 indicates new breaks that will likely require your attention during the upgrade.
+  - Many of these are renames which are handled automatically by the 2.0 upgrade script.
+- 🎨 indicates CSS layout breaks which may affect you if you have customized the styling & layout of Blueprint components directly.
+
+### All packages
+
+- Update all component `displayName` fields to use `Blueprint2` namespace (#2052)
+- Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
 - `className` prop support for all components (#1950)
-- Add support for updating existing Toasts (#1962)
+
+### `@blueprintjs/core`
+
 - Upgrade to dom4 v2 (#2043)
+- Switch default recommended shims from `es6-shim` to `core-js` (#2043)
+- `Toaster` support for rendering Toasts as React children (#2048)
+- `Toaster` support for updating existing Toasts (#1962)
+- `Overlay` support for nested Overlays (#2033)
+- `Label` renders a `<label>` instead of a `<div>` (#1972)
+- `Menu` support for smart submenu positioning using `Popover` (#2053)
+- :art: `Breadcrumbs` CSS refactor: remove `float`, use flex box (#2065)
+- :fire: Prop rename: `inline` &rarr; `usePortal` (#2045)
+
+### `@blueprintjs/icons`
+
+- :warning: Support for long icon names (those prefixed with `pt-`) has been removed in all component APIs (#2072).
+
+### `@blueprintjs/datetime`
+
+- :art: Upgrade `react-day-picker` dependency to `7.x` (#2055)
+- `DateRangePicker` shows new shortcuts "Yesterday" and "Today" when `allowSingleDayRange` is enabled (#2025)
+- :warning: `DateInput` removed support for deprecated `popoverPosition` prop (#2073)
+
+### `@blueprintjs/table`
+
+- :warning: Removed deprecated props (#2073)
+  - `ColumnHeaderCell` `enableColumnInteractionBar`
+  - `HeaderCell` `menu`
+  - `ColumnHeaderCell` `enableColumnInteractionBar`: deprecated since blueprintjs/table v1.27.0; pass this prop to `Table` instead.
+  - `HeaderCell` `menu`: deprecated since v1.17.0; use `menuRenderer` instead.
+- :warning: Removed deprecated top-level utility functions. These should be imported from `@blueprintjs/core` instead (#2073)
+  - `arraysEqual`
+  - `deepCompareKeys`
+  - `getDeepUnequalKeyValues`
+  - `getShallowUnequalKeyValues`
+  - `shallowCompareKeys`
+
+### `@blueprintjs/select`
+
+- `QueryList` support for `itemRenderer` prop and `renderItem` method (#1877)
