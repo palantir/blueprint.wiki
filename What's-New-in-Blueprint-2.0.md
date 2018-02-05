@@ -2,17 +2,18 @@
 
 Blueprint 2.0 features JavaScript API refactors, smaller & more modular packages, and very few changes to the CSS API.
 
-## Major changes
+## 🔆 Highlights
 
 - The minimum version of React is now 16.2.0.
 - `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
 - Icons have been moved from `@blueprintjs/core` to a new `@blueprintjs/icons` package.
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
+  - This also means that you can _provide your own SVG icon set_ for all components.
 - `Popover2` is now the default `Popover`. It uses [Popper.js](https://popper.js.org/) instead of [Tether](http://tether.io/), which provides much better auto-positioning capabilities and solves a number of outstanding bugs out-of-the-box.
 - All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
 - The `@blueprintjs/docs` package has been renamed to `@blueprintjs/docs-theme` to more accurately reflect its contents.
 
-## Full changelog
+## 📝 Full changelog
 
 Breaking changes are highlighted with icons:
 
@@ -23,16 +24,20 @@ Breaking changes are highlighted with icons:
 
 ### All packages
 
-- Update all component `displayName` fields to use `Blueprint2` namespace (#2052)
+- Update all component display names use `Blueprint2` prefix (#2052)
 - Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
-- `className` prop support for all components (#1950)
-- :fire: `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (web-ready bundles for unpkg CDN consumption are still output in `/dist/`) (#2002)
+- Ensure `className` prop is supported for all components (#1950)
+- :fire: `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (#2002)
+  - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
 - :fire: React component factories have been removed for all components (#1938)
+- 🔥 Support for long icon names (those prefixed with `pt-`) has been removed in all component APIs (#2072).
+- :fire: Prop rename: `iconName` &rarr; `icon` (#2070)
+  - `icon` prop now accepts `JSX.Element` in addition to an icon name so you can provide your own SVG icon set
 
 ### `@blueprintjs/core`
 
-- Upgrade to dom4 v2 (#2043)
 - :art: Upgrade to normalize.css v7 (#1886)
+- Upgrade to dom4 v2 (#2043)
 - Remove Sass dependency on Bourbon (#1883)
 - Switch default recommended shims from `es6-shim` to `core-js` (#2043)
 - `Toaster` support for rendering Toasts as React children (#2048)
@@ -41,14 +46,16 @@ Breaking changes are highlighted with icons:
 - `Label` renders a `<label>` instead of a `<div>` (#1972)
 - `Menu` support for smart submenu positioning using `Popover` (#2053)
 - `Tabs2` components have become the default `Tabs` (#1900)
-- :art: `Breadcrumbs` CSS refactor: remove `float`, use flex box (#2065)
+- :art: `Breadcrumbs` CSS refactor to remove `float` and use flex box (#2065)
+- :art: `MenuItem` CSS refactor to use flex box (#2077)
+- :art: `Button` & `ButtonGroup` CSS refactor to use flex box (#2077)
 - :fire: Prop rename: `inline` &rarr; `usePortal` (#2045)
 - Fixed `HotkeysTarget` and `ContextMenuTarget` decorators to no longer mutate existing classes but rather act as higher-order components (#1914)
 - Added `TagInput` component from labs (#1881)
 
 ### `@blueprintjs/icons`
 
-- :warning: Support for long icon names (those prefixed with `pt-`) has been removed in all component APIs (#2072).
+- __New__ package for icon resources and CSS.
 
 ### `@blueprintjs/datetime`
 
