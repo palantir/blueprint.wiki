@@ -8,7 +8,9 @@ Blueprint 2.0 features JavaScript API refactors, smaller & more modular packages
 - `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
 - Icons have been moved from `@blueprintjs/core` to a new `@blueprintjs/icons` package.
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
+- `Popover2` is now the default `Popover`. It uses [Popper.js](https://popper.js.org/) instead of [Tether](http://tether.io/), which provides much better auto-positioning capabilities and solves a number of outstanding bugs out-of-the-box.
 - All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
+- The `@blueprintjs/docs` package has been renamed to `@blueprintjs/docs-theme` to more accurately reflect its contents.
 
 ## Full changelog
 
@@ -24,18 +26,25 @@ Breaking changes are highlighted with icons:
 - Update all component `displayName` fields to use `Blueprint2` namespace (#2052)
 - Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
 - `className` prop support for all components (#1950)
+- `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (web-ready bundles for unpkg CDN consumption are still output in `/dist/`) (#2002)
+- :fire: React component factories have been removed for all components (#1938)
 
 ### `@blueprintjs/core`
 
 - Upgrade to dom4 v2 (#2043)
+- :art: Upgrade to normalize.css v7 (#1886)
+- Remove Sass dependency on Bourbon (#1883)
 - Switch default recommended shims from `es6-shim` to `core-js` (#2043)
 - `Toaster` support for rendering Toasts as React children (#2048)
 - `Toaster` support for updating existing Toasts (#1962)
 - `Overlay` support for nested Overlays (#2033)
 - `Label` renders a `<label>` instead of a `<div>` (#1972)
 - `Menu` support for smart submenu positioning using `Popover` (#2053)
+- `Tabs2` components have become the default `Tabs` (#1900)
 - :art: `Breadcrumbs` CSS refactor: remove `float`, use flex box (#2065)
 - :fire: Prop rename: `inline` &rarr; `usePortal` (#2045)
+- Fixed `HotkeysTarget` and `ContextMenuTarget` decorators to no longer mutate existing classes but rather act as higher-order components (#1914)
+- Added `TagInput` component from labs (#1881)
 
 ### `@blueprintjs/icons`
 
@@ -49,6 +58,8 @@ Breaking changes are highlighted with icons:
 
 ### `@blueprintjs/table`
 
+- :fire: This package no longer imports `es6-shim` automatically, so you may polyfill the necessary ES features however you wish (see the Usage section on the documentation home page for more details).
+- :fire: Various prop renames for consistency and clarity (#1890)
 - :warning: Removed deprecated props (#2073)
   - `ColumnHeaderCell` `enableColumnInteractionBar`
   - `HeaderCell` `menu`
@@ -63,4 +74,10 @@ Breaking changes are highlighted with icons:
 
 ### `@blueprintjs/select`
 
+- __New__ package for `Select`, `MultiSelect`, `QueryList`, and `Omnibar` (formerly `Omnibox`) components from labs
 - `QueryList` support for `itemRenderer` prop and `renderItem` method (#1877)
+
+## Migration Path
+
+- Use the provided migration script to refactor Sass, JS, and TS code automatically to address some of the API breaks.
+- If you are using labs components, upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
