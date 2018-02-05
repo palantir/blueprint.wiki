@@ -26,7 +26,7 @@ Breaking changes are highlighted with icons:
 - Update all component `displayName` fields to use `Blueprint2` namespace (#2052)
 - Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
 - `className` prop support for all components (#1950)
-- `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (web-ready bundles for unpkg CDN consumption are still output in `/dist/`) (#2002)
+- :fire: `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (web-ready bundles for unpkg CDN consumption are still output in `/dist/`) (#2002)
 - :fire: React component factories have been removed for all components (#1938)
 
 ### `@blueprintjs/core`
