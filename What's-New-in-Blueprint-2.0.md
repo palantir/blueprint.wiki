@@ -2,6 +2,8 @@
 
 Blueprint 2.0 features JavaScript API refactors, smaller & more modular packages, and very few changes to the CSS API.
 
+Keep reading below for the highlights, a full changelog, and a recommended migration path.
+
 ## 🔆 Highlights
 
 - The minimum version of React is now 16.2.0.
