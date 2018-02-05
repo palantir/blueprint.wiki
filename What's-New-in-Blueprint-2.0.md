@@ -12,6 +12,7 @@ Keep reading below for the highlights, a full changelog, and a recommended migra
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
   - This also means that you can _provide your own SVG icon set_ for all components.
 - `Popover2` is now the default `Popover`. It uses [Popper.js](https://popper.js.org/) instead of [Tether](http://tether.io/), which provides much better auto-positioning capabilities and solves a number of outstanding bugs out-of-the-box.
+- Datetime packages now use [date-fns](https://date-fns.org/) for manipulating dates instead of [moment.js](https://momentjs.com/). If you don't import moment anywhere else, this can reduce your bundle size by 430kb (unminified) / 220kb (minified).
 - All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
 - The `@blueprintjs/docs` package has been renamed to `@blueprintjs/docs-theme` to more accurately reflect its contents.
 
