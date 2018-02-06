@@ -6,8 +6,8 @@ Keep reading below for the highlights, a full changelog, and a recommended migra
 
 ## 🔆 Highlights
 
-- The minimum version of React is now 16.2.0.
-- The minimum version of TypeScript is now 2.3 for the declaration files.
+- The minimum version of React is now 16.2.
+- The minimum version of TypeScript for the declaration files is now 2.3.
 - `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
   - This also means that you can _provide your own SVG icons for all components_.
