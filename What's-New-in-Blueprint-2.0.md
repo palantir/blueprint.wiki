@@ -7,6 +7,7 @@ Keep reading below for the highlights, a full changelog, and a recommended migra
 ## 🔆 Highlights
 
 - The minimum version of React is now 16.2.0.
+- The minimum version of TypeScript is now 2.3 for the declaration files.
 - `Portal` now uses React 16's built-in Portal functionality instead of `ReactDOM.unstable_renderSubtreeIntoContainer`.
 - Icons are now rendered as SVGs by default (support for the icon font remains, but will be removed in the next major version).
   - This also means that you can _provide your own SVG icons for all components_.
@@ -24,15 +25,16 @@ Breaking changes are highlighted with icons:
 
 ### All packages
 
-- Update all component display names use `Blueprint2` prefix (#2052)
+- A small set of ES6 shims are required by all Blueprint libraries: `Map`, `Set`, `Array.from`, `Array.fill`
+- All component displayNames use `Blueprint2` prefix for easier debugging (#2052)
 - Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
 - Ensure `className` prop is supported for all components (#1950)
 - :fire: `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (#2002)
   - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
 - :fire: React component factories have been removed for all components (#1938)
-- 🔥 Support for long icon names (those prefixed with `pt-`) has been removed in all component APIs (#2072).
+- 🔥 Support for long icon names (those prefixed with `pt-icon-`) has been removed in all component APIs (#2072).
 - :fire: Prop rename: `iconName` &rarr; `icon` (#2070)
-  - `icon` prop now accepts `JSX.Element` in addition to an icon name so you can provide your own SVG icon set
+  - `icon` prop now accepts `JSX.Element` in addition to an `IconName` so you can provide your own SVG icon set
 
 ### `@blueprintjs/core`
 
@@ -40,16 +42,20 @@ Breaking changes are highlighted with icons:
 - Upgrade to dom4 v2 (#2043)
 - Remove Sass dependency on Bourbon (#1883)
 - Switch default recommended shims from `es6-shim` to `core-js` (#2043)
-- `Toaster` support for rendering Toasts as React children (#2048)
-- `Toaster` support for updating existing Toasts (#1962)
-- `Overlay` support for nested Overlays (#2033)
+- `Toaster` supports `children` prop for controlled usage (#2048)
+- 🔥 `Toaster` `.update(key, props)` method has been replaced by single `.show(props, key?)` method (#1962)
+- `Overlay` improved support for nested Overlays (#2033)
 - `Label` renders a `<label>` instead of a `<div>` (#1972)
 - `Menu` support for smart submenu positioning using `Popover` (#2053)
+  - :fire: `MenuItem` `submenuViewportMargins` and `useSmartPositioning` have been removed; their functionality is enabled by default
 - `Tabs2` components have become the default `Tabs` (#1900)
 - :art: `Breadcrumbs` CSS refactor to remove `float` and use flex box (#2065)
 - :art: `MenuItem` CSS refactor to use flex box (#2077)
 - :art: `Button` & `ButtonGroup` CSS refactor to use flex box (#2077)
-- :fire: Prop rename: `inline` &rarr; `usePortal` (#2045)
+- :art: `TagInput` CSS refactor to use flex box (#2086)
+- :fire: Prop rename: `inline=X` &rarr; `usePortal=!X` (#2045)
+  - note that the semantics of this prop have been reversed: `inline={true}` is now `usePortal={false}`, and vice-versa
+  - the purpose of this rename is to make its meaning obvious, and to de-conflict with CSS's `inline` term meaning "on the same line"
 - Fixed `HotkeysTarget` and `ContextMenuTarget` decorators to no longer mutate existing classes but rather act as higher-order components (#1914)
 - Added `TagInput` component from labs (#1881)
 
@@ -83,11 +89,16 @@ Breaking changes are highlighted with icons:
 ### `@blueprintjs/select`
 
 - __New__ package for `Select`, `MultiSelect`, `QueryList`, and `Omnibar` (formerly `Omnibox`) components from labs
-- `QueryList` support for `itemRenderer` prop and `renderItem` method (#1877)
+- 🔥 `Omnibox` renamed to `Omnibar`
+- 🔥 major refactor to `itemRenderer` syntax: `(item: T, itemProps: IItemRendererProps) => JSX.Element | null` (#1877)
+  - prop definition moved to `QueryList` so all select components support it in the same way
+  - two arguments instead of one allowed for removal of generic argument on props bag
+  - `itemRenderer` receives `modifiers` object which contains `active`, `disabled`, `matchesPredicate` flags (with more to come in the future)
 
 ### `@blueprintjs/timezone`
 
 - __New__ package for timezone-related datetime components.
+- Currently contains only `TimezonePicker` (which used to live in labs)
 
 ### `@blueprintjs/docs-theme`
 
