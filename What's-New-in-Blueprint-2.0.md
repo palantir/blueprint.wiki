@@ -26,13 +26,16 @@ Breaking changes are highlighted with icons:
 
 ### All packages
 
-- 🔥 A small set of ES6 shims are required by all Blueprint libraries: `Map`, `Set`, `Array.from`, `Array.fill`
-  - see our minimal polyfills for tests: [test-commmons/polyfill.js](https://github.com/palantir/blueprint/blob/develop/packages/test-commons/polyfill.js)
-- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (#2002) - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
+- 🔥 A small set of ES6 features are used by all Blueprint libraries: `Map`, `Set`, `Array.from`, `Array.fill` (similar to [React 16 itself](https://reactjs.org/blog/2017/09/26/react-v16.0.html#javascript-environment-requirements))
+  - If you need to support older browsers that don't have these features built-in, you will need to polyfill them. See an example of this here: [test-commmons/polyfill.js](https://github.com/palantir/blueprint/blob/develop/packages/test-commons/polyfill.js)
+- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` (#2002)
+  - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
 - 🔥  React component factories (`DialogFactory`) have been removed for all components (#1938)
-- 🔥  Support for long icon names (those prefixed with `pt-icon-`) has been removed in all component APIs (#2072).
+- 🔥  Support for long icon names (those prefixed with `pt-icon-`) has been removed in all component APIs (#2072)
+  - 🛠 This refactor is handled by the upgrade script
   - SVG files in the root `resources/icons/` directory have also been stripped of the `pt-icon-` prefix in their filenames
 - 🔥  Prop rename: `iconName` &rarr; `icon` (#2070)
+  - 🛠 This refactor is handled by the upgrade script
   - `icon` prop now accepts `JSX.Element` in addition to an `IconName` string so you can provide your own SVG icon set
 - All component displayNames use `Blueprint2` prefix for easier debugging (#2052)
 - Add `sideEffects: "false"` to `package.json` manifests for Webpack 4 tree-shaking support (#2051)
@@ -42,14 +45,10 @@ Breaking changes are highlighted with icons:
 
 ### `@blueprintjs/core`
 
-  - affects `Button`, `MenuItem`, `Toast`, `Breadcrumb`, `FileInput`
-
-
 - :package: Dependency changes
     - 🎨 Upgrade to normalize.css v7 (#1886)
     - Upgrade to dom4 v2 (#2043)
     - Remove Sass dependency on Bourbon (#1883)
-    - Switch default recommended shims from `es6-shim` to `core-js` (#2043)
 - `Button` & `ButtonGroup`
     - New `alignText` prop and `Alignment` enum (#2089, #2096)
     - `text` now accepts `React.ReactNode` (any single React renderable) instead of only `string` (#2088)
@@ -59,10 +58,9 @@ Breaking changes are highlighted with icons:
     - 🔥 Component now renders `svg.pt-icon` instead of `span.pt-icon-standard` (#2028)
     - 🔥 support for "long" icon names `pt-icon-<name>` has been removed; only the short `<name>` syntax is supported (#2072)
     - :star: `iconName` &rArr; `icon` and now accepts `JSX.Element | IconName` for custom icons (#2070)
-    - `standard`/`large` size switching is now automatic based on `iconSize`
+    - `standard`/`large` size switching is now automatic based on `iconSize` prop value
     - All Blueprint components now render `Icon` components instead of CSS classes (#20365)
     - See `@blueprintjs/icons` section below for more information
-
 - `MenuItem`
     - 🔥 Removed `submenuViewportMargins` and `useSmartPositioning` prop (#2053)
         - their functionality is enabled by default
@@ -74,17 +72,14 @@ Breaking changes are highlighted with icons:
     - `text` prop now accepts `React.ReactNode` (any single React renderable) instead of `string` (#2088)
     - 🎨 CSS refactor to use flex box (#2077)
         - this fixes many layout problems; most notably the text will never cover the label!
-
 - `TagInput`
     - 🔥 Moved component into core from labs package (#1881)
     - Added `inputRef` prop for consistency with `InputGroup` (#2034)
     - 🎨 `TagInput` CSS refactor to use flex box (#2086)
         - Custom CSS will likely be required for anything other than a button or spinner in `rightElement`
-
 - `Toaster`
     - 🔥 single `toaster.show(props, key?)` method replaces `toaster.update(key, props)` (#1962)
     - `children` are rendered after state toasts for controlled usage (#2048)
-
 - `Toast`
     - `message` now accepts JSX
     - `children` can be used instead of `message` (and accepts JSX)
@@ -95,6 +90,7 @@ Breaking changes are highlighted with icons:
     - the purpose of this rename is to make its meaning obvious, and to de-conflict with CSS's `inline` term meaning "on the same line"
 - 🔥 `NavbarGroup` `align` prop uses new `Alignment` enum (#2096)
 - 🔥 `.pt-table` is now `.pt-html-table` (see note in table package below) (#1906)
+    - 🛠 This refactor is handled by the upgrade script.
     - its modifiers are also scoped: `.pt-html-table-striped` and `.pt-html-table-bordered`
     - `Classes` constants have also changed: `Classes.HTML_TABLE`, etc.
 - ⚠️ `Tabs2` components have become the default `Tabs` (#1900)
@@ -181,3 +177,5 @@ Breaking changes are highlighted with icons:
 - If you are using labs components:
   - First upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
   - Then refactor your `@blueprintjs/labs` imports statements to import from `@blueprintjs/core` or `@blueprintjs/select` accordingly.
+- If you publish a library that depends on Blueprint:
+  - You are recommended to upgrade your minimum dependencies to React 16 and Blueprint 2 and release a major version of your library.
