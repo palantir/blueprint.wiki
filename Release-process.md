@@ -41,7 +41,7 @@
 
 The main branch of this repository contains 2.x code. Making a 1.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
 
-- Build the 1.x docs with `yarn dist` on `release/1.x`.
+- Build the 1.x docs with `yarn compile-libs && yarn dist` on `release/1.x`.
   - Make sure you have the right `node_modules` and have run `yarn clean` at the root to avoid picking up any 2.x built assets).
 - Copy the git-ignored `docs/docs/` (__note the nested folder path!__) folder outside the repo.
 - Switch to `develop`, start a new branch.
