@@ -1,43 +1,44 @@
-## Prepare the release commit
+## 1. Prepare the release commit
 
-1. Ensure all relevant PRs have merged to `develop`.
-1. Create release branch based off latest `develop`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
-
-   ```
+1. Ensure all relevant PRs have **merged** to `develop`.
+1. Create **release branch** based off latest `develop`. Use [SemVer](http://semver.org/) to come up with the next version number: `[major].[minor].[patch]` (all three numbers are required).
+   ```sh
    git checkout develop
    git pull
    git checkout -b release/[version number]
    ```
-
-1. Update the root `package.json` version (match core's version, or bump a patch version if core wasn't changed).
-1. Commit the changes and create a PR.
-
-    ```
+1. Update the **root `package.json`version** (match core's next version, or bump a patch version if core wasn't changed).
+1. **Commit** the changes.
+    ```sh
     git commit -a -m "Prepare release v[version number]"
     ```
+1. **Create a PR.** This PR will be very small, maybe only one line.
 
-## Review the release PR
+## 2. Review the release PR
 
-1. After creating the PR, write release notes in the PR description.
-1. Perform a regression pass on the release preview artifacts.
-1. Merge the release PR.
+A useful way to determine exactly what happened in a release is to [diff the commits with a recent release tag](https://github.com/palantir/blueprint/compare/@blueprintjs/core@2.0.0...develop) or use the relevant [milestone](https://github.com/palantir/blueprint/milestones).
 
-## Publish to NPM
+1. After creating the PR, write **release notes** in the PR description.
+1. Perform a **regression pass** on the release preview artifacts. 
+    - Push small fixes to the release PR. Larger fixes may warrant their own PRs.
+1. **Merge** the release PR.
 
-1. Run `lerna publish --skip-npm --scope '@blueprintjs/{core,datetime,labs,table}'` (or some appropriate subset of the packages).
+## 3. Publish to NPM
+
+1. Run `$(npm bin)/lerna publish --skip-npm --scope '@blueprintjs/{pkgs,to,publish}'`, fill out the glob as necessary.
 1. Interactively pick version numbers.
 1. Review the commit which Lerna just produced.
     - If there are blocking issues, you should delete the commit (`reset HEAD^`) and delete any tags that were created.
-1. Push to `develop` with tags: `git push develop --follow-tags`.
+1. Push to `develop` with tags: `git push origin develop --follow-tags`.
 1. Attach release notes to the new tags which were produced in the Github UI.
 
-## Update documentation site
+## 4. Update documentation site
 
 1. After publishing to NPM, run `yarn compile` and `yarn dist` on `develop`.
 1. Run a local web server from the root of the `docs/` folder and do a quick spot check to make sure the static assets got built correctly with the updated release versions.
 1. Run `yarn deploy` to push changes to the live site hosted on the `master` branch.
 
-## Making a 1.x release
+## Bonus: Making a 1.x release
 
 The main branch of this repository contains 2.x code. Making a 1.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
 
@@ -60,4 +61,3 @@ See other releases for example format. We typically describe changes using the f
 
 A 🌟 is used to indicate release highlights: features or fixes of particular note.
 
-A useful way to determine exactly what happened in a release is to [diff the commits with the previous version](https://github.com/palantir/blueprint/compare/release-1.10.0...release-1.11.0) or use the relevant [milestone](https://github.com/palantir/blueprint/milestones).
