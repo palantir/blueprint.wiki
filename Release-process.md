@@ -25,6 +25,7 @@ A useful way to determine exactly what happened in a release is to [diff the com
 
 ## 3. Publish to NPM
 
+1. Ensure you're on the latest `develop` branch (with merged release PR).
 1. Run `$(npm bin)/lerna publish --skip-npm --scope '@blueprintjs/{pkgs,to,publish}'`, fill out the glob as necessary.
 1. Interactively pick version numbers.
 1. Review the commit which Lerna just produced.
