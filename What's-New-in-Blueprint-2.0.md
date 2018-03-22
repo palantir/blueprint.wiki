@@ -28,7 +28,7 @@ Breaking changes are highlighted with icons:
 
 - 🔥 A small set of ES6 features are used by all Blueprint libraries: `Map`, `Set`, `Array.from`, `Array.fill` (similar to [React 16 itself](https://reactjs.org/blog/2017/09/26/react-v16.0.html#javascript-environment-requirements))
     - If you need to support older browsers that don't have these features built-in, you will need to polyfill them. See an example of this here: [test-commmons/polyfill.js](https://github.com/palantir/blueprint/blob/develop/packages/test-commons/polyfill.js)
-- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` ([#2002](https://github.com/palantir/blueprint/pull/2002))
+- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` ([[#2002](https://github.com/palantir/blueprint/pull/2002)](https://github.com/palantir/blueprint/pull/2002))
     - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
 - 🔥  React component factories (`DialogFactory`) have been removed for all components ([#1938](https://github.com/palantir/blueprint/pull/1938))
 - 🔥  Support for long icon names (those prefixed with `pt-icon-`) has been removed in all component APIs ([#2072](https://github.com/palantir/blueprint/pull/2072))
@@ -59,7 +59,7 @@ Breaking changes are highlighted with icons:
     - 🔥 the DOM element created by `Portal` is now treated as its root, so `className` is applied to this element. this also means that no dummy element is created inside the portal, making it one level shallower.
     - 🔥 Removed `containerRef` prop as it no longer makes sense given note above. Users can simply apply refs to the elements they render in the portal.
 - `Button` & `ButtonGroup`
-    - New `alignText` prop and `Alignment` enum (#2089, #2096)
+    - New `alignText` prop and `Alignment` enum ([#2089](https://github.com/palantir/blueprint/pull/2089), [#2096](https://github.com/palantir/blueprint/pull/2096))
     - `text` now accepts `React.ReactNode` (any single React renderable) instead of only `string` ([#2088](https://github.com/palantir/blueprint/pull/2088))
     - 🎨 CSS refactor to use flex box ([#2078](https://github.com/palantir/blueprint/pull/2078))
     - 🎨 Remove dividers from minimal button groups ([#2098](https://github.com/palantir/blueprint/pull/2098))
@@ -68,7 +68,7 @@ Breaking changes are highlighted with icons:
     - 🔥 support for "long" icon names `pt-icon-<name>` has been removed; only the short `<name>` syntax is supported ([#2072](https://github.com/palantir/blueprint/pull/2072))
     - :star: `iconName` &rArr; `icon` and now accepts `JSX.Element | IconName` for custom icons ([#2070](https://github.com/palantir/blueprint/pull/2070))
     - `standard`/`large` size switching is now automatic based on `iconSize` prop value
-    - All Blueprint components now render `Icon` components instead of CSS classes (#20365)
+    - All Blueprint components now render `Icon` components instead of CSS classes ([#2036](https://github.com/palantir/blueprint/pull/2036)5)
     - See `@blueprintjs/icons` section below for more information
 - `MenuItem`
     - 🔥 Removed `submenuViewportMargins` and `useSmartPositioning` prop ([#2053](https://github.com/palantir/blueprint/pull/2053))
@@ -133,7 +133,7 @@ Breaking changes are highlighted with icons:
 - 🔥 `DateInput` and `DateRangeInput` new required `formatDate` and `parseDate` callback props ([#2117](https://github.com/palantir/blueprint/pull/2117))
     - 🔥 `format` prop is now just an optional string that is passed to callbacks above
     - 🔥 `placeholder` prop is now on the component itself (formerly `format.placeholder`)
-- ⚠️ `DateInput` removed support for deprecated `openOnFocus` and `popoverPosition` props (#1917, #2073)
+- ⚠️ `DateInput` removed support for deprecated `openOnFocus` and `popoverPosition` props ([#1917](https://github.com/palantir/blueprint/pull/1917) [#2073](https://github.com/palantir/blueprint/pull/2073))
 - `DateRangePicker` shows new shortcuts "Yesterday" and "Today" when `allowSingleDayRange` is enabled ([#2025](https://github.com/palantir/blueprint/pull/2025))
 - 🎨 Upgrade `react-day-picker` dependency to `7.x` ([#2055](https://github.com/palantir/blueprint/pull/2055))
 - :art: Remove `TimePicker` outside padding ([#2271](https://github.com/palantir/blueprint/pull/2271))
@@ -202,7 +202,7 @@ Breaking changes are highlighted with icons:
 - Added type aliases for `ItemRenderer<T>`, `ItemPredicate<T>` and `ItemListPredicate<T>` ([#2090](https://github.com/palantir/blueprint/pull/2090))
 - Add `filteredItems` to `renderer` props ([#2213](https://github.com/palantir/blueprint/pull/2213))
 - Add `query` to `itemRenderer` props ([#2245](https://github.com/palantir/blueprint/pull/2245))
-- Fix so many small issues: #2135, #2212, #2216, #2209
+- Fix so many small issues: [#2135](https://github.com/palantir/blueprint/pull/2135), [#2212](https://github.com/palantir/blueprint/pull/2212), [#2216](https://github.com/palantir/blueprint/pull/2216), [#2209](https://github.com/palantir/blueprint/pull/2209)
 
 ### `@blueprintjs/timezone`
 
