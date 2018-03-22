@@ -28,7 +28,7 @@ Breaking changes are highlighted with icons:
 
 - 🔥 A small set of ES6 features are used by all Blueprint libraries: `Map`, `Set`, `Array.from`, `Array.fill` (similar to [React 16 itself](https://reactjs.org/blog/2017/09/26/react-v16.0.html#javascript-environment-requirements))
     - If you need to support older browsers that don't have these features built-in, you will need to polyfill them. See an example of this here: [test-commmons/polyfill.js](https://github.com/palantir/blueprint/blob/develop/packages/test-commons/polyfill.js)
-- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` ([[#2002](https://github.com/palantir/blueprint/pull/2002)](https://github.com/palantir/blueprint/pull/2002))
+- 🔥 `.css`, `.js`, `.sass`, and `.less` files are now output in the `/lib/` folder in the distributed packages instead of `/dist/` ([#2002](https://github.com/palantir/blueprint/pull/2002))
     - Note: the web-ready bundles (e.g. `core.bundle.js`) for unpkg CDN consumption are still output in `/dist/`
 - 🔥  React component factories (`DialogFactory`) have been removed for all components ([#1938](https://github.com/palantir/blueprint/pull/1938))
 - 🔥  Support for long icon names (those prefixed with `pt-icon-`) has been removed in all component APIs ([#2072](https://github.com/palantir/blueprint/pull/2072))
