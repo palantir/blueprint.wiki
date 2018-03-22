@@ -219,7 +219,7 @@ Breaking changes are highlighted with icons:
 - Renamed from `@blueprintjs/docs` to more accurately reflect the package contents.
 - Known code entities in prop documentation automatically become links to view that interface in a new API browser dialog ([#2041](https://github.com/palantir/blueprint/pull/2041))
 
-## Migration Path
+## Migration path
 
 - Use the provided migration script to refactor Sass, JS, and TS code automatically to address some of the API breaks.
   ```sh
