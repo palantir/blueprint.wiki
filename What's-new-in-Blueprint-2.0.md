@@ -224,8 +224,8 @@ Breaking changes are highlighted with icons:
 - Use the provided migration script to refactor Sass, JS, and TS code automatically to address some of the API breaks.
   ```sh
   # the following script will now appear in your `npm bin` directory.
-  # run it with no arguments for full usage instructions.
-  ./upgrade-blueprint-2.0.0-rename
+  # run it with --help for full usage instructions.
+  ./upgrade-blueprint-2.0.0-rename --help
   ```
 - If you are using labs components:
     - First upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
