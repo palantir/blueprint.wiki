@@ -12,6 +12,12 @@ Keep reading below for the highlights, a full changelog, and a recommended migra
 - `Icon` now renders SVG elements and is used in all Blueprint components.
     - This also means that you can _provide your own SVG icons for all components_.
     - Support for the icon font remains, but will be removed in the next major version.
+- Icon styles and fonts have moved to a new **@blueprintjs/icons** package
+    - Core depends on this package, so you will have to import its CSS alongside `blueprint.css`
+    ```diff
+    <link href="path/to/node_modules/@blueprintjs/core/lib/css/blueprint.css" rel="stylesheet" />
+    + <link href="path/to/node_modules/@blueprintjs/icons/lib/css/blueprint-icons.css" rel="stylesheet" />
+    ```
 - `Popover2` is now the default `Popover`. It uses [Popper.js](https://popper.js.org/) instead of [Tether](http://tether.io/), which provides much better auto-positioning capabilities and solves a number of outstanding bugs out-of-the-box.
 - All Labs components (in `@blueprintjs/labs`) have been moved into separate packages so that you no longer have to deal with the `0.x` version range for many components that are used widely in production.
 
@@ -50,6 +56,7 @@ Breaking changes are highlighted with icons:
 
 - Publish the 2.0.0 upgrade script which renames most symbols. ([#2230](https://github.com/palantir/blueprint/pull/2230))
 - :package: Dependency changes
+    - 🔥 Added dependency on __@blueprintjs/icons__ ([see below](#blueprintjsicons))
     - 🎨 Upgrade to normalize.css v7 ([#1886](https://github.com/palantir/blueprint/pull/1886))
     - Upgrade to dom4 v2 ([#2043](https://github.com/palantir/blueprint/pull/2043))
     - Upgrade tslib ([#2200](https://github.com/palantir/blueprint/pull/2200))
@@ -227,6 +234,12 @@ Breaking changes are highlighted with icons:
   # run it with --help for full usage instructions.
   ./upgrade-blueprint-2.0.0-rename --help
   ```
+- Import the **@blueprintjs/icons** CSS file alongside blueprint.css
+
+    ```diff
+    <link href="path/to/node_modules/@blueprintjs/core/lib/css/blueprint.css" rel="stylesheet" />
+    + <link href="path/to/node_modules/@blueprintjs/icons/lib/css/blueprint-icons.css" rel="stylesheet" />
+    ```
 - If you are using labs components:
     - First upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
     - Then refactor your `@blueprintjs/labs` imports statements to import from `@blueprintjs/core` or `@blueprintjs/select` accordingly.
