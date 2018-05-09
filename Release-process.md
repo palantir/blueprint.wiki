@@ -39,10 +39,15 @@ A useful way to determine exactly what happened in a release is to [diff the com
 1. Run a local web server from the root of the `docs/` folder and do a quick spot check to make sure the static assets got built correctly with the updated release versions.
 1. Run `yarn deploy` to push changes to the live site hosted on the `master` branch.
 
-## Bonus: Making a 1.x release
+## Bonus: Pre-releases `@next`
 
-The main branch of this repository contains 2.x code. Making a 1.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
+Simply run the `lerna publish` command on the `next` branch _instead of on `develop`_. The Circle publish script will detect the `next` branch publish to the `@next` npm dist-tag.
 
+## Bonus: Releasing a previous major version
+
+The main branch of this repository contains latest code. Making a 1.x or 2.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
+
+- _In the following steps, replace `1.x` with the appropriate major version_
 - Checkout `release/1.x` and `yarn` to re-install depenendencies
 - Build fresh 1.x docs with `yarn clean && yarn compile && yarn dist`
 - Copy the git-ignored `docs/docs/` (__note the nested folder path!__) folder outside the repo.
