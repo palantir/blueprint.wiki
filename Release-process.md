@@ -41,7 +41,8 @@ A useful way to determine exactly what happened in a release is to [diff the com
 
 ## Bonus: Pre-releases `@next`
 
-Simply run the `lerna publish` command on the `next` branch _instead of on `develop`_. The Circle publish script will detect the `next` branch publish to the `@next` npm dist-tag.
+1. Simply run the `lerna publish` command on the `next` branch _instead of_ on `develop`. The Circle publish script will publish from this branch to the `@next` npm dist-tag.
+1. After successfully publishing to NPM, create a PR to merge `next` back into `develop` to update the `package.json` files. Then delete `next` until next time.
 
 ## Bonus: Releasing a previous major version
 
