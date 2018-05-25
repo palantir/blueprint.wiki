@@ -26,7 +26,10 @@ A useful way to determine exactly what happened in a release is to [diff the com
 ## 3. Publish to NPM
 
 1. Ensure you're on the latest `develop` branch (with merged release PR).
-1. Run `$(npm bin)/lerna publish --skip-npm --scope '@blueprintjs/{pkgs,to,publish}'`, fill out the glob as necessary.
+1. Publish with lerna, filling out the glob as necessary:
+    ```sh
+    $(npm bin)/lerna publish --skip-npm --scope '@blueprintjs/{pkgs,to,publish}'
+    ```
 1. Interactively pick version numbers.
 1. Review the commit which Lerna just produced.
     - If there are blocking issues, you should delete the commit (`reset HEAD^`) and delete any tags that were created.
@@ -35,8 +38,12 @@ A useful way to determine exactly what happened in a release is to [diff the com
 
 ## 4. Update documentation site
 
-1. After publishing to NPM, run `yarn compile` and `yarn dist` on `develop`.
-1. Run a local web server from the root of the `docs/` folder and do a quick spot check to make sure the static assets got built correctly with the updated release versions.
+1. After a successful publish to NPM, run the following on `develop` to produce a clean build:
+    ```sh
+    yarn clean && yarn compile && yarn dist
+    ```
+1. Run `yarn site` to copy assets and launch a server for the `site/` directory.
+1. Do a spot check on the server to confirm the site is in order.
 1. Run `yarn deploy` to push changes to the live site hosted on the `master` branch.
 
 ## Bonus: Pre-releases `@next`
@@ -48,12 +55,16 @@ A useful way to determine exactly what happened in a release is to [diff the com
 
 The main branch of this repository contains latest code. Making a 1.x or 2.x release is similar to the process above (target `release/1.x` instead of `develop`), but the docs deployment part is different:
 
-- _In the following steps, replace `1.x` with the appropriate major version_
-- Checkout `release/1.x` and `yarn` to re-install depenendencies
-- Build fresh 1.x docs with `yarn clean && yarn compile && yarn dist`
-- Copy the git-ignored `docs/docs/` (__note the nested folder path!__) folder outside the repo.
-- Switch to `develop`, start a new branch.
-- Paste the contents of the folder you just copied into `docs-static/docs/v1/`. __Replace all existing contents__ of the folder (there will be old files with md5-hashed names that are now dead code).
+- Checkout `release/#.x` and `yarn` to re-install depenendencies
+- Build fresh #.x docs with `yarn clean && yarn compile && yarn dist`
+- Replace `site/docs/versions/#` on `develop` with the contents of `packages/docs-app/dist`
+    - Copy `packages/docs-app/dist/` outside of the repo.
+    - Switch to `develop`, start a new branch.
+    - Paste the contents of the folder you just copied into `site/docs/versions/#`. __Replace all existing contents__ of the folder (there may be old files with md5-hashed names that are now dead code).
+    - 🌟 If you maintain multiple clones of Blueprint (say at 1.x and 3.x) then this is very easy:
+        ```
+        rsync --recursive --delete packages/docs-app/dist/ ../blueprint/site/docs/versions/#
+        ```
 - Make a PR against `develop` with the changes to the static assets you just made.
 
 ## Writing release notes
