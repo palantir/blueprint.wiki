@@ -4,13 +4,13 @@ Blueprint was designed from the ground up for desktop applications. It has not b
 
 ### 2. Do I need to write TypeScript to consume Blueprint?
 
-No, you can consume Blueprint with plain old JavaScript and/or CSS. Of course, you'll get a better development experience if you _do_ use TypeScript&mdash;autocompletion, in-editor props validation & docs, the works!
+No, you can consume Blueprint with any flavor of JavaScript. Of course, you'll get a better development experience if you _do_ use TypeScript&mdash;autocompletion, in-editor props validation & docs, the works!
 
 ![image](https://cloud.githubusercontent.com/assets/723999/20248759/bdbae87c-a9b8-11e6-8008-8f88a60d23cd.png)
 
 ### 3. Can I use Blueprint with another UI view library like Angular, Vue.js, etc?
 
-Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [Components Usage docs](http://blueprintjs.com/docs/#blueprint.vanilla-js-apis) for more information.
+Yes! The components are built using React, but their APIs can be accessed using vanilla JavaScript. See the [getting started guide](http://blueprintjs.com/docs/#blueprint/getting-started.vanilla-js-apis) for more information.
 
 ### 4. What about CSS-in-JS and inline styles?
 
@@ -27,11 +27,10 @@ Additional notes:
 
 ### 5. Does Blueprint support server-side rendering?
 
-Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0. Please file issues if you notice any regressions in SSR support.
-
-~~Not yet, but we're interested in supporting this. Follow issue [#131](https://github.com/palantir/blueprint/issues/131).~~
+Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0. Please file issues if you notice any regressions in SSR support. Original issue [#131](https://github.com/palantir/blueprint/issues/131).
 
 ### 6. How do I disable / minimize CSS transitions on components?
 
-- __Popover__: check out [minimal popovers](http://blueprintjs.com/docs/#components.popover.js.minimal) with the `popoverClassName="pt-minimal"`
-- __Dialog__: tracking this as a TODO in [#301](https://github.com/palantir/blueprint/issues/301)
+Overlay components support a `transitionDuration` prop that determines how long the transition runs. By setting `transitionDuration={1}` you can cut any transition short.
+
+Also check out [`<Popover minimal>`](http://blueprintjs.com/docs/#core/components/popover.minimal-style) on the docs.
