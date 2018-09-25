@@ -75,6 +75,7 @@ Breaking changes are highlighted with icons:
     - 🔥 support for "long" icon names `pt-icon-<name>` has been removed; only the short `<name>` syntax is supported ([#2072](https://github.com/palantir/blueprint/pull/2072))
     - :star: `iconName` &rArr; `icon` and now accepts `JSX.Element | IconName` for custom icons ([#2070](https://github.com/palantir/blueprint/pull/2070))
     - `standard`/`large` size switching is now automatic based on `iconSize` prop value
+        - Constants are provided for common sizes: `Icon.SIZE_STANDARD`, `Icon.SIZE_LARGE`.
     - All Blueprint components now render `Icon` components instead of CSS classes ([#2036](https://github.com/palantir/blueprint/pull/2036)5)
     - See `@blueprintjs/icons` section below for more information
 - `MenuItem`
