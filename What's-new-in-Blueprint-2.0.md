@@ -238,8 +238,14 @@ Breaking changes are highlighted with icons:
 - Import the **@blueprintjs/icons** CSS file alongside blueprint.css
 
     ```diff
-    <link href="path/to/node_modules/@blueprintjs/core/lib/css/blueprint.css" rel="stylesheet" />
+    - <link href="path/to/node_modules/@blueprintjs/core/lib/css/blueprint.css" rel="stylesheet" />
     + <link href="path/to/node_modules/@blueprintjs/icons/lib/css/blueprint-icons.css" rel="stylesheet" />
+    ```
+- Update other import paths, like the variables file.
+    ```diff
+    - @import "~@blueprintjs/core/dist/variables";
+    + @import "~@blueprintjs/core/lib/scss/variables";
+      (use lib/less/ in Less-based apps)
     ```
 - If you are using labs components:
     - First upgrade to `@blueprintjs/labs@~0.15.3`, which re-exports all the components which have been moved to other packages.
