@@ -2,7 +2,7 @@
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
 - [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
-- [3.0 Changelog](https://github.com/palantir/blueprint/wiki/3.0-Changelog)
+- [3.x Changelog](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
 
 # Development
 
