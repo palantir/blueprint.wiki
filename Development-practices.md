@@ -23,6 +23,11 @@
     - We use [GitHub's squash & merge feature](https://github.com/blog/2141-squash-your-commits) to maintain clean history on `develop`. It's great.
     - If you're not a core contributor, please let a team member merge your PR.
 
+## Updating documentation
+
+The Blueprint build system uses a tool called [documentalist](https://github.com/palantir/documentalist) as part of its static site builder for the documentation site. It crawls source code and markdown files to do its job.
+If you edit any of the documentation markdown (`.md`) files in this repo, you will need to run `yarn compile` inside `packages/blueprint-docs-data` to see those changes reflected in the docs application.
+
 ## Running unit tests
 
 - `yarn test` runs all tests.
