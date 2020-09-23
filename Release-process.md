@@ -44,7 +44,7 @@ A useful way to determine exactly what happened in a release is to [diff the com
     ```
 1. Run `yarn site` to copy assets and launch a server for the `site/` directory.
 1. Do a spot check on the server to confirm the site is in order.
-1. Run `yarn deploy` to push changes to the live site hosted on the `master` branch.
+1. Run `yarn deploy` to push changes to the live site hosted on the `gh-pages` branch.
 
 ## Bonus: Pre-releases `@next`
 
