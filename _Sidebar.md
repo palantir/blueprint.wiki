@@ -4,6 +4,10 @@
 - [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
 - [3.x Changelog](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
 
+# v4.0 Migration
+
+- [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
+
 # Development
 
 ### Contributing
