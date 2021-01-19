@@ -26,11 +26,12 @@ A useful way to determine exactly what happened in a release is to [diff the com
 ## 3. Publish to NPM
 
 1. Ensure you're on the latest `develop` branch (with merged release PR).
-1. Publish with lerna, filling out the glob as necessary:
+1. Commit & tag version bumps with Lerna:
     ```sh
-    $(npm bin)/lerna publish --skip-npm --scope '@blueprintjs/{pkgs,to,publish}'
+    $ yarn lerna version'
     ```
 1. Interactively pick version numbers.
+    - Look at the histories of the different packages (for example, [this GitHub URL](https://github.com/palantir/blueprint/commits/develop/packages/datetime) shows what changed in the datetime package recently) to help with this.
 1. Review the commit which Lerna just produced.
     - If there are blocking issues, you should delete the commit (`reset HEAD^`) and delete any tags that were created.
 1. Push to `develop` with tags: `git push origin develop --follow-tags`.
