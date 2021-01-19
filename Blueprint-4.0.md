@@ -1,0 +1,62 @@
+Blueprint 4.x is planned for release some time in March 2021. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, hopefully avoiding the kinds of conflicts which made the v1 → v3 transition difficult. Larger systemic changes to the design system may be targeted for Blueprint 5.x.
+
+# Feature overview
+
+* Full compatibility with React strict mode
+    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149))
+    * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
+* Use Popper.js 2.0 ([#4023](https://github.com/palantir/blueprint/issues/4023))
+* No more decorator APIs, just components instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
+    * `@HotkeysTarget` -> `<HotkeysTarget>`
+    * `@ContextMenuTarget` -> `<ContextMenuTarget>`
+* Icons split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
+
+
+# Breaking changes
+
+## Major changes
+
+* React 16.8+ required
+* CSS namespace changed from `bp3-` to `bp4-`
+* TypeScript interfaces renamed to drop their `I` prefix
+
+## Other changes
+
+* Simplified, improved `<Tree>` component API ([#1437](https://github.com/palantir/blueprint/issues/1437))
+* Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
+* `elementRef` prop replaced by `ref` using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers))
+
+
+## Removal/migration of deprecated APIs
+
+### core
+
+- `<CollapsibleList>` is removed (deprecated since 3.0.0)
+  - Use `<OverflowList>` instead.
+- `Classes.SELECT` is removed (deprecated since 3.0.0)
+  - Use `<HTMLSelect>` or `Classes.HTML_SELECT` instead.
+- `IKeyWhitelist` and `IKeyBlacklist` are removed (deprecated since 3.30.0)
+  - Use `KeyAllowlist` / `KeyDenylist` instead.
+- `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
+  - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
+- `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
+  - Use the `position` prop on `<Drawer>` instead.
+- `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
+  - Use the `condensed` prop instead.
+- `AbstractComponent` and `AbstractPureComponent` are replaced by their “v2” counterparts (deprecated since 3.19.0)
+  - The new implementations no longer use deprecated React lifecycle methods.
+- `IControlledProps2` is now `ControlledProps` (deprecated since 3.37.0)
+  - compared to `IControlledProps`:
+    - `onChange` is removed. We recommend unioning the type with (for example) `Pick<React.InputHTMLAttributes<HTMLInputElement>, "onChange">` to achieve the same outcome.
+- `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
+  - Use `MenuItem` and `MenuDivider` instead.
+
+
+# Not intended for this major version
+
+* CSS Modules ([#248](https://github.com/palantir/blueprint/issues/248))
+    * Will aim for 5.x release to support custom theming
+* Removal of icon fonts
+    * This was initially planned for 4.x and we started deprecating the icon fonts in Fall 2020. But it looks like we can continue supporting them with minimal visual breaks and maintenance cost by using the right tooling, such as [this icon font generation library](https://github.com/tancredi/fantasticon).
+
+
