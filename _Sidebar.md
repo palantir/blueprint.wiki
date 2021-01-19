@@ -6,6 +6,7 @@
 
 # v4.0 Migration
 
+- [4.0 breaking changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0-breaking-changes)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 
 # Development
