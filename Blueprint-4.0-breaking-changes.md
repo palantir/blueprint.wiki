@@ -1,5 +1,3 @@
-# Breaking changes
-
 ## Major changes
 
 
