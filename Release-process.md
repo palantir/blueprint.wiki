@@ -28,7 +28,7 @@ A useful way to determine exactly what happened in a release is to [diff the com
 1. Ensure you're on the latest `develop` branch (with merged release PR).
 1. Commit & tag version bumps with Lerna:
     ```sh
-    $ yarn lerna version'
+    $ yarn lerna version
     ```
 1. Interactively pick version numbers.
     - Look at the histories of the different packages (for example, [this GitHub URL](https://github.com/palantir/blueprint/commits/develop/packages/datetime) shows what changed in the datetime package recently) to help with this.
