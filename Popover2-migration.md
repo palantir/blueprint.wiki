@@ -56,5 +56,5 @@
 
   - Example, before & after:
 
-  <img width="476" alt="image" src="https://user-images.githubusercontent.com/723999/105382673-544afd00-5bde-11eb-95ac-0b0014835e7a.png">
-  <img width="486" alt="image" src="https://user-images.githubusercontent.com/723999/105382702-5c0aa180-5bde-11eb-89f4-438ced1640bf.png">
+  <img width="450" alt="image" src="https://user-images.githubusercontent.com/723999/105382673-544afd00-5bde-11eb-95ac-0b0014835e7a.png">
+  <img width="450" alt="image" src="https://user-images.githubusercontent.com/723999/105382702-5c0aa180-5bde-11eb-89f4-438ced1640bf.png">
