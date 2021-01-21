@@ -7,7 +7,7 @@
 # Migration guides
 
 - [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
-- [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)'
+- [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 - [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
 
 # Development
