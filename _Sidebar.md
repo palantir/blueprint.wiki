@@ -1,7 +1,6 @@
 # General
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
-- [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
 - [3.x Changelog (2020-2021)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
 - [3.x Changelog (2018-2019)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932019))
 
@@ -9,7 +8,6 @@
 
 - [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
-- [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
 
 # Development
 
@@ -22,10 +20,15 @@
 
 ### Tooling
 
-- [Gulp build tasks](https://github.com/palantir/blueprint/wiki/Gulp-build-tasks)
 - [KSS documentation](https://github.com/palantir/blueprint/wiki/KSS-documentation)
 
 ### Release
 
 - [Release process](https://github.com/palantir/blueprint/wiki/Release-process)
 - [Release notes template](https://github.com/palantir/blueprint/wiki/Release-notes-template)
+
+# Archived pages
+
+- [Gulp build tasks](https://github.com/palantir/blueprint/wiki/Gulp-build-tasks)
+- [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
+- [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
