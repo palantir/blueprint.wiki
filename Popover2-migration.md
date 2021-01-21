@@ -1,3 +1,8 @@
+### Requirements
+
+- `@blueprintjs/popover2` depends on React 16.8+. This is a stricter requirement than `@blueprintjs/core`.
+- This package also depends on v2.x of the `@popperjs/core` and `react-popper` libraries, while the core package depends on v1.x. Note that this means you will have two versions of Popper.js installed and possibly bundled into your application at runtime.
+
 ### Notable changes compared to `<Popover>`:
 
 - There is no more `.bp3-popover-wrapper` wrapper element surrounding the target and overlay. With `usePortal={false}`, both the target and overlay are rendered out to the virtual DOM as siblings. With `usePortal={true}`, just the target is rendered in place (overlay is rendered in a portal).
