@@ -2,7 +2,8 @@
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
 - [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
-- [3.x Changelog](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
+- [3.x Changelog (2020-2021)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
+- [3.x Changelog (2018-2019)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932019))
 
 # Migration guides
 
