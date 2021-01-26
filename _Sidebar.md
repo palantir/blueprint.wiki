@@ -8,6 +8,7 @@
 
 - [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
+- [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
 
 # Development
 
