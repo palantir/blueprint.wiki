@@ -2,6 +2,7 @@ The icons build pipeline has been refactored in `@blueprintjs/icons` v4.0. We no
 
 This change in tooling comes with small breaking changes, listed in order of likelihood for impacting your code base:
 
+- Icon variables and mixin names have been changed to remove the `pt-` prefix, swapping for `bp-` instead.
 
 - Icon codepoints are no longer exported as Less variables. They are still accessible in Sass and TypeScript. In Sass, they are only provided as a map, not individual variables:
 
