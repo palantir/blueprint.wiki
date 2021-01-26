@@ -1,0 +1,22 @@
+The icons build pipeline has been refactored in `@blueprintjs/icons` v4.0. We now use [fantasticon](https://github.com/tancredi/fantasticon) in place of most of our custom build scripts. This allows us to keep supporting the icon font without maintaining the font files themselves (they are automatically generated from the SVG sources).
+
+This change in tooling comes with small breaking changes, listed in order of likelihood for impacting your code base:
+
+
+- Icon codepoints are no longer exported as Less variables. They are still accessible in Sass and TypeScript:
+
+    ```scss
+    @import "~@blueprintjs/icons/lib/variables";
+
+    // Sass example...
+    map-get($blueprint-icons-codepoints, "arrow-right");
+    ```
+
+    ```ts
+    import { IconCodepoints } from "@blueprintjs/icons";
+
+    // TypeScript example...
+    IconCodepoints["arrow-right"];
+    ```
+
+- The `$icon-classes` variable now lives in the `@blueprintjs/core` package, not `@blueprintjs/icons`.
