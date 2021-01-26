@@ -6,7 +6,7 @@ This change in tooling comes with small breaking changes, listed in order of lik
 - Icon codepoints are no longer exported as Less variables. They are still accessible in Sass and TypeScript. In Sass, they are only provided as a map, not individual variables:
 
     ```scss
-    @import "~@blueprintjs/icons/lib/variables";
+    @import "~@blueprintjs/icons/lib/scss/variables";
 
     // Sass example...
     map-get($blueprint-icons-codepoints, "arrow-right");
