@@ -19,4 +19,5 @@ This change in tooling comes with small breaking changes, listed in order of lik
     IconCodepoints["arrow-right"];
     ```
 
+- Sass variables for the icon font names have changed, they are now `$blueprint-icons-16` and `$blueprint-icons-20`.
 - The `$icon-classes` variable now lives in the `@blueprintjs/core` package, not `@blueprintjs/icons`.
