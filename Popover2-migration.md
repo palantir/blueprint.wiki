@@ -24,6 +24,8 @@
 + <div class="bp3-overlay bp3-overlay-inline foo"></div>
 ```
 
+- The removal of the wrapper element means that the `className` prop now gets applied directly to the rendered target (before, it was applied to the wrapper element). This is equivalent to what `targetClassName` did before, so that that redundant prop has been removed.
+
 - There is an _option_ to no longer render a `.bp3-popover-target` wrapper element surrounding the target as well. If  `renderTarget` prop is supplied, its return value will be rendered out directly to the DOM without a wrapper.
   - Note: in this case it is the consumer's responsibility to disable a `<Tooltip2>` target which is a direct child of a `<Popover2>` when the popover is open (`<Popover>` would handle this automatically for you, with its wrapper element behavior).
 
