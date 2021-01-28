@@ -53,10 +53,3 @@
      </button>
  </span>
 ```
-
-- Computed `"auto"` placement for a given popover or tooltip may be different from what it was with `<Popover>` using Popper.js v1.x. This is mostly due to implementation changes in the positioning library. You may need to adjust the value of this prop to retain an existing visual layout.
-
-  - Example, before & after:
-
-  <img width="400" alt="image" src="https://user-images.githubusercontent.com/723999/105382673-544afd00-5bde-11eb-95ac-0b0014835e7a.png">
-  <img width="400" alt="image" src="https://user-images.githubusercontent.com/723999/105382702-5c0aa180-5bde-11eb-89f4-438ced1640bf.png">
