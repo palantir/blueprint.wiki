@@ -53,3 +53,13 @@
      </button>
  </span>
 ```
+
+- The `boundary` prop has changed types to match popper.js' definition of what a "boundary" is. Existing `boundary` configurations which actually specify a "root boundary" ("viewport" or "document") must now be specified using `modifiers`:
+
+```diff
+- boundary="viewport"
++ modifiers={{
++     flip: { options: { rootBoundary: "viewport" } },
++     preventOverflow: { options: { rootBoundary: "viewport" } },
++ }}
+```
