@@ -29,6 +29,7 @@
 - The removal of the wrapper element means that the `className` prop now gets applied directly to the rendered target (before, it was applied to the wrapper element). This is equivalent to what `targetClassName` did before, so that that redundant prop has been removed.
 
 - There is an _option_ to no longer render a `.bp3-popover-target` wrapper element surrounding the target as well. If  `renderTarget` prop is supplied, its return value will be rendered out directly to the DOM without a wrapper.
+  - When using the `renderTarget` API, you must take care to render a component which propagates HTML props to its rendered children, since the render props supplied to you (including `className`, event handlers, etc.) are necessary for the Popover2 to function. See [the "Structure" section of the docs](https://blueprintjs.com/docs/#popover2-package/popover2.structure) for more info.
   - Note: in this case it is the consumer's responsibility to disable a `<Tooltip2>` target which is a direct child of a `<Popover2>` when the popover is open (`<Popover>` would handle this automatically for you, with its wrapper element behavior).
 
 ```diff
@@ -42,7 +43,8 @@
 + </button>
 ```
 
-- The old API of supplying a target as the first child of `<Popover2>` is retained. In this case, a `.bp3-popover-target` wrapper element _will_ be generated around the target child, so we can atttach event handlers to it.
+- The old API of supplying _two_ children to `<Popover>`, where the first is the target and the second is the content, __has been removed__. Please switch to specifying content with the `content` prop.
+- The old API of supplying a target as the first child of `<Popover2>` is still available. In this case, a `.bp3-popover-target` wrapper element _will_ be generated around the target child, so that Blueprint can attach event handlers to it.
 - For certain prop configurations (`openOnTargetFocus={true}` and hover interaction kinds), a `tabIndex` was previously generated and applied to the cloned `props.children` element directly. Now, that `tabIndex` is applied to the `bp3-popover2-target` wrapper element to increase the chance of this feature working in more situations.
 
 
