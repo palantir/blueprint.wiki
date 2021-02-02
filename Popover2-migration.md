@@ -54,12 +54,11 @@
  </span>
 ```
 
-- The `boundary` prop has changed types to match popper.js' definition of what a "boundary" is. Existing `boundary` configurations which actually specify a "root boundary" ("viewport" or "document") must now be specified using `modifiers`:
+- The `boundary` prop has changed types to match popper.js' definition of what a "boundary" is. Existing `boundary` configurations which actually specify a "root boundary" ("viewport" or "document") must now be specified using `rootBoundary`:
 
 ```diff
 - boundary="viewport"
-+ modifiers={{
-+     flip: { options: { rootBoundary: "viewport" } },
-+     preventOverflow: { options: { rootBoundary: "viewport" } },
-+ }}
++ rootBoundary="viewport"
 ```
+
+- The `portalClassName` prop behavior has changed to better match its intent. It now applies the class to the Portal container element rather than the Overlay rendered by Popover2 / Tooltip2. [See #4511](https://github.com/palantir/blueprint/issues/4511).
