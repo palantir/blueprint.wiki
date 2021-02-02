@@ -6,8 +6,8 @@
 ### Notable changes compared to `<Popover>`:
 
 - There is no more `.bp3-popover-wrapper` wrapper element surrounding the target and overlay.
-  - With `usePortal={false}`, both the target and overlay are rendered out to the DOM as siblings.
   - With `usePortal={true}`, just the target is rendered in place (overlay is rendered in a portal).
+  - With `usePortal={false}`, both the target and overlay are rendered out to the DOM as siblings.
 
 ```diff
 - <span class="bp3-popover-wrapper">
