@@ -5,7 +5,8 @@
 
 ### Notable changes compared to `<Popover>`:
 
-- There is no more `.bp3-popover-wrapper` wrapper element surrounding the target and overlay.
+- There is no more `.bp3-popover-wrapper` wrapper element surrounding the target and overlay. This was a long-requested enhancement to the component DOM structure, as it makes styling the component and its children easier.
+  - You may have to remove some redundant/excess styles which targeted the old DOM structure.
   - With `usePortal={true}`, just the target is rendered in place (overlay is rendered in a portal).
   - With `usePortal={false}`, both the target and overlay are rendered out to the DOM as siblings.
 
