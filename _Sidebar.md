@@ -1,7 +1,7 @@
 # General
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
-- [3.x Changelog (2020-2021)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
+- [3.x Changelog (latest)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
 - [3.x Changelog (2018-2019)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932019))
 
 # Migration guides
