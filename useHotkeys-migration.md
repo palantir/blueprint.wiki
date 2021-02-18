@@ -4,14 +4,14 @@
 
 ### Notable changes compared to `HotkeysTarget`
 
-The hotkeys API has been overhauled to separate its interaction and presentation concerns. It now works with function components and no longer requires your build system to support decorators.
+The hotkeys API has been overhauled to use modern React APIs. It now works with function components and no longer requires your build system to support decorators.
 
 ```ts
 import { useHotkeys } from "@blueprintjs/core";
 
 export default function HotkeysExample() {
     const { handleKeyDown, handleKeyUp } = useHotkeys([
-        // TODO(adahiya)
+        // define hotkeys
     ]);
 
     return (
