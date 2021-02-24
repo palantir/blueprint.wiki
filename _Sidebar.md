@@ -10,6 +10,7 @@
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 - [ContextMenu2 migration](https://github.com/palantir/blueprint/wiki/ContextMenu2-migration)
 - [useHotkeys migration](https://github.com/palantir/blueprint/wiki/useHotkeys-migration)
+- [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
 - [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
 
 # Development
