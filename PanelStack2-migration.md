@@ -30,7 +30,7 @@ const initialPanel: Panel<PanelExampleProps>> = {
 -    component: PanelExample,
 +    renderPanel: PanelExample,
 +    // or, if it was a class component:
-+    renderPanel: p => <PanelExample {...p />,
++    renderPanel: p => <PanelExample {...p} />,
     title: "Panel 1",
 };
 ```
