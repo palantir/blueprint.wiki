@@ -13,24 +13,22 @@
 - The `Panel<T>` interface has changed to use a slightly more standard "render prop" pattern:
 
 ```diff
-import { Panel, PanelActions } from "@blueprintjs/core";
+import { Panel, PanelProps } from "@blueprintjs/core";
 
-interface PanelExampleProps {
-    ...
+interface ExampleInfo {
+    // ...
 }
 
-const PanelExample: React.FC<PanelExampleProps & PanelActions<PanelExampleProps> = props => {
-    ...
+const PanelExample: React.FC<PanelProps<ExampleInfo> = props => {
+    // ...
 };
 
-const initialPanel: Panel<PanelExampleProps>> = {
-    props: {
-        panelNumber: 1,
-    },
+const initialPanel: Panel<ExampleInfo>> = {
+    props: {},
 -    component: PanelExample,
 +    renderPanel: PanelExample,
 +    // or, if it was a class component:
 +    renderPanel: p => <PanelExample {...p} />,
-    title: "Panel 1",
+    title: "Example",
 };
 ```
