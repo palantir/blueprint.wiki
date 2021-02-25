@@ -7,9 +7,9 @@
 - The component type is now constrained by a generic type parameter. This change fixes issues like [#4272](https://github.com/palantir/blueprint/issues/4272).
   - As a JavaScript user, this does not affect you.
   - It is unlikely to require any changes for TypeScript consumers either, as the correct types will be inferred across the component API. 
-- Interface names have changed.
-  - `IPanel` -> `Panel`
-  - `IPanelProps` -> `PanelActions`
+- Interface names and type structure have changed slightly:
+  - `IPanel` -> `Panel<P>`
+  - `IPanelProps` -> `PanelProps<P>`
 - The `Panel<T>` interface has changed to use a slightly more standard "render prop" pattern:
 
 ```diff
