@@ -1,13 +1,15 @@
 Blueprint 4.0 is planned for release in March 2021. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, hopefully avoiding the kinds of conflicts which made the v1 → v3 transition difficult. Larger systemic changes to the design system may be targeted for Blueprint 5.x.
 
+To prepare for the 4.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
+
 # Feature overview
 
 * Full compatibility with React strict mode
     * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149))
     * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
 * Use Popper.js 2.0 ([#4023](https://github.com/palantir/blueprint/issues/4023))
-* No more decorator APIs, just components instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
-    * `@HotkeysTarget` -> `<HotkeysTarget>`
+* No more decorator APIs, just components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
+    * `@HotkeysTarget` -> `<HotkeysTarget>` / `useHotkeys`
     * `@ContextMenuTarget` -> `<ContextMenuTarget>`
 * Icons split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
 
