@@ -33,6 +33,7 @@
 
 # Archived pages
 
+- [What's New in 3.0](https://github.com/palantir/blueprint/wiki/What's-New-in-3.0)
+- [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
 - [Gulp build tasks](https://github.com/palantir/blueprint/wiki/Gulp-build-tasks)
 - [What's New in 2.0](https://github.com/palantir/blueprint/wiki/What's-New-in-Blueprint-2.0)
-- [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
