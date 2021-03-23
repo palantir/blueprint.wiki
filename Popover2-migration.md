@@ -5,9 +5,9 @@
 
 ### Notable changes compared to `<Popover>`:
 
-- The `position` prop is now `placement`, to match the [Popper.js options](https://popper.js.org/docs/v2/constructors/#options).
+- Positioning may be specified with either the `position` prop or the new `placement` prop. The latter maps directly to the [Popper.js placement options](https://popper.js.org/docs/v2/constructors/#options).
   - "placement" is similar to "position", with a [direct mapping](https://github.com/palantir/blueprint/blob/2d4d18825657d326a3fc2ff41b374e583b38b5f8/packages/core/src/components/popover/popoverMigrationUtils.ts#L27-L62) that involves changing some keywords if you are using the more advanced placement options.
-  - `@blueprintjs/core` v3.38.0+ includes support for `<Popover placement>` and `<Tooltip placement>`, so you may choose to try out the new prop semantics without switching completely to Popover2 first.
+  - `@blueprintjs/core` v3.38.0+ includes support for `<Popover placement>` and `<Tooltip placement>`, so you may choose to try out the new prop semantics before migrating to Popover2, if you wish.
 - There is no more `.bp3-popover-wrapper` wrapper element surrounding the target and overlay. This was a long-requested enhancement to the component DOM structure, as it makes styling the component and its children easier.
   - You may have to remove some redundant/excess styles which targeted the old DOM structure.
   - With `usePortal={true}`, just the target is rendered in place (overlay is rendered in a portal).
