@@ -12,6 +12,7 @@
 - [useHotkeys migration](https://github.com/palantir/blueprint/wiki/useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
 - [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
+- [ResizeSensor 4.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes)
 - [Table 4.0 changes](https://github.com/palantir/blueprint/wiki/Table-4.0-changes)
 
 # Development
