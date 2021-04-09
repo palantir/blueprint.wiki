@@ -3,6 +3,10 @@
 - `@blueprintjs/popover2` depends on React 16.8+. This is a stricter requirement than `@blueprintjs/core`.
 - This package also depends on v2.x of the `@popperjs/core` and `react-popper` libraries, while the core package depends on v1.x. Note that this means you will have two versions of Popper.js installed and possibly bundled into your application at runtime.
 
+### If you are going straight to `@blueprintjs/core` v4.0:
+
+Note that in addition to the changes listed below, the Popover component in v4.0 also uses the new ResizeSensor implementation, which has some breaking changes which apply to the child of Popover as well. See [ResizeSensor 4.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes).
+
 ### Notable changes compared to `<Popover>`:
 
 - Positioning may be specified with either the `position` prop or the new `placement` prop. The latter maps directly to the [Popper.js placement options](https://popper.js.org/docs/v2/constructors/#options).
