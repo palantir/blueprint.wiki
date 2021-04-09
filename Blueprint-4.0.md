@@ -24,10 +24,10 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 
 ## Other changes
 
-* Simplified, improved `<Tree>` component API ([#1437](https://github.com/palantir/blueprint/issues/1437))
 * Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
-* `elementRef` prop replaced by `ref` using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers))
-  * This applies to HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
+* Simpler, more straightforward React ref APIs. `elementRef` prop has been replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
+  * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
+  * `HTMLSelect`, `HTMLTable`, and `Tag` (these components are also now function components instead of class components, which is a slight break)
 * TypeScript consumers will need to enable `allowSyntheticDefaultImports` to compile Blueprint library typings
 
 ## Removal/migration of deprecated APIs
@@ -42,7 +42,7 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
   - Use `KeyAllowlist` / `KeyDenylist` instead.
 - `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
   - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
-- `Utils.createReactRef` is removed (deprecated since 3.43.0)
+- `Utils.createReactRef` and `ElementRefProps` are removed (deprecated since 3.43.0)
 - `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
   - Use the `position` prop on `<Drawer>` instead.
 - `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
