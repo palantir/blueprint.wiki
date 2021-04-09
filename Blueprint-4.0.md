@@ -30,6 +30,10 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
   * This applies to HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
 * TypeScript consumers will need to enable `allowSyntheticDefaultImports` to compile Blueprint library typings
 
+# Improvements & enhancements
+
+* `<Popover popoverRef>` prop now supports ref objects, not just ref callbacks
+
 
 ## Removal/migration of deprecated APIs
 
