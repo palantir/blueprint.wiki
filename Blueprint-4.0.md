@@ -14,7 +14,7 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 * Icons split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
 
 
-# Breaking changes
+# Breaking changes overview
 
 ## Major changes
 
@@ -42,6 +42,7 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
   - Use `KeyAllowlist` / `KeyDenylist` instead.
 - `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
   - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
+- `Utils.createReactRef` is removed (deprecated since 3.43.0)
 - `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
   - Use the `position` prop on `<Drawer>` instead.
 - `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
