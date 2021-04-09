@@ -27,6 +27,7 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 * Simplified, improved `<Tree>` component API ([#1437](https://github.com/palantir/blueprint/issues/1437))
 * Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
 * `elementRef` prop replaced by `ref` using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers))
+  * This applies to HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
 * TypeScript consumers will need to enable `allowSyntheticDefaultImports` to compile Blueprint library typings
 
 
