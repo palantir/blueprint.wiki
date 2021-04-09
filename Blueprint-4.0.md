@@ -30,11 +30,6 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
   * This applies to HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
 * TypeScript consumers will need to enable `allowSyntheticDefaultImports` to compile Blueprint library typings
 
-# Improvements & enhancements
-
-* `<Popover popoverRef>` prop now supports ref objects, not just ref callbacks
-
-
 ## Removal/migration of deprecated APIs
 
 ### core
@@ -59,6 +54,11 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
     - `onChange` is removed. We recommend unioning the type with (for example) `Pick<React.InputHTMLAttributes<HTMLInputElement>, "onChange">` to achieve the same outcome.
 - `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
   - Use `MenuItem` and `MenuDivider` instead.
+
+# Miscellaneous improvements & enhancements
+
+* `<Popover popoverRef>` prop now supports ref objects, not just ref callbacks
+* `ButtonProps` / `AnchorButtonProps` now include HTML attributes for buttons, so you may create reusable components which render `<Button>` / `<AnchorButton>` and expose this props type (you no longer have to type union with `React.HTMLAttributes`, etc.)
 
 
 # Not intended for this major version
