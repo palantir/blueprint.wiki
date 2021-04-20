@@ -55,6 +55,12 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
     - `onChange` is removed. We recommend unioning the type with (for example) `Pick<React.InputHTMLAttributes<HTMLInputElement>, "onChange">` to achieve the same outcome.
 - `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
   - Use `MenuItem` and `MenuDivider` instead.
+- `IConstructor` is removed (deprecated since 3.43.0)
+- `IElementRefProps` is removed (deprecated since 3.43.0)
+  - Use `ref` prop name and `React.forwardRef()` instead
+- `createReactRef` is removed in favor of React APIs (deprecated since 3.43.0)
+- `getDisplayName` is removed (deprecated since 3.43.0)
+- `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
 
 # Miscellaneous improvements & enhancements
 
