@@ -10,7 +10,7 @@
 - [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 - [ContextMenu2 migration](https://github.com/palantir/blueprint/wiki/ContextMenu2-migration)
-- [useHotkeys migration](https://github.com/palantir/blueprint/wiki/useHotkeys-migration)
+- [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
 - [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
 - [ResizeSensor 4.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes)
