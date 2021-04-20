@@ -1,3 +1,5 @@
+PanelStack in Blueprint v4.0 features some breaking changes compared to v3.0. To help you migrate to the new component, we've provided a new component called PanelStack2 in `@blueprintjs/core` v3.41.0+.
+
 ### Requirements
 
 - `<PanelStack2>` uses React hooks, so you must use React 16.8+, otherwise it will fail at runtime. `@blueprintjs/core` >=v3.39.0 <4.0.0 is lenient about its React peer dependency and will not enforce this constraint for you.
