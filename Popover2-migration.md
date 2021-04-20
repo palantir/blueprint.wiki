@@ -1,4 +1,6 @@
-### Requirements
+Popovers in Blueprint v4.0 feature some breaking changes compared to v3.0. To help you migrate to the new component, we've provided a new component called Popover2 in a new `@blueprintjs/popover2` package compatible with v3.x.
+
+### `@blueprintjs/popover2` Requirements
 
 - `@blueprintjs/popover2` depends on React 16.8+. This is a stricter requirement than `@blueprintjs/core`.
 - This package also depends on v2.x of the `@popperjs/core` and `react-popper` libraries, while the core package depends on v1.x. Note that this means you will have two versions of Popper.js installed and possibly bundled into your application at runtime.
