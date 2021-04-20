@@ -43,7 +43,8 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
   - Use `KeyAllowlist` / `KeyDenylist` instead.
 - `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
   - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
-- `Utils.createReactRef` and `ElementRefProps` are removed (deprecated since 3.43.0)
+- `Utils.createReactRef` and `IElementRefProps` are removed (deprecated since 3.43.0)
+  - Use `ref` prop name and `React.createRef`, `React.useRef`, `React.forwardRef()` instead
 - `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
   - Use the `position` prop on `<Drawer>` instead.
 - `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
@@ -56,8 +57,6 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 - `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
   - Use `MenuItem` and `MenuDivider` instead.
 - `IConstructor` is removed (deprecated since 3.43.0)
-- `IElementRefProps` is removed (deprecated since 3.43.0)
-  - Use `ref` prop name and `React.forwardRef()` instead
 - `createReactRef` is removed in favor of React APIs (deprecated since 3.43.0)
 - `getDisplayName` is removed (deprecated since 3.43.0)
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
