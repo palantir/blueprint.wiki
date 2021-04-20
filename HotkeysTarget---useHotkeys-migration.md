@@ -1,7 +1,9 @@
-### Requirements
+HotkeysTarget in Blueprint v4.0 features some breaking changes compared to v3.0. To help you migrate to the new component, we've provided a new component called HotkeysTarget2 in @blueprintjs/core v3.39.0+. Alternatively, you can switch to using the `useHotkeys` hook directly, which HotkeysTarget2 uses under the hood.
+
+### `HotkeysTarget` / `useHotkeys` Requirements
 
 - `useHotkeys` is a custom React hook, so you must use React 16.8+, otherwise it will fail at runtime. `@blueprintjs/core` >=v3.39.0 <4.0.0 is lenient about its React peer dependency and will not enforce this constraint for you.
-- You must configure `HotkeysProvider` near the root of your React component tree:
+- You __must__ configure `HotkeysProvider` near the root of your React component tree:
 
 ```tsx
 import { HotkeysProvider } from "@blueprintjs/core";
