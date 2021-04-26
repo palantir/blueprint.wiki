@@ -1,0 +1,3 @@
+Portals in Blueprint 4.0 are largely the same as v3.x, but they have been tweaked to use the stable React context API instead of the [legacy context API](https://reactjs.org/docs/legacy-context.html).
+
+Instead of the class component `getChildContext()` API which was expected to return `{ blueprintPortalClassName: string }` to customize the class name applied to all Blueprint 3.x portals in a given React tree, Blueprint 4.0 now provides a `PortalProvider` component you may use to define the same custom class. See the [v4.0 Portal context options documentation](https://blueprintjs.com/docs/versions/4/#core/components/portal.portal-context-options).
