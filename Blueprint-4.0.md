@@ -60,6 +60,8 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 - `createReactRef` is removed in favor of React APIs (deprecated since 3.43.0)
 - `getDisplayName` is removed (deprecated since 3.43.0)
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
+- `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
+  - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
 
 # Miscellaneous improvements & enhancements
 
