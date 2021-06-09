@@ -38,3 +38,28 @@ export default function HotkeysExample() {
     );
 }
 ```
+
+Alternatively, use HotkeysTarget2 inside a class component:
+
+```ts
+import { HotkeyConfig, HotkeysTarget2 } from "@blueprintjs/core";
+import React from "react";
+
+export default class extends React.Component {
+    private hotkeys: HotkeyConfig[] = [
+        // define hotkeys
+    ];
+
+    public render() {
+        return (
+            <HotkeysTarget2 hotkeys={this.hotkeys}>
+                {({ handleKeyDown, handleKeyUp }) => (
+                    <div className="my-hotkeys-example" onKeyDown={handleKeyDown} onKeyUp={handleKeyUp}>
+                        try me
+                    </div>
+                )}
+            </HotkeysTarget2>
+        );
+    }
+}
+```
