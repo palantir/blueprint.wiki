@@ -22,6 +22,7 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 * CSS namespace changed from `bp3-` to `bp4-`
 * TypeScript interfaces renamed to drop their `I` prefix ([reasons listed here](https://github.com/palantir/blueprint/pull/4580))
   * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x before going to v4.0 directly.
+  * There are some minor exceptions / special cases to this, see [Toaster 4.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-4.0-changes).
 
 ## Other changes
 
