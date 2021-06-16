@@ -2,6 +2,8 @@ Blueprint 4.0 is planned for release in mid-2021. It will include fixes and impr
 
 To prepare for the 4.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
 
+[Latest 4.0 pre-release documentation here &rarr;](https://blueprintjs.com/docs/versions/4/)
+
 # Feature overview
 
 * Full compatibility with React strict mode
