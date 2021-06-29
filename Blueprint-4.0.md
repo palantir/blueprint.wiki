@@ -65,6 +65,8 @@ To prepare for the 4.0 release, you should check out the Migration guides linked
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
 - `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
   - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
+- `IconProps.iconSize` is removed (deprecated since 3.47.0)
+  - Use the `size` prop on `<Icon>` instead.
 
 # Miscellaneous improvements & enhancements
 
