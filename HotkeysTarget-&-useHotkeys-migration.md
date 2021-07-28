@@ -63,3 +63,12 @@ export default class extends React.Component {
     }
 }
 ```
+
+### Important for `@blueprintjs/table` users
+
+The new hotkeys API renders its help dialog (shown by pressing the <kbd>?</kbd> key) differently from the old `@HotkeysTarget` API. As such, you may find yourself with multiple hotkeys dialogs rendered if you mix the old and new APIs ([#4789](https://github.com/palantir/blueprint/issues/4789) has more details on this issue). If you use `@blueprintjs/table`, you may be using the old hotkeys dialog API indirectly when you render a `<Table>`. So, __to fully migrate to the new hotkeys API, you must__:
+
+- upgrade to `@blueprintjs/table` v3.9.0+
+- migrate from `<Table>` to `<Table2>` ([see docs](https://blueprintjs.com/docs/#table/table2))
+- migrate from `<EditableCell>` to `<EditableCell2>` (no API changes)
+
