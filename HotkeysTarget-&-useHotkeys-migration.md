@@ -18,6 +18,8 @@ ReactDOM.render(
 );
 ```
 
+- If you use `@blueprintjs/table`, [see this section below &darr;](#important-for-blueprintjstable-users)
+
 ### Notable changes compared to `HotkeysTarget`
 
 The hotkeys API has been overhauled to use modern React APIs. It now works with function components and no longer requires your build system to support decorators.
