@@ -75,4 +75,9 @@ Note that in addition to the changes listed below, the Popover component in v4.0
 + rootBoundary="viewport"
 ```
 
+```diff
+- boundary="window"
++ rootBoundary="document"
+```
+
 - The `portalClassName` prop behavior has changed to better match its intent. It now applies the class to the Portal container element rather than the Overlay rendered by Popover2 / Tooltip2. [See #4511](https://github.com/palantir/blueprint/issues/4511).
