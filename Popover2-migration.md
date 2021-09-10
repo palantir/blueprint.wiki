@@ -81,3 +81,5 @@ Note that in addition to the changes listed below, the Popover component in v4.0
 ```
 
 - The `portalClassName` prop behavior has changed to better match its intent. It now applies the class to the Portal container element rather than the Overlay rendered by Popover2 / Tooltip2. [See #4511](https://github.com/palantir/blueprint/issues/4511).
+
+- Previous CSS class names such as `POPOVER_CONTENT_SIZING` need to be switched to the popover2 variant (from `@blueprintjs/popover2`), e.g. `POPOVER2_CONTENT_SIZING`
