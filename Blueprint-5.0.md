@@ -1,8 +1,8 @@
-Blueprint 4.0 is planned for release in mid-2021. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult. Larger systemic changes to the design system may be targeted for Blueprint 5.x.
+Blueprint 5.0 is planned for release in late 2021. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult.
 
-To prepare for the 4.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
+To prepare for the 5.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
 
-[Latest 4.0 pre-release documentation here &rarr;](https://blueprintjs.com/docs/versions/4/)
+[Latest 5.0 pre-release documentation here &rarr;](https://blueprintjs.com/docs/versions/5/)
 
 # Feature overview
 
