@@ -21,7 +21,6 @@
   - Use the `condensed` prop instead.
 - `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
   - Use `MenuItem` and `MenuDivider` instead.
-- `IConstructor` is removed (deprecated since 3.43.0)
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
 - `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
   - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
