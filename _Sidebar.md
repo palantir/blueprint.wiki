@@ -6,17 +6,21 @@
 - [3.x Changelog (latest)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
 - [3.x Changelog (2018-2019)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932019))
 
-# Migration guides
+# v4.0 migration guides
 
 - [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
+
+# v5.0 migration guides
+
+- [v5.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-5.0)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 - [ContextMenu2 migration](https://github.com/palantir/blueprint/wiki/ContextMenu2-migration)
 - [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
-- [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
-- [ResizeSensor 4.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes)
-- [Toaster 4.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-4.0-changes)
-- [Table 4.0 changes](https://github.com/palantir/blueprint/wiki/Table-4.0-changes)
+- [Icons 5.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
+- [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes)
+- [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-4.0-changes)
+- [Table 5.0 changes](https://github.com/palantir/blueprint/wiki/Table-4.0-changes)
 
 # Development
 
