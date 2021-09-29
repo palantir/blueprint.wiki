@@ -5,8 +5,7 @@
 * React 16.8+ required
 * CSS namespace changed from `bp3-` to `bp4-`
 * Icons build pipeline has been revamped, so icon font support is restored
-  * TODO(adahiya)
-
+  * See [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes) for more info
 ## Removal/migration of deprecated APIs
 
 ### core
