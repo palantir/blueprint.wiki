@@ -13,8 +13,8 @@
   - Use `KeyAllowlist` / `KeyDenylist` instead.
 - `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
   - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
-- `Utils.createReactRef` and `IElementRefProps` are removed (deprecated since 3.43.0)
-  - Use `ref` prop name and `React.createRef`, `React.useRef`, `React.forwardRef()` instead
+- `Utils.createReactRef` is removed (deprecated since 3.43.0)
+  - Use `React.createRef`, `React.useRef`, `React.forwardRef()` instead
 - `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
   - Use the `position` prop on `<Drawer>` instead.
 - `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
