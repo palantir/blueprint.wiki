@@ -1,4 +1,3 @@
-# Breaking changes overview
 
 ## Major changes
 
