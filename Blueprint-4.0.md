@@ -25,5 +25,4 @@
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
 - `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
   - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
-- `IconProps.iconSize` is removed (deprecated since 3.47.0)
-  - Use the `size` prop on `<Icon>` instead.
+
