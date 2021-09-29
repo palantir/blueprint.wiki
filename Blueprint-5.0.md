@@ -46,6 +46,7 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 - `IControlledProps2` is now `ControlledProps` (deprecated since 3.37.0)
   - compared to `IControlledProps`:
     - `onChange` is removed. We recommend unioning the type with (for example) `Pick<React.InputHTMLAttributes<HTMLInputElement>, "onChange">` to achieve the same outcome.
+- `IConstructor` is removed (deprecated since 3.43.0)
 - `getDisplayName` is removed (deprecated since 3.43.0)
 - `<Icon iconSize>` prop is removed (deprecated since 3.47.0)
   - Use the `size` prop on `<Icon>` instead.
