@@ -20,11 +20,10 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 
 ## Major changes
 
-* React 16.8+ required
-* CSS namespace changed from `bp3-` to `bp4-`
+* CSS namespace changed from `bp4-` to `bp5-`
 * TypeScript interfaces renamed to drop their `I` prefix ([reasons listed here](https://github.com/palantir/blueprint/pull/4580))
-  * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x before going to v4.0 directly.
-  * There are some minor exceptions / special cases to this, see [Toaster 4.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-4.0-changes).
+  * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x or v4.x before going to v5.0 directly.
+  * There are some minor exceptions / special cases to this, see [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes).
 
 ## Other changes
 
@@ -42,31 +41,12 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
   - Use `<OverflowList>` instead.
 - `Classes.SELECT` is removed (deprecated since 3.0.0)
   - Use `<HTMLSelect>` or `Classes.HTML_SELECT` instead.
-- `IKeyWhitelist` and `IKeyBlacklist` are removed (deprecated since 3.30.0)
-  - Use `KeyAllowlist` / `KeyDenylist` instead.
-- `Utils.safeInvoke` and `Utils.safeInvokeOrValue` are removed (deprecated since 3.32.0)
-  - Use TypeScript optional call operator `?.()` instead ([available since TS 3.7](https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html)).
-- `Utils.createReactRef` and `IElementRefProps` are removed (deprecated since 3.43.0)
-  - Use `ref` prop name and `React.createRef`, `React.useRef`, `React.forwardRef()` instead
-- `IDrawerProps.vertical` is removed (deprecated since 3.15.0)
-  - Use the `position` prop on `<Drawer>` instead.
-- `<HTMLTable>` component `small` prop is removed (deprecated since 3.6.0)
-  - Use the `condensed` prop instead.
 - `AbstractComponent` and `AbstractPureComponent` are replaced by their “v2” counterparts (deprecated since 3.19.0)
   - The new implementations no longer use deprecated React lifecycle methods.
 - `IControlledProps2` is now `ControlledProps` (deprecated since 3.37.0)
   - compared to `IControlledProps`:
     - `onChange` is removed. We recommend unioning the type with (for example) `Pick<React.InputHTMLAttributes<HTMLInputElement>, "onChange">` to achieve the same outcome.
-- `Menu.Item` and `Menu.Divider` are removed (deprecated since 3.38.0, see [#3829](https://github.com/palantir/blueprint/issues/3829))
-  - Use `MenuItem` and `MenuDivider` instead.
-- `IConstructor` is removed (deprecated since 3.43.0)
-- `createReactRef` is removed in favor of React APIs (deprecated since 3.43.0)
 - `getDisplayName` is removed (deprecated since 3.43.0)
-- `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
-- `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
-  - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
-- `IconProps.iconSize` is removed (deprecated since 3.47.0)
-  - Use the `size` prop on `<Icon>` instead.
 
 # Miscellaneous improvements & enhancements
 
@@ -78,8 +58,5 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 # Not intended for this major version
 
 * CSS Modules ([#248](https://github.com/palantir/blueprint/issues/248))
-    * Will aim for 5.x release to support custom theming
-* Removal of icon fonts
-    * This was initially planned for 4.x and we started deprecating the icon fonts in Fall 2020. But it looks like we can continue supporting them with minimal visual breaks and maintenance cost by using the right tooling, such as [this icon font generation library](https://github.com/tancredi/fantasticon).
 
 
