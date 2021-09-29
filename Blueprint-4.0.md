@@ -25,4 +25,4 @@
 - `LifecycleCompatPolyfill` type is removed (deprecated since 3.43.0)
 - `Icon.SIZE_*`, `Drawer.SIZE_*`, `Spinner.SIZE_*` constants removed (deprecated since 3.44.1)
   - Use `IconSize`, `DrawerSize`, and `SpinnerSize`, respectively, instead
-
+- `Classes.FIXED_POSITIONING_CONTAINING_BLOCK` is removed (deprecated since 3.45.0; this was only required for `<ContextMenu2>` positioning for a very brief period of time)
