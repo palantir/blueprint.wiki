@@ -50,6 +50,12 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 - `getDisplayName` is removed (deprecated since 3.43.0)
 - `<Icon iconSize>` prop is removed (deprecated since 3.47.0)
   - Use the `size` prop on `<Icon>` instead.
+- `IElementRefProps` is removed (deprecated since 3.43.0)
+  - Components use `ref` prop name instead
+
+### datetime
+
+- `<DateTimePicker>` is removed (deprecated since 3.4.0)
 
 # Miscellaneous improvements & enhancements
 
