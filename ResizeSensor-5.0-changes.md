@@ -1,4 +1,4 @@
-ResizeSensor in Blueprint v4.0 features some breaking changes compared to v3.0. Although you may not use this component directly, it is used in other components like Popover and Tooltip. To help you migrate to the new implementation, @blueprintjs/popover2 v3.x contains a new component called ResizeSensor2 (which, in turn, is used in Popover2).
+ResizeSensor in Blueprint v5.0 features some breaking changes compared to v4.0. Although you may not use this component directly, it is used in other components like Popover and Tooltip. To help you migrate to the new implementation, @blueprintjs/popover2 v4.x contains a new component called ResizeSensor2 (which, in turn, is used in Popover2).
 
 ⚠️ The breaking changes listed below apply to direct usage of `<ResizeSensor2>` and [advanced Popover2/Tooltip2 usage via `renderTarget`](https://blueprintjs.com/docs/#popover2-package/popover2.structure) (e.g. `<Popover2 renderTarget={...}>` and `<Tooltip2 renderTarget={...}>`). Standard usage of Popover2/Tooltip2 does not require any intervention since those components inject a ResizeSensor2-compatible wrapper DOM element for you.
 
