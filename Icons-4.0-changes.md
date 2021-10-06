@@ -2,6 +2,10 @@ The icons build pipeline has been refactored in `@blueprintjs/icons` v4.0. We no
 
 This change in tooling comes with small breaking changes, listed in order of likelihood for impacting your code base:
 
+- The names of the icon fonts have changed:
+  - Previously, "Icons16" and "Icons20"
+  - Now, "blueprint-icons-16" and "blueprint-icons-20"
+
 - The icons metadata file has moved:
   - Previously, it was published at the path `@blueprintjs/icons/resources/icons/icons.json`
   - Now, it lives at `@blueprintjs/icons/icons.json`
