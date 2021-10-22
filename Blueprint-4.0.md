@@ -1,6 +1,9 @@
 
 ## Major changes
 
+* Modernized color palette
+  * More "mature" grays, primary colors, and secondary colors
+  * Improved component accessibility by meeting color contrast standards in accordance with WCAG 2.0 guidelines ([1.4.3 Minimum Contrast](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html))
 * React 16.8+ required
 * CSS namespace changed from `bp3-` to `bp4-`
 * Icons build pipeline has been revamped, so icon font support is restored
