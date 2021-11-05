@@ -8,6 +8,26 @@
 * CSS namespace changed from `bp3-` to `bp4-`
 * Icons build pipeline has been revamped, so icon font support is restored
   * See [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes) for more info
+
+## Component visual design changes
+
+Some components have visual design changes which deserve special mention and consideration during the upgrade. If you are applying custom CSS on top of these components, you should revisit those styles and ensure they are adapted for Blueprint v4.
+
+### Button with "warning" intent
+
+Before / After:
+
+<img width="107" alt="Screen Shot 2021-11-05 at 12 05 10 PM" src="https://user-images.githubusercontent.com/723999/140541672-b697f5e4-4407-4c20-840b-2b72c66cc21b.png">
+<img width="107" alt="Screen Shot 2021-11-05 at 12 05 33 PM" src="https://user-images.githubusercontent.com/723999/140541670-f697fb75-2db4-4105-8cf4-aeb890eb6cfb.png">
+
+### MenuItem active styles
+
+Before / After:
+
+![2021-11-05 12 07 05](https://user-images.githubusercontent.com/723999/140541942-2c12c0c5-62ac-42ca-9e26-47041bae90a7.gif)
+![2021-11-05 12 07 31](https://user-images.githubusercontent.com/723999/140541949-d5743e55-b181-4e28-bf14-126f42073ec9.gif)
+
+
 ## Removal/migration of deprecated APIs
 
 ### core
