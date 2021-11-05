@@ -16,7 +16,7 @@ Although we have designed a mechanism to apply the “v5.0“ colors on top of t
 This is only a semantic change in what “v4” and “v5” mean for Blueprint, and we don’t lose any work we’ve done up to this point. The major version plan now becomes:
 
 * v4.0 includes color changes with the modern color palette.
-* v5.0 includes all the API breaks which originally planned for v4.0 as outlined in [Blueprint 4.0 Overview](https://github.com/palantir/blueprint/wiki/Blueprint-4.0).
+* v5.0 includes all the API breaks which originally planned for v4.0 as outlined in ~[Blueprint 4.0 Overview](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)~ (edit: this content has moved to [Blueprint 5.0 Overview](https://github.com/palantir/blueprint/wiki/Blueprint-5.0)).
 
 The advantages here are that applications can take the new colors without relying on a “forked” version of the CSS.
 
