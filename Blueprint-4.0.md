@@ -13,14 +13,33 @@
 
 Some components have visual design changes which deserve special mention and consideration during the upgrade. If you are applying custom CSS on top of these components, you should revisit those styles and ensure they are adapted for Blueprint v4.
 
+### Text inputs
+
+_Borders are more prominent to improve contrast_.
+
+Before (light/dark):
+
+<img width="229" alt="Screen Shot 2021-11-05 at 12 11 15 PM" src="https://user-images.githubusercontent.com/723999/140542489-4a7f99f1-657c-424c-a085-7df4179868bd.png">
+<img width="231" alt="Screen Shot 2021-11-05 at 12 11 20 PM" src="https://user-images.githubusercontent.com/723999/140542488-1ae429ad-89c3-4538-9a8f-ac6168ea7d2e.png">
+
+After (light/dark):
+
+<img width="222" alt="Screen Shot 2021-11-05 at 12 11 24 PM" src="https://user-images.githubusercontent.com/723999/140542487-30eeb8dd-c536-40fd-9ee1-a419ccbf6755.png">
+<img width="224" alt="Screen Shot 2021-11-05 at 12 11 27 PM" src="https://user-images.githubusercontent.com/723999/140542486-305cbe81-867b-40fe-bb39-3a06621396f7.png">
+
+
 ### Button with "warning" intent
+
+_Text color is inverted to improve contrast_.
 
 Before / After:
 
 <img width="107" alt="Screen Shot 2021-11-05 at 12 05 10 PM" src="https://user-images.githubusercontent.com/723999/140541672-b697f5e4-4407-4c20-840b-2b72c66cc21b.png">
 <img width="107" alt="Screen Shot 2021-11-05 at 12 05 33 PM" src="https://user-images.githubusercontent.com/723999/140541670-f697fb75-2db4-4105-8cf4-aeb890eb6cfb.png">
 
-### MenuItem active styles
+### MenuItem interactive styles
+
+_Background is no longer inverted for hover / selection state_.
 
 Before / After:
 
