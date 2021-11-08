@@ -22,10 +22,10 @@ This change in tooling comes with small breaking changes, listed in order of lik
     ```
 
     ```ts
-    import { IconCodepoints } from "@blueprintjs/icons";
+    import { getIconContentString } from "@blueprintjs/icons";
 
     // TypeScript example...
-    IconCodepoints["arrow-right"];
+    getIconContentString("arrow-right");
     ```
 
 - Sass variables and mixin names have been changed to remove the `pt-` prefix, swapping for `bp-` instead.
