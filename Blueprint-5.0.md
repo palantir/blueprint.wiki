@@ -59,8 +59,8 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 
 # Miscellaneous improvements & enhancements
 
-* `<ResizeSensor>` now supports React strict mode, but this means it must be stricter about its children, see [ResizeSensor 4.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-4.0-changes)
-* `<Portal>` has switched to use the stable React context API instead of the legacy API. [See Portal 4.0 changes](https://github.com/palantir/blueprint/wiki/Portal-4.0-changes)
+* `<ResizeSensor>` now supports React strict mode, but this means it must be stricter about its children, see [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
+* `<Portal>` has switched to use the stable React context API instead of the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
 * `<Popover popoverRef>` prop now supports ref objects, not just ref callbacks
 * `ButtonProps` / `AnchorButtonProps` now include HTML attributes for buttons, so you may create reusable components which render `<Button>` / `<AnchorButton>` and expose this props type (you no longer have to type union with `React.HTMLAttributes`, etc.)
 
