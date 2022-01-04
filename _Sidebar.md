@@ -4,7 +4,7 @@
 - [4.x Changelog](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
 - [v4.0 & v5.0 major version semantic swap](https://github.com/palantir/blueprint/wiki/Blueprint-v4.0-&-v5.0-semantic-swap)
 - [3.x Changelog (latest)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
-- [3.x Changelog (2018-2019)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932019))
+- [3.x Changelog (2018-2020)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932020))
 
 # v4.0 migration guides
 
