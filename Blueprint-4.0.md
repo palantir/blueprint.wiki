@@ -1,4 +1,4 @@
-[Full changelog here &rarr;](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
+[Full changelog of v4.0.0-beta.x and v4.0.0-rc.x releases here &rarr;](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
 
 ## Major changes
 
