@@ -1,3 +1,4 @@
+[Full changelog here &rarr;](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
 
 ## Major changes
 
