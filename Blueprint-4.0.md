@@ -24,8 +24,8 @@ Before (light/dark):
 
 After (light/dark):
 
-<img width="222" alt="Screen Shot 2021-11-05 at 12 11 24 PM" src="https://user-images.githubusercontent.com/723999/140542487-30eeb8dd-c536-40fd-9ee1-a419ccbf6755.png">
-<img width="224" alt="Screen Shot 2021-11-05 at 12 11 27 PM" src="https://user-images.githubusercontent.com/723999/140542486-305cbe81-867b-40fe-bb39-3a06621396f7.png">
+<img width="232" alt="image" src="https://user-images.githubusercontent.com/723999/157273407-582d7795-438f-4617-80ae-7c02a4edc959.png">
+<img width="235" alt="image" src="https://user-images.githubusercontent.com/723999/157273461-1ece34a0-4a0d-4ae6-807b-5bf6d521e424.png">
 
 
 ### Button with "warning" intent
