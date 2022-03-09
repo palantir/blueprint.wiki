@@ -7,11 +7,11 @@ Refer to the [Blueprint 2.0 migration guide](https://github.com/palantir/bluepri
 
 ### Before: TSLint rules
 
-[Enable the **`blueprint-classes-constants`** TSLint rule](https://www.npmjs.com/package/@blueprintjs/tslint-config) to detect hardcoded string literals and migrate those to use `Classes` constants.
+You may want to [enable the **`blueprint-classes-constants`** TSLint rule](https://www.npmjs.com/package/@blueprintjs/tslint-config) to detect hardcoded string literals in JS/TS code and migrate those to use `Classes` constants.
 
-This is critical as **3.0.0 no longer uses the `pt-` prefix for class names.** It has been changed to `bp3-` to avoid conflict, and will continue to change in future major versions. Using the `Classes` constants is the forward-proof solution here as those names will remain the same as namespaces change. And if those names do change, they're much easier to detect and can even be validated by the TypeScript compiler.
+**3.0.0 no longer uses the `pt-` prefix for class names.** It has been changed to `bp3-` to avoid conflicts when multiple Blueprint versions are on the same page. It will continue to change in future major versions. Using the `Classes` constants is the forward-proof solution here as those names will remain the same as namespaces change. And if those names do change, they're much easier to detect and can even be validated by the TypeScript compiler.
 
-🛑 Resolve lint failures before upgrading Blueprint packages. It'll make the style upgrade a whole heck of a lot friendlier.
+🛑 Resolve lint failures before upgrading Blueprint packages. It'll make the style upgrade a lot friendlier.
 
 ### 1. Installation
 
@@ -37,7 +37,7 @@ $(npm bin)/upgrade-blueprint-3.0.0-rename --path=path/to/src
 
 ### 3. Manual migrations
 
-At this point, most of the API breaks should be addressed. The release notes and your CI build are your best friends at this point. All that remains is to audit your app to ensure that it performs as expected.
+At this point, most of the API breaks should be addressed. Get your build passing and audit your newly upgraded app to ensure that it performs as expected. If things look out of place or don't work as expected, you may need to revisit the release notes to make sure you didn't miss any breaks.
 
 ### 4. SVG icons
 
