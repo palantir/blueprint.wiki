@@ -231,9 +231,10 @@ Breaking changes are highlighted with icons:
 
 - Use the provided migration script to refactor Sass, JS, and TS code automatically to address some of the API breaks.
   ```sh
+  # After installing the latest v1.x version of Blueprint,
   # the following script will now appear in your `npm bin` directory.
   # run it with --help for full usage instructions.
-  ./upgrade-blueprint-2.0.0-rename --help
+  ./node_modules/.bin/upgrade-blueprint-2.0.0-rename --help
   ```
 - Import the **@blueprintjs/icons** CSS file alongside blueprint.css
 
