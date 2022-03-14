@@ -107,7 +107,7 @@ Now we'll setup the `src/` folder.
 2. Have an `index.ts` file that imports or otherwise runs all your tests.
 3. Copy/paste `test/isotest.js` from `datetime`. You can usually just use it as is (replacing the `datetime` package name). This is to hook up Blueprint's isomorphic testing framework to ensure your package components can render from the server-side.
 
-# Blueprint-wide setup
+# Repo-wide setup
 
 💁 Confirm that things are hooked up by running `yarn verify` from the top-level folder.
 
