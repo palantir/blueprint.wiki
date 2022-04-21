@@ -16,7 +16,7 @@ Yes! The components are built using React, but their APIs can be accessed using 
 
 Blueprint ships with a traditional global CSS stylesheet for a few reasons:
 
-- Tooling for inline styles is pretty nascent (as of 2016, there is no clear standard for CSS in JS), while Sass and Stylelint are great tools we loved using.
+- Tooling for inline styles was pretty nascent when the library was originally created (in 2016, there was no clear standard for CSS-in-JS), while Sass and Stylelint continue to be great tools with a mature ecosystem.
 - Regular CSS is easier for developers to override and theme&mdash;this is especially important when authoring a _library_ instead of an _application_. We have some use cases where we want to allow consumers to do this _after_ build time, which is cumbersome to do with inline styles that are applied in an application's JS bundle.
 
 Additional notes:
@@ -27,7 +27,7 @@ Additional notes:
 
 ### 5. Does Blueprint support server-side rendering?
 
-Update (Dec 13 2016): Blueprint components now support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0. Please file issues if you notice any regressions in SSR support. Original issue [#131](https://github.com/palantir/blueprint/issues/131).
+Yes. Blueprint components support SSR / isomorphic rendering as of `@blueprintjs/core` v1.4.0. Please file issues if you notice any regressions in SSR support.
 
 ### 6. How do I disable / minimize CSS transitions on components?
 
