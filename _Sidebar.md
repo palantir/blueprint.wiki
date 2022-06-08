@@ -21,6 +21,7 @@
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
 - [Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
 - [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
+- [Select2, Suggest2, MultiSelect2 5.0 changes](https://github.com/palantir/blueprint/wiki/Select2,-Suggest2,-MultiSelect2-migration)
 - [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes)
 - [Table 5.0 changes](https://github.com/palantir/blueprint/wiki/Table-5.0-changes)
 
