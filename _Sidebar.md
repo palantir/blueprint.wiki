@@ -17,6 +17,7 @@
 - [v5.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-5.0)
 - [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration)
 - [ContextMenu2 migration](https://github.com/palantir/blueprint/wiki/ContextMenu2-migration)
+- [DateInput2, TimezonePicker2 migration](https://github.com/palantir/blueprint/wiki/DateInput2,-TimezonePicker2-migration)
 - [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
 - [Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
