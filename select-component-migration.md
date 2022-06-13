@@ -14,6 +14,7 @@ Replacement for [Select](https://blueprintjs.com/docs/#select/select-component),
 - The type of `popoverProps` has changed to `Popover2Props`, which means a few properties have changed. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
   - popover positioning may be specified with "placement" or "position"
   - `boundary` has been replaced with `rootBoundary`, which better matches popper.js' definition of what a "boundary" is
+  - `modifiers` type has changed
 - New prop `popoverContentProps` allows forwarding props to the popover content wrapper element.
 - New prop `popoverRef` allows access to the Popover2 component instance.
 - In general, accessibility markup has been improved.
