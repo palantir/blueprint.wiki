@@ -14,6 +14,10 @@ Replacement for [TimezonePicker](https://blueprintjs.com/docs/#timezone/timezone
 - Component name has changed to better match semantic naming patterns of other Blueprint components:
   - It is a specialized _select_ component, not a _picker_ component.
   - Note that we use the term "picker" to refer to DatePicker / DateRangePicker, which do not rely on popovers.
+- New name means that class names have changed:
+  - `.bp4-timezone-picker` &rarr; `.bp4-timezone-select`
+  - `.bp4-timezone-picker-popover` &rarr; `.bp4-timezone-select-popover`
+  - ℹ️ remember to always use the `$bp-ns` variable in Sass and the `Classes` constants in TS/JS when referencing Blueprint class names
 - Component uses Select2 instead of Select, so there are some DOM changes &mdash; see [Select2 migration](https://github.com/palantir/blueprint/wiki/select-component-migration#select2) for more info.
 - New prop `fill` matches behavior of `<Select fill>`.
 - New prop `valueDisplayFormat` controls how the selected timezone label will be rendered in the default button target (if `children` is left undefined).
@@ -22,3 +26,28 @@ Replacement for [TimezonePicker](https://blueprintjs.com/docs/#timezone/timezone
   - `boundary` has been replaced with `rootBoundary`, which better matches popper.js' definition of what a "boundary" is
   - `modifiers` type has changed
   - `targetClassName` and `targetTagName` properties have been removed
+
+#### Target DOM changes
+
+```diff
+- <span class="bp4-popover-wrapper bp4-timezone-picker">
+-   <span aria-haspopup="true" class="bp4-popover-target">
+-     <div class="">
+-       <button type="button" class="bp4-button">
+-         ...
+-       </button>
+-     </div>
+-   </span>
+- </span>
++ <div
++   aria-controls="listbox-1"
++   aria-expanded="false"
++   aria-haspopup="listbox"
++   class="bp4-timezone-select bp4-popover2-target"
++   role="combobox"
++ >
++   <button type="button" class="bp4-button">
++     ...
++   </button>
++ </div>
+```
