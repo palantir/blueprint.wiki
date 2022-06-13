@@ -47,9 +47,34 @@ Replacement for [Select](https://blueprintjs.com/docs/#select/select-component),
 
 ### [Suggest2](https://blueprintjs.com/docs/#select/suggest2)
 
-Replacement for [Suggest](https://blueprintjs.com/docs/#select/suggest).
+Replacement for [Suggest](https://blueprintjs.com/docs/#select/suggest) with the same notable changes as Select2, and also:
+- The popover element no longer uses the `.bp4-select-popover` class, but rather the new, more specific `.bp4-suggest-popover` class.
 
-> TODO(adahiya)
+#### Target DOM changes
+
+```diff
+- <span class="bp4-popover-wrapper">
+-   <span aria-haspopup="true" class="bp4-popover-target">
+-     <div class="bp4-input-group">
+-       <input type="text" autocomplete="off" placeholder="Search..." class="bp4-input" value="">
+-     </div>
+-   </span>
+- </span>
++ <div class="bp4-input-group bp4-popover2-target bp4-popover2-open">
++   <input
++     aria-autocomplete="list"
++     aria-controls="listbox-1"
++     aria-expanded="true"
++     aria-haspopup="listbox"
++     autocomplete="off"
++     class="bp4-input"
++     placeholder="Search..."
++     role="combobox"
++     type="text"
++     value=""
++   >
++ </div>
+```
 
 ### [MultiSelect2](https://blueprintjs.com/docs/#select/multi-select2)
 
