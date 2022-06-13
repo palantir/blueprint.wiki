@@ -80,6 +80,11 @@ Note that in addition to the changes listed below, the Popover component in v5.0
 + rootBoundary="document"
 ```
 
+- [Popper.js modifiers](https://popper.js.org/docs/v2/modifiers/) are slightly different in v2, so the `modifiers` prop type has changed.
+  - Enabling/disabling modifiers still has the same API (e.g. `modifiers={{ flip: { enabled: false }}`)
+  - Modifier options have moved to the `options` property, so `modifiers={{ flip: { padding: 10 }}` now becomes `modifiers={{ flip: { options: { padding: 10 }}}}`
+  - Click through to the TS type definitions for more information.
+
 - The `portalClassName` prop behavior has changed to better match its intent. It now applies the class to the Portal container element rather than the Overlay rendered by Popover2 / Tooltip2. [See #4511](https://github.com/palantir/blueprint/issues/4511).
 
 - Previous CSS class names such as `POPOVER_CONTENT_SIZING` need to be switched to the popover2 variant (from `@blueprintjs/popover2`), e.g. `POPOVER2_CONTENT_SIZING`
