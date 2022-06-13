@@ -8,7 +8,7 @@ Replacement for [Select](https://blueprintjs.com/docs/#select/select-component).
 
 > TODO(adahiya)
 
-### [Suggest2](https://blueprintjs.com/docs/#select/suggest2
+### [Suggest2](https://blueprintjs.com/docs/#select/suggest2)
 
 Replacement for [Suggest](https://blueprintjs.com/docs/#select/suggest).
 
