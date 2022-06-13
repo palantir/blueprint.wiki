@@ -78,8 +78,7 @@ Replacement for [Suggest](https://blueprintjs.com/docs/#select/suggest) with the
 
 ### [MultiSelect2](https://blueprintjs.com/docs/#select/multi-select2)
 
-Replacement for [MultiSelect](https://blueprintjs.com/docs/#select/multi-select) with the [same notable changes as Select2](#select2), and also:
-- The popover element no longer uses the `.bp4-select-popover` class, but rather the new, more specific `.bp4-suggest-popover` class.
+Replacement for [MultiSelect](https://blueprintjs.com/docs/#select/multi-select) with the [same notable changes as Select2](#select2).
 
 #### Target DOM changes
 
