@@ -4,7 +4,7 @@ These components are available in the existing [__@blueprintjs/select__ package]
 
 ### [Select2](https://blueprintjs.com/docs/#select/select2)
 
-Replacement for [Select](https://blueprintjs.com/docs/#select/select-component), with notable changes:
+Replacement for [Select](https://blueprintjs.com/docs/#select/select-component), with notable changes (these also apply to Suggest2 and MultiSelect2):
 - There is no more `.bp4-popover-wrapper` element.
 - Class names on some rendered elements have changed to their Popover2 replacements:
   - `.bp4-popover-target` &rarr; `.bp4-popover2-target`
