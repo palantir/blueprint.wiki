@@ -20,7 +20,6 @@ Replacement for [TimezonePicker](https://blueprintjs.com/docs/#timezone/timezone
   - ℹ️ remember to always use the `$bp-ns` variable in Sass and the `Classes` constants in TS/JS when referencing Blueprint class names
 - Component uses Select2 instead of Select, so there are some DOM changes &mdash; see [Select2 migration](https://github.com/palantir/blueprint/wiki/select-component-migration#select2) for more info.
 - New prop `fill` matches behavior of `<Select fill>`.
-- New prop `valueDisplayFormat` controls how the selected timezone label will be rendered in the default button target (if `children` is left undefined).
 - The type of `popoverProps` has changed to `Popover2Props`, which means a few properties have changed. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
   - popover positioning may be specified with "placement" or "position"
   - `boundary` has been replaced with `rootBoundary`, which better matches popper.js' definition of what a "boundary" is
