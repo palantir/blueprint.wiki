@@ -6,7 +6,7 @@
     - If starting a collaborative or long-lived feature branch, use the naming scheme `feature/<short-description>`.
 1. Run `yarn verify`.
     - If there are errors during this process, it usually helps to dive into each individual package and run the failing build script to debug it.
-        - We recommend this approach in general for all developers after your first time building the Blueprint repo.
+        - We recommend this approach in general for all developers after your first time building the Blueprint repo (instead of `yarn verify` at the root).
         - For example, try `cd packages/core` and run `yarn test` / `yarn lint` individually in that package.
     - Fix any build errors (caused by merge conflicts, broken unit tests, failed linting, etc.) until the server starts successfully.
 1. Use the development script relevant to your work (detailed in the README).
