@@ -28,6 +28,20 @@ After (light/dark):
 <img width="232" alt="image" src="https://user-images.githubusercontent.com/723999/157273407-582d7795-438f-4617-80ae-7c02a4edc959.png">
 <img width="235" alt="image" src="https://user-images.githubusercontent.com/723999/157273461-1ece34a0-4a0d-4ae6-807b-5bf6d521e424.png">
 
+### Control group borders
+
+_Control groups now have a gap between their child elements_.
+
+Before:
+
+<img width="238" alt="image" src="https://user-images.githubusercontent.com/723999/173837384-1ccd3cd0-d584-46a9-8744-0a789ed4df22.png">
+
+After:
+
+<img width="251" alt="image" src="https://user-images.githubusercontent.com/723999/173837338-39c6d3d5-357c-4218-a9f4-1e6101b34737.png">
+
+This change was necessitated by the updated border styles of text inputs, which make the old approach of placing these inputs directly next to buttons no longer visually coherent.
+
 
 ### Button with "warning" intent
 
