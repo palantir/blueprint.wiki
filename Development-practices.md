@@ -5,8 +5,9 @@
     - Use the naming scheme `<initials>/<short-kebab-case-description>` (example: `gg/hot-buttons`). This reduces potential conflicts and signifies a responsible party for the branch so that it can be deleted when stale.
     - If starting a collaborative or long-lived feature branch, use the naming scheme `feature/<short-description>`.
 1. Run `yarn verify`.
-    - If there are errors during this process, it usually helps to dive into each individual package and run the failing build script to debug it. We also recommend this approach in general for all non-beginner developers.
-    - Try `cd packages/core` (or whichever package has errors) and run `yarn test` / `yarn lint` individually.
+    - If there are errors during this process, it usually helps to dive into each individual package and run the failing build script to debug it.
+        - We recommend this approach in general for all developers after your first time building the Blueprint repo.
+        - For example, try `cd packages/core` and run `yarn test` / `yarn lint` individually in that package.
     - Fix any build errors (caused by merge conflicts, broken unit tests, failed linting, etc.) until the server starts successfully.
 1. Use the development script relevant to your work (detailed in the README).
 1. Write code.
