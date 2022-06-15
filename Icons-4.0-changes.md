@@ -6,6 +6,8 @@ This change in tooling comes with small breaking changes, listed in order of lik
   - Previously, "Icons16" and "Icons20"
   - Now, "blueprint-icons-16" and "blueprint-icons-20"
 
+- Sass/Less variables for the icon font names have changed, they are now `$blueprint-icons-16` and `$blueprint-icons-20`.
+
 - The icons metadata file has moved:
   - Previously, it was published at the path `@blueprintjs/icons/resources/icons/icons.json`
   - Now, it lives at `@blueprintjs/icons/icons.json`
@@ -29,5 +31,5 @@ This change in tooling comes with small breaking changes, listed in order of lik
     ```
 
 - Sass variables and mixin names have been changed to remove the `pt-` prefix, swapping for `bp-` instead.
-- Sass variables for the icon font names have changed, they are now `$blueprint-icons-16` and `$blueprint-icons-20`.
+
 - The `$icon-classes` variable now lives in the `@blueprintjs/core` package, not `@blueprintjs/icons`.
