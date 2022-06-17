@@ -1,8 +1,10 @@
 This document describes how to create and publish a new Blueprint package to NPM.
 
-To start, create a new directory in `/packages/`, for example `/packages/time-travel`.
-
 # Package setup
+
+In this example, our new package is named __@blueprintjs/time-travel__.
+
+To start, create a new directory in this repository at `/packages/time-travel`.
 
 Copy the following files from `packages/core` into the new package directory, leaving them untouched:
 * `.npmignore`
