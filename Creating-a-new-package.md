@@ -121,8 +121,8 @@ You'll want to add a few things to the top-level `/package.json` file:
   "scripts": {
 // OPTIONAL: add a dev task for your package (include other blueprint dependencies within the scope)
 +    "dev:time-travel": "lerna run dev --parallel --scope '@blueprintjs/{time-travel,docs-app}'",
--    "dist:libs": "lerna run dist --parallel --scope '@blueprintjs/{core,datetime,docs,table}'",
 // add your package to the dist:libs task
+-    "dist:libs": "lerna run dist --parallel --scope '@blueprintjs/{core,datetime,docs,table}'",
 +    "dist:libs": "lerna run dist --parallel --scope '@blueprintjs/{colors,core,datetime,datetime2,docs-theme,icons,popover2,select,table,timezone,time-travel}'",
   }
 ```
