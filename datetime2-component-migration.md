@@ -9,7 +9,7 @@ Replacement for [DateInput](https://blueprintjs.com/docs/#datetime/dateinput), w
 - The controlled `value` and uncontrolled `defaultValue` API have changed to use an [ISO string](https://en.wikipedia.org/wiki/ISO_8601) instead of a JS Date value. ISO strings are also returned in the `onChange` callback. This allows the component to be more explicit about timezones.
 - Component optionally embeds a TimezoneSelect inside the input, which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
 
-#### Target DOM changes
+#### Rendered DOM changes
 
 ```diff
 - <span class="bp4-popover-wrapper">
@@ -45,7 +45,7 @@ Replacement for [TimezonePicker](https://blueprintjs.com/docs/#timezone/timezone
   - `modifiers` type has changed
   - `targetClassName` and `targetTagName` properties have been removed
 
-#### Target DOM changes
+#### Rendered DOM changes
 
 ```diff
 - <span class="bp4-popover-wrapper bp4-timezone-picker">
