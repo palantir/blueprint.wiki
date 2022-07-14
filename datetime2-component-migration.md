@@ -9,6 +9,29 @@ Replacement for [DateInput](https://blueprintjs.com/docs/#datetime/dateinput), w
 - The controlled `value` and uncontrolled `defaultValue` API have changed to use an [ISO string](https://en.wikipedia.org/wiki/ISO_8601) instead of a JS Date value. ISO strings are also returned in the `onChange` callback. This allows the component to be more explicit about timezones.
 - Component optionally embeds a TimezoneSelect inside the input, which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
 
+#### API changes
+
+Before:
+
+```tsx
+const [date, setDate] = React.useState(new Date());
+
+return (
+  <DateInput value={date} onChange={setDate} />
+);
+```
+
+After:
+
+```tsx
+const [date, setDate] = React.useState(new Date().toISOString());
+// alternatively, you can specify the string explicitly, like "2022-07-14T15:01:08.859Z" or "2022-07-14T11:01:08.859-4:00"
+
+return (
+  <DateInput value={date} onChange={setDate} />
+);
+```
+
 #### Rendered DOM changes
 
 ```diff
