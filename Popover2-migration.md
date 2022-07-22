@@ -11,7 +11,7 @@ Note that in addition to the changes listed below, the Popover component in v5.0
 
 ### Notable changes compared to `<Popover>`:
 
-Most of these apply to Tooltip2 as well. Make sure you have imported the popover2 package stylesheet at `@blueprintjs/popover2/lib/css/blueprint-popover2.css`.
+Most of these changes apply to Tooltip as well. Make sure you have imported the popover2 package stylesheet at `@blueprintjs/popover2/lib/css/blueprint-popover2.css`.
 
 - Positioning may be specified with either the `position` prop or the new `placement` prop. The latter maps directly to the [Popper.js placement options](https://popper.js.org/docs/v2/constructors/#options).
   - "placement" is similar to "position", with a [direct mapping](https://github.com/palantir/blueprint/blob/2d4d18825657d326a3fc2ff41b374e583b38b5f8/packages/core/src/components/popover/popoverMigrationUtils.ts#L27-L62) that involves changing some keywords if you are using the more advanced placement options.
