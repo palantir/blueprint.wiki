@@ -95,8 +95,51 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
 
 #### Breadcrumbs2
 
-TODO(adahiya)
+Migration should be an easy drop-in replacement, just import `{ Breadcrumbs2 } from "@blueprintjs/popover2"` and remember to include `blueprint-popover2.css` in your application.
+
+The type of `popoverProps` has changed to `Popover2Props`, and the wrapper element has been removed from the overflow item (shown here with `collapseFrom={Boundary.START}`:
+
+```diff
+<ul class="bp4-overflow-list bp4-breadcrumbs">
+    <li>
+-         <span class="bp4-popover-wrapper">
+-             <span aria-haspopup="true" class="bp4-popover-target">
+-                 <span class="bp4-breadcrumbs-collapsed"></span>
+-             </span>
+-         </span>
++         <span aria-haspopup="true" class="bp4-popover2-target">
++             <span class="bp4-breadcrumbs-collapsed"></span>
++         </span>
+    </li>
+    // ... other breadcrumbs
+</ul>
+```
 
 #### MenuItem2
 
-TODO(adahiya)
+Migration should be an easy drop-in replacement, just import `{ MenuItem2 } from "@blueprintjs/popover2"` and remember to include `blueprint-popover2.css` in your application.
+
+MenuItem2s with submenus (those with `children` defined, either as JSX children or via the `children={}` prop) now use Popover2 to render their popovers. This means that the type of `popoverProps` has changed to `Popover2Props`, and a wrapper element has been removed from the menu item DOM:
+
+```diff
+<li class="bp4-submenu" role="none">
+-     <span class="bp4-popover-wrapper">
+-         <span aria-haspopup="true" class="bp4-popover-target">
+-             <a role="menuitem" tabindex="0" class="bp4-menu-item">
+-                 <div class="bp4-fill bp4-text-overflow-ellipsis">Settings</div>
+-                 <span icon="caret-right" aria-hidden="true" class="bp4-icon bp4-icon-caret-right bp4-submenu-icon">
+-                     ...
+-                 </span>
+-             </a>
+-         </span>
+-     </span>
++     <span aria-haspopup="true" class="bp4-popover2-target">
++         <a role="menuitem" tabindex="0" class="bp4-menu-item">
++             <div class="bp4-fill bp4-text-overflow-ellipsis">Settings</div>
++             <span icon="caret-right" aria-hidden="true" class="bp4-icon bp4-icon-caret-right bp4-submenu-icon">
++                 ...
++             </span>
++         </a>
++     </span>
+</li>
+```
