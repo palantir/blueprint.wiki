@@ -42,12 +42,35 @@ return (
 -       <input type="text" autocomplete="off" placeholder="JS Date" class="bp4-input" value="7/14/2022">
 -     </div>
 -   </span>
-- </span>\
+- </span>
 + <div class="bp4-input-group bp4-date-input bp4-popover2-target">
 +   <input type="text" autocomplete="off" placeholder="MM/dd/yyyy" class="bp4-input" value="07/14/2022">
 +   <!-- optional timezone select here -->
 + </div>
 ```
+
+### [DateRangeInput2](https://blueprintjs.com/docs/#datetime2/date-range-input2)
+
+Replacement for [DateRangeInput](https://blueprintjs.com/docs/#datetime/daterangeinput), with notable changes:
+- The component now uses Popover2 instead of Popover, so there are some DOM changes and the type of `popoverProps` has changed to `Popover2Props`. Two popover wrapper elements have been removed, and the popover interactions are now attached directly to the InputGroup. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
+
+#### Rendered DOM changes
+
+```diff
+- <span class="bp4-popover-wrapper">
+-   <span aria-haspopup="true" class="bp4-popover-target">
+-     <div class="bp4-control-group">
+-         <div class="bp4-input-group">...</div>
+-         <div class="bp4-input-group">...</div>
+-     </div>
+-   </span>
+- </span>
++ <div aria-haspopup="true" class="bp4-control-group bp4-date-range-input bp4-popover2-target">
++     <div class="bp4-input-group">...</div>
++     <div class="bp4-input-group">...</div>
++ </div>
+```
+
 
 ### [TimezoneSelect](https://blueprintjs.com/docs/#datetime2/timezone-select)
 
