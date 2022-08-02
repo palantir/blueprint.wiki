@@ -5,9 +5,9 @@ These components are available in the new [__@blueprintjs/datetime2__ package](h
 ### [DateInput2](https://blueprintjs.com/docs/#datetime2/date-input2)
 
 Replacement for [DateInput](https://blueprintjs.com/docs/#datetime/dateinput), with notable changes:
-- Component uses Popover2 instead of Popover, so there are some DOM changes and the type of `popoverProps` has changed to `Popover2Props`. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
+- The component now uses Popover2 instead of Popover, so there are some DOM changes and the type of `popoverProps` has changed to `Popover2Props`. Two popover wrapper elements have been removed, and the popover interactions are now attached directly to the InputGroup. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
 - The controlled `value` and uncontrolled `defaultValue` API have changed to use an [ISO string](https://en.wikipedia.org/wiki/ISO_8601) instead of a JS Date value. ISO strings are also returned in the `onChange` callback. This allows the component to be more explicit about timezones.
-- Component optionally embeds a TimezoneSelect inside the input, which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
+- The component optionally embeds a TimezoneSelect inside the input which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
 - Key event handlers have been updated to use non-deprecated `KeyboardEvent` APIs. This may affect testing code which relies on setting `event.which` key codes to simulate keyboard behavior. Tests should be updated to use the `event.key` property instead.
 
 #### API changes
@@ -42,13 +42,11 @@ return (
 -       <input type="text" autocomplete="off" placeholder="JS Date" class="bp4-input" value="7/14/2022">
 -     </div>
 -   </span>
-- </span>
-+ <span aria-haspopup="true" class="bp4-date-input bp4-popover2-target">
-+   <div class="bp4-input-group">
-+     <input type="text" autocomplete="off" placeholder="MM/dd/yyyy" class="bp4-input" value="07/14/2022">
-+     <!-- optional timezone select here -->
-+   </div>
-+ </span>
+- </span>\
++ <div class="bp4-input-group bp4-date-input bp4-popover2-target">
++   <input type="text" autocomplete="off" placeholder="MM/dd/yyyy" class="bp4-input" value="07/14/2022">
++   <!-- optional timezone select here -->
++ </div>
 ```
 
 ### [TimezoneSelect](https://blueprintjs.com/docs/#datetime2/timezone-select)
