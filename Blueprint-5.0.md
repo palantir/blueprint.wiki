@@ -7,7 +7,7 @@ _5.0 pre-release documentation coming soon!_
 # Feature overview
 
 * Full compatibility with React strict mode
-    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149))
+    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149), [#5493](https://github.com/palantir/blueprint/pull/5493))
     * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
 * Use Popper.js 2.0 ([#4023](https://github.com/palantir/blueprint/issues/4023))
 * No more decorator APIs, just components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
