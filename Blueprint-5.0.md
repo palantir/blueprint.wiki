@@ -6,15 +6,8 @@ _5.0 pre-release documentation coming soon!_
 
 # Feature overview
 
-* Full compatibility with React strict mode
-    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149), [#5493](https://github.com/palantir/blueprint/pull/5493))
-    * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
 * Use Popper.js 2.0 ([#4023](https://github.com/palantir/blueprint/issues/4023))
-* No more decorator APIs, just components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
-    * `@HotkeysTarget` -> `<HotkeysTarget>` / `useHotkeys`
-    * `@ContextMenuTarget` -> `<ContextMenuTarget>`
 * Icons split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
-
 
 # Breaking changes overview
 
@@ -27,15 +20,13 @@ _5.0 pre-release documentation coming soon!_
 
 ## Other changes
 
-* Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
 * Simpler, more straightforward React ref APIs. `elementRef` prop has been replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
   * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
   * `HTMLSelect`, `HTMLTable`, and `Tag` (these components are also now function components instead of class components, which is a slight break)
-* TypeScript consumers will need to enable `allowSyntheticDefaultImports` to compile Blueprint library typings
 
 ## Removal/migration of deprecated APIs
 
-### core
+### @blueprintjs/core
 
 - `<CollapsibleList>` is removed (deprecated since 3.0.0)
   - Use `<OverflowList>` instead.
@@ -53,19 +44,25 @@ _5.0 pre-release documentation coming soon!_
 - `IElementRefProps` is removed (deprecated since 3.43.0)
   - Components use `ref` prop name instead
 
-### datetime
-
-- `<DateTimePicker>` is removed (deprecated since 3.4.0)
-
 # Miscellaneous improvements & enhancements
 
 * `<ResizeSensor>` now supports React strict mode, but this means it must be stricter about its children, see [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
-* `<Portal>` has switched to use the stable React context API instead of the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
 * `<Popover popoverRef>` prop now supports ref objects, not just ref callbacks
 * `ButtonProps` / `AnchorButtonProps` now include HTML attributes for buttons, so you may create reusable components which render `<Button>` / `<AnchorButton>` and expose this props type (you no longer have to type union with `React.HTMLAttributes`, etc.)
 
 # Not intended for this major version
 
+## Coming in v6
+
+* Full compatibility with React strict mode
+    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149), [#5493](https://github.com/palantir/blueprint/pull/5493))
+    * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
+* No more decorator APIs, just components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
+    * `@HotkeysTarget` -> `<HotkeysTarget>` / `useHotkeys`
+    * `@ContextMenuTarget` -> `<ContextMenuTarget>`
+* Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
+* `<Portal>` has switched to use the stable React context API instead of the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
+
+## Unscheduled
+
 * CSS Modules ([#248](https://github.com/palantir/blueprint/issues/248))
-
-
