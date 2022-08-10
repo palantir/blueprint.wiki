@@ -14,12 +14,27 @@ _5.0 pre-release documentation coming soon!_
 ## Major changes
 
 * CSS namespace changed from `bp4-` to `bp5-`
-* TypeScript interfaces renamed to drop their `I` prefix ([reasons listed here](https://github.com/palantir/blueprint/pull/4580))
-  * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x or v4.x before going to v5.0 directly.
-  * There are some minor exceptions / special cases to this, see [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes).
+* All components which render popovers now use the updated version of `<Popover>` with popper.js v2.x (previously available as `{ Popover2 } from "@blueprintjs/popover2"`
+  * Breadcrumbs
+  * CollapsibleList
+  * ContextMenu
+  * MenuItem
+  * Popover
+  * Tooltip
+  * DateInput
+  * DateRangeInput
+  * MultiSelect
+  * Select
+  * Suggest
+  * JSONFormat
+  * TruncatedFormat
+  * TimezonePicker
 
 ## Other changes
 
+* TypeScript interfaces renamed to drop their `I` prefix ([reasons listed here](https://github.com/palantir/blueprint/pull/4580))
+  * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x or v4.x before going to v5.0 directly.
+  * There are some minor exceptions / special cases to this, see [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes).
 * Simpler, more straightforward React ref APIs. `elementRef` prop has been replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
   * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
   * `HTMLSelect`, `HTMLTable`, and `Tag` (these components are also now function components instead of class components, which is a slight break)
