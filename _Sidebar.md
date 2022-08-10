@@ -28,7 +28,7 @@
 
 - [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
-- [Table 5.0 changes](https://github.com/palantir/blueprint/wiki/Table-5.0-changes)
+- [Table 6.0 changes](https://github.com/palantir/blueprint/wiki/Table-6.0-changes)
 
 # Development
 
