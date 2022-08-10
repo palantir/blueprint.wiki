@@ -67,6 +67,8 @@ _5.0 pre-release documentation coming soon!_
 
 # Not intended for this major version
 
+__Note__: v5.0 change list was reduced in scope in August 2022, and some of the following items were punted to future major versions.
+
 ## Coming in v6
 
 * Full compatibility with React strict mode
