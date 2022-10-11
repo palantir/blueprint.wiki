@@ -19,6 +19,7 @@ Replacement for [Select](https://blueprintjs.com/docs/#select/select-component),
 - Since `popoverProps.matchTargetWidth` is now available with Popover2, the `matchTargetWidth` prop has been removed. Use `popoverProps={ matchTargetWidth }` instead.
 - New prop `popoverContentProps` allows forwarding props to the popover content wrapper element.
 - New prop `popoverRef` allows access to the Popover2 component instance.
+- `Select.ofType<T>()` helper method is [now deprecated](https://github.com/palantir/blueprint/pull/5638). TypeScript users should specify the generic type param inline in JSX syntax instead.
 - In general, accessibility markup has been improved.
 
 #### Target DOM changes
