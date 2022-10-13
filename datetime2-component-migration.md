@@ -38,7 +38,7 @@ return (
 For automated migrations to the new string-based API, we provide some adapter utility functions to convert your data and callbacks to use the updated types. You can test out these adapters in [this code sandbox](https://codesandbox.io/s/blueprint-sandbox-forked-sm22zm?file=/src/DatetimeExample.tsx). Here's a code example:
 
 ```ts
-import { DateInput2 } from "@blueprintjs/datetime2";
+import { DateInput2, DateInput2MigrationUtils } from "@blueprintjs/datetime2";
 import React, { useCallback, useState } from "react";
 
 function Example() {
@@ -50,10 +50,10 @@ function Example() {
   return (
     <DateInput2
       formatDate={formatDate}
-      onChange={DateInput2.MigrationUtils.onChangeAdapter(handleChange)}
+      onChange={DateInput2MigrationUtils.onChangeAdapter(handleChange)}
       parseDate={parseDate}
       placeholder="M/D/YYYY"
-      value={DateInput2.MigrationUtils.valueAdapter(dateValue)}
+      value={DateInput2MigrationUtils.valueAdapter(dateValue)}
     />
   );
 }
