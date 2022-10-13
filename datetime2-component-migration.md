@@ -5,7 +5,7 @@ These components are available in the new [__@blueprintjs/datetime2__ package](h
 ### [DateInput2](https://blueprintjs.com/docs/#datetime2/date-input2)
 
 Replacement for [DateInput](https://blueprintjs.com/docs/#datetime/dateinput), with notable changes:
-- The component now uses Popover2 instead of Popover, so there are some DOM changes and the type of `popoverProps` has changed to `Popover2Props`. Two popover wrapper elements have been removed, and the popover interactions are now attached directly to the InputGroup. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
+- The component now uses Popover2 instead of Popover, so there are some DOM layout changes and the type of `popoverProps` has changed to `Popover2Props`. Two popover wrapper elements have been removed, and the popover interactions are now attached directly to the InputGroup. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
 - The controlled `value` and uncontrolled `defaultValue` API have changed to use an [ISO string](https://en.wikipedia.org/wiki/ISO_8601) instead of a JS Date value. ISO strings are also returned in the `onChange` callback. This allows the component to be more explicit about timezones.
 - The component optionally embeds a TimezoneSelect inside the input which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
 - Key event handlers have been updated to use non-deprecated `KeyboardEvent` APIs. This may affect testing code which relies on setting `event.which` key codes to simulate keyboard behavior. Tests should be updated to use the `event.key` property instead.
@@ -32,6 +32,33 @@ return (
   <DateInput value={date} onChange={setDate} />
 );
 ```
+
+#### Migration utilities
+
+For automated migrations to the new string-based API, we provide some adapter utility functions to convert your data and callbacks to use the updated types. You can test out these adapters in [this code sandbox](https://codesandbox.io/s/blueprint-sandbox-forked-sm22zm?file=/src/DatetimeExample.tsx). Here's a code example:
+
+```ts
+import { DateInput2 } from "@blueprintjs/datetime2";
+import React, { useCallback, useState } from "react";
+
+function Example() {
+  const [dateValue, setDateValue] = useState<Date | null>(null);
+  const handleChange = useCallback(setDateValue, [setDateValue]);
+  const formatDate = useCallback((date: Date) => date.toLocaleString(), []);
+  const parseDate = useCallback((str: string) => new Date(str), []);
+
+  return (
+    <DateInput2
+      formatDate={formatDate}
+      onChange={DateInput2.MigrationUtils.onChangeAdapter(handleChange)}
+      parseDate={parseDate}
+      placeholder="M/D/YYYY"
+      value={DateInput2.MigrationUtils.valueAdapter(dateValue)}
+    />
+  );
+}
+```
+
 
 #### Rendered DOM changes
 
