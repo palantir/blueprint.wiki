@@ -105,17 +105,26 @@ Replacement for [TimezonePicker](https://blueprintjs.com/docs/#timezone/timezone
 - Component name has changed to better match semantic naming patterns of other Blueprint components:
   - It is a specialized _select_ component, not a _picker_ component.
   - Note that we use the term "picker" to refer to DatePicker / DateRangePicker, which do not rely on popovers.
-- New name means that class names have changed:
+- 🔥 BREAKING: New component name means that CSS class names have changed:
   - `.bp4-timezone-picker` &rarr; `.bp4-timezone-select`
   - `.bp4-timezone-picker-popover` &rarr; `.bp4-timezone-select-popover`
   - ℹ️ remember to always use the `$bp-ns` variable in Sass and the `Classes` constants in TS/JS when referencing Blueprint class names
-- Component uses Select2 instead of Select, so there are some DOM changes &mdash; see [Select2 migration](https://github.com/palantir/blueprint/wiki/select-component-migration#select2) for more info.
-- New prop `fill` matches behavior of `<Select fill>`.
-- The type of `popoverProps` has changed to `Popover2Props`, which means a few properties have changed. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
+- 🔥 BREAKING: Component uses Select2 instead of Select, so there are some DOM changes &mdash; see [Select2 migration](https://github.com/palantir/blueprint/wiki/select-component-migration#select2) for more info.
+- ⭐ NEW: `fill` prop matches behavior of `<Select2 fill>`.
+- 🔥 BREAKING: The type of `popoverProps` has changed to `Popover2Props`, which means a few properties have changed. See [Popover2 migration](https://github.com/palantir/blueprint/wiki/Popover2-migration#notable-changes-compared-to-popover) for more info.
   - popover positioning may be specified with "placement" or "position"
   - `boundary` has been replaced with `rootBoundary`, which better matches popper.js' definition of what a "boundary" is
   - `modifiers` type has changed
   - `targetClassName` and `targetTagName` properties have been removed
+- Timezone display formatting has changed slightly to use more legible location labels rather than IANA codes. Support for displaying IANA codes still remains, but it is now more explicit via `TimezoneDisplayFormat.CODE` (equivalent to `TimezoneDisplayFormat.NAME`, which is now deprecated).
+  - These location labels are used in the default composite display format:
+
+    | Before: TimezonePicker | After: TimezoneSelect |
+    |-|-|
+    | <img width="276" alt="image" src="https://user-images.githubusercontent.com/723999/196501945-4c4fcef1-81b4-4f99-a1bb-b301e2a6997f.png"> | <img width="261" alt="image" src="https://user-images.githubusercontent.com/723999/196501926-129fa683-f065-48c2-b8f0-1bec365c58ee.png"> |
+
+  - ⭐ NEW: long names like "Hawaii-Aleutian Standard Time" are now available with `TimezoneDisplayFormat.LONG_NAME`
+- 🔥 BREAKING: The type of `TimezoneMetadata` has changed to reflect the data available from `date-fns-tz`. The `getTimezoneMetadata` utility function is still available in the public API, but its return type has changed. Inspect the new types to update your usage of this API.
 
 #### Rendered DOM changes
 
