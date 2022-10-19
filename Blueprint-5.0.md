@@ -6,8 +6,8 @@ _5.0 pre-release documentation coming soon!_
 
 # Feature overview
 
-* Use Popper.js 2.0 ([#4023](https://github.com/palantir/blueprint/issues/4023))
-* Icons split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
+* Updated popover component which has a simpler DOM structure (no more wrapper element) and uses Popper.js 2.0 for better positioning behavior ([#4023](https://github.com/palantir/blueprint/issues/4023)).
+* Icons are split into separate modules to allow tree-shaking and/or lazy-loading only the icons you use ([#2193](https://github.com/palantir/blueprint/issues/2193))
 
 # Breaking changes overview
 
@@ -28,7 +28,7 @@ _5.0 pre-release documentation coming soon!_
   * Suggest
   * JSONFormat
   * TruncatedFormat
-  * TimezonePicker
+  * TimezonePicker (now TimezoneSelect)
 
 ## Other changes
 
