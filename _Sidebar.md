@@ -22,6 +22,7 @@
 - [Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
 - [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
 - [@blueprintjs/select migration](https://github.com/palantir/blueprint/wiki/select-component-migration)
+- [@blueprintjs/table migration](https://github.com/palantir/blueprint/wiki/Cell-format-component-migration)
 - [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes)
 
 # v6.0 migration guides
