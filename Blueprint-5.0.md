@@ -55,6 +55,8 @@ _5.0 pre-release documentation coming soon!_
   - Use the `size` prop on `<Icon>` instead.
 - `IElementRefProps` is removed (deprecated since 3.43.0)
   - Components use `ref` prop name instead
+- `IRef`, `IRefObject`, and `IRefCallback` types are removed
+  - Use `React.Ref`, `React.RefObject`, and `React.RefCallback` instead
 
 # Miscellaneous improvements & enhancements
 
