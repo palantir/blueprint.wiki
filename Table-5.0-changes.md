@@ -2,7 +2,7 @@
 
 To prepare for the [Popover changes coming in Blueprint v5.0](https://github.com/palantir/blueprint/wiki/Popover2-migration), we're providing "v2" variants of @blueprintjs/table components which use Popover2 instead of Popover. Migrate to these now in order to ensure a smooth migration path.
 
-These components are available in the existing [__@blueprintjs/table__ package](https://blueprintjs.com/docs/#table):
+These components are available in [__@blueprintjs/table__](https://blueprintjs.com/docs/#table) v4.x:
 
 ### JSONFormat2
 
