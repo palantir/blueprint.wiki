@@ -10,6 +10,9 @@ Replacement for [DateInput](https://blueprintjs.com/docs/#datetime/dateinput), w
 - ⭐ NEW: `fill` prop matches behavior of `<Popover2 fill>` (moved from `popoverProps={{ fill }}`, which no longer supports that key).
 - The component optionally embeds a TimezoneSelect inside the input which allows the user to change the timezone of the selected datetime. This can be enabled with the new prop `showTimezoneSelect={true}`.
 - Key event handlers have been updated to use non-deprecated `KeyboardEvent` APIs. This may affect testing code which relies on setting `event.which` key codes to simulate keyboard behavior. Tests should be updated to use the `event.key` property instead.
+- The component is now a _function component_ instead of a _class component_. This has implications for Enzyme tests suites which attempt to get a handle on the `<DateInput>` instance with `.find(DateInput)`.
+  - In general, we do not recommend Enzyme for testing with Blueprint components or React in general; prefer [react-testing-library](https://github.com/testing-library/react-testing-library)
+  - If you must keep those tests working which rely on `<DateInput>` being a class component, you can use a [Jest mock like this](https://gist.github.com/adidahiya/507e9ea9648826f19eaae8fb7d276481).
 
 #### API changes
 
