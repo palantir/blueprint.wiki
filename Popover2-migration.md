@@ -88,6 +88,11 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
   - Modifier options have moved to the `options` property, so `modifiers={{ flip: { padding: 10 }}` now becomes `modifiers={{ flip: { options: { padding: 10 }}}}`
   - Click through to the TS type definitions for more information.
 
+- The `"boundariesElement"` options for the flip and preventOverflow modifiers is no longer available; you should set the corresponding Popover2 prop instead:
+  - __before__: `modifiers={{ preventOverflow: { boundariesElement: "viewport" } }}` &rarr; __after__: remove this config, "viewport" is the default root boundary
+  - __before__: `modifiers={{ preventOverflow: { boundariesElement: "scrollParent" } }}` &rarr; __after__: remove this config, the equivalent "clippingParents" is the default boundary
+  - __before__: `modifiers={{ preventOverflow: { boundariesElement: "window" } }}` &rarr; __after__: `rootBoundary="document"`
+
 - Some Popper.js modifiers & options which had to be specified explicitly with v1 are now _enabled by default_, so you can (and should) __remove them__ as custom config in Popover2 or Tooltip2 props:
   - `modifiers: { keepTogether: { enabled: true } }`
   - `rootBoundary: "viewport"`
