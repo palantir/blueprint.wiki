@@ -95,6 +95,8 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
     - &rarr; __after__: remove this config, the equivalent "clippingParents" is the default boundary
   - __before__: `modifiers={{ preventOverflow: { boundariesElement: "window" } }}`
     - &rarr; __after__: `rootBoundary="document"`
+  - __before__: `modifiers={{ preventOverflow: { boundariesElement: someHtmlElement } }}`
+    - &rarr; __after__: `boundary={someHtmlElement}`
 
 - Some Popper.js modifiers & options which had to be specified explicitly with v1 are now _enabled by default_, so you can (and should) __remove them__ as custom config in Popover2 or Tooltip2 props:
   - `modifiers: { keepTogether: { enabled: true } }`
