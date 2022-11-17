@@ -90,9 +90,9 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
 
 - The `"boundariesElement"` options for the flip and preventOverflow modifiers is no longer available; you should set the corresponding Popover2 prop instead:
   - __before__: `modifiers={{ preventOverflow: { boundariesElement: "viewport" } }}`
-    - &rarr; __after__: remove this config, "viewport" is the default root boundary
+    - &rarr; __after__: `rootBoundary="viewport"`
   - __before__: `modifiers={{ preventOverflow: { boundariesElement: "scrollParent" } }}`
-    - &rarr; __after__: remove this config, the equivalent "clippingParents" is the default boundary
+    - &rarr; __after__: `boundary="clippingParents"`
   - __before__: `modifiers={{ preventOverflow: { boundariesElement: "window" } }}`
     - &rarr; __after__: `rootBoundary="document"`
   - __before__: `modifiers={{ preventOverflow: { boundariesElement: someHtmlElement } }}`
@@ -100,7 +100,6 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
 
 - Some Popper.js modifiers & options which had to be specified explicitly with v1 are now _enabled by default_, so you can (and should) __remove them__ as custom config in Popover2 or Tooltip2 props:
   - `modifiers: { keepTogether: { enabled: true } }`
-  - `rootBoundary: "viewport"`
 
 - The `portalClassName` prop behavior has changed to better match its intent. It now applies the class to the Portal container element rather than the Overlay rendered by Popover2 / Tooltip2. [See #4511](https://github.com/palantir/blueprint/issues/4511).
 
