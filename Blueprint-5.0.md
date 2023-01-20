@@ -1,4 +1,4 @@
-Blueprint 5.0 is planned for release in late 2022. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult.
+Blueprint 5.0 is planned for release in ~late 2022~ early 2023. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult.
 
 To prepare for the 5.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
 
