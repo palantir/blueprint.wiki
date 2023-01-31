@@ -55,7 +55,8 @@ Most of these changes apply to Tooltip as well. Make sure you have imported the 
 + </button>
 ```
 
-- ❗ The `targetProps` prop __has been removed__. Switch to the `renderTarget` API if you need to customize the props/attributes on the target element.
+- ~❗ The `targetProps` prop __has been removed__. Switch to the `renderTarget` API if you need to customize the props/attributes on the target element.~
+  - _Edit: this prop was restored in [@blueprintjs/popover2 v1.12.0](https://github.com/palantir/blueprint/wiki/4.x-Changelog#blueprintjspopover2-1120), so you should be able to continue using it with Popover2_
 - ❗ The old API of supplying _two_ children to `<Popover>`, where the first is the target and the second is the content, __has been removed__. Please switch to specifying content with the `content` prop.
 - The old API of supplying a target as the first child of `<Popover2>` is still available. In this case, a `.bp3-popover-target` wrapper element _will_ be generated around the target child, so that Blueprint can attach event handlers to it.
 - For certain prop configurations (`openOnTargetFocus={true}` and hover interaction kinds), a `tabIndex` was previously generated and applied to the cloned `props.children` element directly. Now, that `tabIndex` is applied to the `bp3-popover2-target` wrapper element to increase the chance of this feature working in more situations.
