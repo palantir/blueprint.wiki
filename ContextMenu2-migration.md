@@ -29,7 +29,11 @@ export default function ContextMenuExample() {
 }
 ```
 
-#### Fixed positioning containing block
+### Why was the imperative `ContextMenu.show()` API removed?
+
+TODO(@adidahiya)
+
+### Fixed positioning containing block
 
 Edit: this part of the migration guide is no longer relevant as of [@blueprintjs/popover2 v0.10.0](https://github.com/palantir/blueprint/wiki/3.x-Changelog#blueprintjspopover2-0100), which simplifies the target positioning implementation and obviates the need for `Classes.FIXED_POSITIONING_CONTAINING_BLOCK`.
 
