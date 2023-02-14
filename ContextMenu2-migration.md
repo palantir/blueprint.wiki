@@ -43,18 +43,21 @@ It's lower-level than `<ContextMenu2>` since users have to hook up `onContextMen
 
 Finally, the popover2 package offers two _imperative_ APIs for interacting with `<ContextMenu2Popover>`. These functions are provided as a convenience to make it easy to migrate to Blueprint v5. Note that these rely on ⚠️ global state ⚠️  stored in Blueprint library code.
 
+#### Migration from `ContextMenu.show()`
+
 These APIs provided the simplest migration path from `ContextMenu.show()`:
 
-#### Before
-
-```ts
-import { ContextMenu, Menu, MenuItem } from "@blueprintjs/core";
+```diff
+- import { ContextMenu, Menu, MenuItem } from "@blueprintjs/core";
++ import { Menu, MenuItem } from "@blueprintjs/core";
++ import { showContextMenu, hideContextMenu } from "@blueprintjs/popover2";
 
 const menu = (
   <Menu>
     <MenuItem text="first" />
-    {/* more items... *}
-    <MenuItem text="close" onClick={() => ContextMenu.hide()} />
+    {/* more items... */}
+-     <MenuItem text="close" onClick={() => ContextMenu.hide()} />
++     <MenuItem text="close" onClick={hideContextMenu} />
   </Menu>
 );
 
@@ -64,45 +67,15 @@ function MyComponent() {
   }, []);
   const handleContextMenu = React.useCallback((event: React.MouseEvent<HTMLElement) => {
     event.preventDefault();
-    ContextMenu.show(menu, { left: e.clientX, top: e.clientY }, handleContextMenuClosed);
-  }, []);
-
-  return (
-    <div onContextMenu={handleContextMenu}>
-      {/* interactive content */}
-    </div>
-  );
-}
-```
-
-#### After
-
-```ts
-import { Menu, MenuItem } from "@blueprintjs/core";
-import { showContextMenu, hideContextMenu } from "@blueprintjs/popover2";
-
-const menu = (
-  <Menu>
-    <MenuItem text="first" />
-    {/* more items... *}
-    <MenuItem text="close" onClick={hideContextMenu} />
-  </Menu>
-);
-
-function MyComponent() {
-  const handleContextMenuClosed = React.useCallback(() => {
-    console.info("closed context menu");
-  }, []);
-  const handleContextMenu = React.useCallback((event: React.MouseEvent<HTMLElement) => {
-    event.preventDefault();
-    showContextMenu({
-      content: menu,
-      targetOffset: {
-        left: e.clientX,
-        top: e.clientY
-      },
-      onClose: handleContextMenuClosed,
-    });
+-     ContextMenu.show(menu, { left: e.clientX, top: e.clientY }, handleContextMenuClosed);
++     showContextMenu({
++       content: menu,
++       targetOffset: {
++         left: e.clientX,
++         top: e.clientY
++       },
++       onClose: handleContextMenuClosed,
++     });
   }, []);
 
   return (
