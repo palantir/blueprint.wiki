@@ -1,10 +1,10 @@
 ### Requirements
 
-- `<ContextMenu2>` is provided in the `@blueprintjs/popover2` package, so make sure to check out the [Popover2 migration guide](https://github.com/palantir/blueprint/wiki/Popover2-migration).
+- ContextMenu2 APIs are available in the `@blueprintjs/popover2` package, so make sure to check out the [Popover2 migration guide](https://github.com/palantir/blueprint/wiki/Popover2-migration) in addition to this guide.
 
-### Notable changes compared to `ContextMenu` & `ContextMenuTarget`
+### `ContextMenu2`
 
-The context menu API has been simplified greatly so that it works much more like a popover. The new component does not require your build system to support decorators and it can be used with function components. It wraps a target element which will receive contextmenu events (right click) and expects menu content supplied as a prop:
+Compared to `<ContextMenu>` and `@ContextMenuTarget`, the new component `<ContextMenu2>` has been simplified greatly so that it works much more like a popover. It does not require your build system to support decorators and it can be used with function components. It wraps a target element which will receive contextmenu events (right click) and expects menu content supplied as a prop:
 
 ```ts
 import { Menu, MenuItem } from "@blueprintjs/core";
@@ -29,14 +29,88 @@ export default function ContextMenuExample() {
 }
 ```
 
-### Why was the imperative `ContextMenu.show()` API removed?
+See the [component documentation page for more details](https://blueprintjs.com/docs/#popover2-package/context-menu2).
 
-TODO(@adidahiya)
+### `ContextMenu2Popover`
 
-### Fixed positioning containing block
+We've also exposed a lower-level component API for ContextMenu2 called `<ContextMenu2Popover>` which encapsulates some of the opinionated popover implementation of `<ContextMenu2>` into a declarative component API.
 
-Edit: this part of the migration guide is no longer relevant as of [@blueprintjs/popover2 v0.10.0](https://github.com/palantir/blueprint/wiki/3.x-Changelog#blueprintjspopover2-0100), which simplifies the target positioning implementation and obviates the need for `Classes.FIXED_POSITIONING_CONTAINING_BLOCK`.
+It's lower-level than `<ContextMenu2>` since users have to hook up `onContextMenu` event handlers and cancel the default context menu themselves with `e.preventDefault()`, but this does offer a good declarative alternative to the deprecated `ContextMenu.show()` imperative API.
 
-~The upgrade to [Popover2](https://github.com/palantir/blueprint/wiki/Popover2-migration) produced some layout challenges for ContextMenu2, which uses `position: fixed` on its generated target element (rendered as a sibling of whatever target is supplied as `children`). When a ContextMenu2 exists within a DOM subtree which has a CSS [containing block](https://developer.mozilla.org/en-US/docs/Web/CSS/Containing_block) offset from the document, `clientX` and `clientY` properties of a context menu mouse event are insufficient to compute the rendered position of a context menu. ContextMenu2 needs to know the offset of this containing block in order to compensate for it and render the menu correctly. Such containing blocks are present in an application when, for example, a CSS `transform` property is set on an element ([more info here](https://developer.mozilla.org/en-US/docs/Web/CSS/Containing_block#identifying_the_containing_block)).~
+[See documentation here](https://blueprintjs.com/docs/#popover2-package/context-menu2-popover).
 
-~Blueprint components which create containing blocks as described above are now identified with the new class `"bp4-fixed-positioning-containing-block"` (for example, `<Table>` and `<Tree>`). ContextMenu2 can query for this class in the DOM tree to figure out how to position itself. If you find that migrating to ContextMenu2 results in menus rendered at the wrong coordinates (offset from where you clicked), consider using this class (`Classes.FIXED_POSITIONING_CONTAINING_BLOCK`) in your application as well, in the relevant locations.~
+### `showContextMenu` & `hideContextMenu` imperative APIs
+
+Finally, the popover2 package offers two _imperative_ APIs for interacting with `<ContextMenu2Popover>`. These functions are provided as a convenience to make it easy to migrate to Blueprint v5. Note that these rely on ⚠️ global state ⚠️  stored in Blueprint library code.
+
+These APIs provided the simplest migration path from `ContextMenu.show()`:
+
+#### Before
+
+```ts
+import { ContextMenu, Menu, MenuItem } from "@blueprintjs/core";
+
+const menu = (
+  <Menu>
+    <MenuItem text="first" />
+    {/* more items... *}
+    <MenuItem text="close" onClick={() => ContextMenu.hide()} />
+  </Menu>
+);
+
+function MyComponent() {
+  const handleContextMenuClosed = React.useCallback(() => {
+    console.info("closed context menu");
+  }, []);
+  const handleContextMenu = React.useCallback((event: React.MouseEvent<HTMLElement) => {
+    event.preventDefault();
+    ContextMenu.show(menu, { left: e.clientX, top: e.clientY }, handleContextMenuClosed);
+  }, []);
+
+  return (
+    <div onContextMenu={handleContextMenu}>
+      {/* interactive content */}
+    </div>
+  );
+}
+```
+
+#### After
+
+```ts
+import { Menu, MenuItem } from "@blueprintjs/core";
+import { showContextMenu, hideContextMenu } from "@blueprintjs/popover2";
+
+const menu = (
+  <Menu>
+    <MenuItem text="first" />
+    {/* more items... *}
+    <MenuItem text="close" onClick={hideContextMenu} />
+  </Menu>
+);
+
+function MyComponent() {
+  const handleContextMenuClosed = React.useCallback(() => {
+    console.info("closed context menu");
+  }, []);
+  const handleContextMenu = React.useCallback((event: React.MouseEvent<HTMLElement) => {
+    event.preventDefault();
+    showContextMenu({
+      content: menu,
+      targetOffset: {
+        left: e.clientX,
+        top: e.clientY
+      },
+      onClose: handleContextMenuClosed,
+    });
+  }, []);
+
+  return (
+    <div onContextMenu={handleContextMenu}>
+      {/* interactive content */}
+    </div>
+  );
+}
+```
+
+[See documentation for the imperative APIs here](https://blueprintjs.com/docs/#popover2-package/context-menu2-popover.imperative-api).
