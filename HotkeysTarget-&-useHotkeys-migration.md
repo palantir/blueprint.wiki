@@ -1,4 +1,4 @@
-HotkeysTarget in Blueprint v4.0 features some breaking changes compared to v3.0. To help you migrate to the new component, we've provided a new component called HotkeysTarget2 in @blueprintjs/core v3.39.0+. Alternatively, you can switch to using the `useHotkeys` hook directly, which HotkeysTarget2 uses under the hood.
+HotkeysTarget in Blueprint v6.0 features some breaking changes. To help you migrate, @blueprintjs/core provides a component called HotkeysTarget2 in v3.39.0+. Alternatively, you can switch to using the `useHotkeys` hook directly, which HotkeysTarget2 uses under the hood.
 
 ### `HotkeysTarget` / `useHotkeys` Requirements
 
