@@ -1,4 +1,4 @@
-Blueprint 5.0 is planned for release in ~late 2022~ early 2023. It will include fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult.
+Blueprint 5.0 is now available (as of May 2023). It includes fixes and improvements to the JS APIs and only minor changes to styles / CSS APIs. We are aiming to make the upgrade as smooth as possible, avoiding the kinds of conflicts which made the v1 → v3 transition difficult.
 
 To prepare for the 5.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
 
@@ -14,7 +14,7 @@ _5.0 pre-release documentation coming soon!_
 ## Major changes
 
 * CSS namespace changed from `bp4-` to `bp5-`
-* All components which render popovers now use the updated version of `<Popover>` with popper.js v2.x (previously available as `{ Popover2 } from "@blueprintjs/popover2"`
+* All components which render popovers now use the updated version of `<Popover>` with popper.js v2.x (previously available as `{ Popover2 } from "@blueprintjs/popover2"`)
   * Breadcrumbs
   * CollapsibleList
   * ContextMenu
@@ -35,6 +35,10 @@ _5.0 pre-release documentation coming soon!_
 * TypeScript interfaces renamed to drop their `I` prefix ([reasons listed here](https://github.com/palantir/blueprint/pull/4580))
   * Blueprint versions [released on 2021-04-19 (core v3.44.0, datetime 3.23.0, popover2 0.6.0, select 3.16.0, timezone 3.9.0)](https://github.com/palantir/blueprint/wiki/3.x-Changelog#april-19-2021) and newer contain type aliases for most interface names in the public API _without_ the `I` prefix, so you may migrate to these symbols in v3.x or v4.x before going to v5.0 directly.
   * There are some minor exceptions / special cases to this, see [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes).
+* `<Portal>` now has support for the stable React context API _in addition to_ the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes).
+* Simpler, more straightforward React ref APIs. The `elementRef` prop is be replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
+  * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
+  * `ButtonGroup`, `ControlGroup`, `Button`, `AnchorButton`, `MenuItem`, `HTMLSelect`, `HTMLTable`, and `Tag` (these components are now function components instead of class components, which is a slight break)
 
 ## Removal/migration of deprecated APIs
 
@@ -58,6 +62,14 @@ _5.0 pre-release documentation coming soon!_
 - `IRef`, `IRefObject`, and `IRefCallback` types are removed
   - Use `React.Ref`, `React.RefObject`, and `React.RefCallback` instead
 
+### @blueprintjs/docs-theme
+
+- `IExampleProps` is removed
+
+### @blueprintjs/select
+
+- `ICreateNewItem` and `IListItemsProps` are removed
+
 # Miscellaneous improvements & enhancements
 
 * `<ResizeSensor>` now supports React strict mode, but this means it must be stricter about its children, see [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
@@ -71,16 +83,13 @@ __Note__: v5.0 change list was reduced in scope in August 2022, and some of the 
 ## Coming in v6
 
 * Full compatibility with React strict mode
-    * Removed usage of deprecated React context API ([#4149](https://github.com/palantir/blueprint/issues/4149), [#5493](https://github.com/palantir/blueprint/pull/5493))
-    * Removed usage of `React.findDOMNode` ([#3979](https://github.com/palantir/blueprint/issues/3979))
-* No more decorator APIs, just components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
+    * Remove remaining usage of deprecated React context API in Overlay ([#4149](https://github.com/palantir/blueprint/issues/4149)), Table, Portal components
+    * Removed remaining usage of `React.findDOMNode` in Table and Draggable components ([#3979](https://github.com/palantir/blueprint/issues/3979))
+* Remove remaining decorator APIs, migrate to components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
     * `@HotkeysTarget` -> `<HotkeysTarget>` / `useHotkeys`
-    * `@ContextMenuTarget` -> `<ContextMenuTarget>`
+    * N.B. `@ContextMenuTarget` -> `<ContextMenuTarget>` breaking change was already included in v5.0
 * Improved `<PanelStack>` component API (parameterized by its panel data type) ([#4272](https://github.com/palantir/blueprint/issues/4272))
-* `<Portal>` has switched to use the stable React context API instead of the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes)
-* Simpler, more straightforward React ref APIs. The `elementRef` prop will be replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
-  * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
-  * `HTMLSelect`, `HTMLTable`, and `Tag` (these components will become function components instead of class components, which is a slight break)
+
 
 ## Unscheduled
 
