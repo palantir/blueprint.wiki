@@ -2,7 +2,7 @@ Blueprint 5.0 is now available (as of May 2023). It includes fixes and improveme
 
 To prepare for the 5.0 release, you should check out the Migration guides linked in the wiki sidebar &rarr;
 
-_5.0 pre-release documentation coming soon!_
+[Check out the pre-release documentation here &rarr;](https://blueprintjs.com/docs/versions/5/)
 
 # Feature overview
 
