@@ -29,6 +29,8 @@ _5.0 pre-release documentation coming soon!_
   * JSONFormat
   * TruncatedFormat
   * TimezonePicker (now TimezoneSelect)
+* Removed support for IE11
+  * You can now remove `dom4` and various `core-js` polyfills you may have been applying to support Blueprint in IE11
 
 ## Other changes
 
