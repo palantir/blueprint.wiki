@@ -1,16 +1,9 @@
 # General
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
+- [5.0 pre-release changelog](https://github.com/palantir/blueprint/wiki/5.0-pre-release-changelog)
 - [4.x Changelog](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
-- [4.0 pre-release changelog](https://github.com/palantir/blueprint/wiki/4.0-pre-release-changelog)
-- [3.x Changelog (2021-2022)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
-- [3.x Changelog (2018-2020)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932020))
 - [v4.0 & v5.0 major version semantic swap](https://github.com/palantir/blueprint/wiki/Blueprint-v4.0-&-v5.0-semantic-swap)
-
-# v4.0 migration guides
-
-- [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
-- [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
 
 # v5.0 migration guides
 
@@ -51,6 +44,11 @@
 
 # Archived pages
 
+- [v4.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-4.0)
+- [Icons 4.0 changes](https://github.com/palantir/blueprint/wiki/Icons-4.0-changes)
+- [4.0 pre-release changelog](https://github.com/palantir/blueprint/wiki/4.0-pre-release-changelog)
+- [3.x Changelog (2021-2022)](https://github.com/palantir/blueprint/wiki/3.x-Changelog)
+- [3.x Changelog (2018-2020)](https://github.com/palantir/blueprint/wiki/3.x-Changelog-(2018%E2%80%932020))
 - [What's New in 3.0](https://github.com/palantir/blueprint/wiki/What's-New-in-3.0)
 - [v3.0 migration](https://github.com/palantir/blueprint/wiki/Blueprint-3.0)
 - [Gulp build tasks](https://github.com/palantir/blueprint/wiki/Gulp-build-tasks)
