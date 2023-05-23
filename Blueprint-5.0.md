@@ -41,6 +41,7 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 * Simpler, more straightforward React ref APIs. The `elementRef` prop is be replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
   * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
   * `ButtonGroup`, `ControlGroup`, `Button`, `AnchorButton`, `MenuItem`, `HTMLSelect`, `HTMLTable`, and `Tag` (these components are now function components instead of class components, which is a slight break)
+* Removed usage of `React.findDOMNode` in Table and Draggable components ([#6137](https://github.com/palantir/blueprint/pull/6137))
 
 ## Removal/migration of deprecated APIs
 
@@ -85,8 +86,8 @@ __Note__: v5.0 change list was reduced in scope in August 2022, and some of the 
 ## Coming in v6
 
 * Full compatibility with React strict mode
-    * Remove remaining usage of deprecated React context API in Overlay ([#4149](https://github.com/palantir/blueprint/issues/4149)), Table, Portal components
-    * Removed remaining usage of `React.findDOMNode` in Table and Draggable components ([#3979](https://github.com/palantir/blueprint/issues/3979))
+    * Remove remaining usage of deprecated React context API in Overlay ([#4149](https://github.com/palantir/blueprint/issues/4149)), Table, and Portal components
+    * Removed remaining usage of `React.findDOMNode` in Overlay via react-transition-group ([#3979](https://github.com/palantir/blueprint/issues/3979))
 * Remove remaining decorator APIs, migrate to components/hooks instead ([#3604](https://github.com/palantir/blueprint/issues/3604))
     * `@HotkeysTarget` -> `<HotkeysTarget>` / `useHotkeys`
     * N.B. `@ContextMenuTarget` -> `<ContextMenuTarget>` breaking change was already included in v5.0
