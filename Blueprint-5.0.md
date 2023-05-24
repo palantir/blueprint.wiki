@@ -40,7 +40,7 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 * `<Portal>` now has support for the stable React context API _in addition to_ the legacy API. [See Portal 5.0 changes](https://github.com/palantir/blueprint/wiki/Portal-5.0-changes).
 * Simpler, more straightforward React ref APIs. The `elementRef` prop is be replaced by the simpler, more straightforward `ref` prop using `React.forwardRef()` ([see docs](https://reactjs.org/docs/forwarding-refs.html#note-for-component-library-maintainers)). This applies to:
   * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
-  * `ButtonGroup`, `ControlGroup`, `Button`, `AnchorButton`, `MenuItem`, `HTMLSelect`, `HTMLTable`, and `Tag` (these components are now function components instead of class components, which is a slight break)
+  * `ButtonGroup`, `Card`, `ControlGroup`, `Button`, `AnchorButton`, `MenuItem`, `HTMLSelect`, `HTMLTable`, and `Tag` (these components are now function components instead of class components, which is a slight break)
 * Removed usage of `React.findDOMNode` in Table and Draggable components ([#6137](https://github.com/palantir/blueprint/pull/6137))
 
 ## Removal/migration of deprecated APIs
@@ -64,6 +64,8 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
   - Components use `ref` prop name instead
 - `IRef`, `IRefObject`, and `IRefCallback` types are removed
   - Use `React.Ref`, `React.RefObject`, and `React.RefCallback` instead
+- `<HTMLTable condensed>` prop is removed (deprecated since 4.14.0)
+  - Use `<HTMLTable compact>` instead
 
 ### @blueprintjs/docs-theme
 
