@@ -42,6 +42,8 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
   * Typography HTML components (`H1`, `H2`, ... `Code`, `Label`, etc.)
   * `ButtonGroup`, `Card`, `ControlGroup`, `Button`, `AnchorButton`, `MenuItem`, `HTMLSelect`, `HTMLTable`, and `Tag` (these components are now function components instead of class components, which is a slight break)
 * Removed usage of `React.findDOMNode` in Table and Draggable components ([#6137](https://github.com/palantir/blueprint/pull/6137))
+* As a result of the `<Icon>` component changes, some `IconProps` customizations are no longer supported:
+  * `<HTMLSelect iconProps={{ icon }} />` is no longer available; use `<HTMLSelect iconName="..." />` with one of the supported icon option values instead (available since @blueprintjs/core v4.20.0)
 
 ## Removal/migration of deprecated APIs
 
