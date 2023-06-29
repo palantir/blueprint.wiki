@@ -1,6 +1,7 @@
 # General
 
 - [FAQ](https://github.com/palantir/blueprint/wiki/Frequently-asked-questions)
+- [5.x Changelog](https://github.com/palantir/blueprint/wiki/5.x-Changelog)
 - [5.0 pre-release changelog](https://github.com/palantir/blueprint/wiki/5.0-pre-release-changelog)
 - [4.x Changelog](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
 - [v4.0 & v5.0 major version semantic swap](https://github.com/palantir/blueprint/wiki/Blueprint-v4.0-&-v5.0-semantic-swap)
