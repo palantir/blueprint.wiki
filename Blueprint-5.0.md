@@ -68,14 +68,23 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
   - Use `React.Ref`, `React.RefObject`, and `React.RefCallback` instead
 - `<HTMLTable condensed>` prop is removed (deprecated since 4.14.0)
   - Use `<HTMLTable compact>` instead
+- Removed I-prefixed interfaces (`IProps`, `IToastOptions`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L27-L99)
+
+### @blueprintjs/datetime
+
+- Removed I-prefixed interfaces (`IDateInputProps`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L103-L110)
 
 ### @blueprintjs/docs-theme
 
-- `IExampleProps` is removed
+- Removed I-prefixed interfaces (`IExampleProps`, `IDocumentationProps`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L113)
 
 ### @blueprintjs/select
 
-- `ICreateNewItem` and `IListItemsProps` are removed
+- Removed I-prefixed interfaces (`ICreateNewItem`, `IListItemsProps`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L124-L134)
+
+### @blueprintjs/table
+
+- Removed I-prefixed interfaces (`IMenuContext`, `IContextMenuRenderer`, `IFocusedCellCoordinates`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L138-L157)
 
 # Miscellaneous improvements & enhancements
 
