@@ -54,7 +54,12 @@ Checkout the `develop` branch locally, fast-forward to `origin/develop`.
     yarn clean && yarn compile && yarn dist
     ```
 
-1. Run `yarn site` to copy assets and launch a local HTTP server for the `site/` directory.
+1. Run the docs preparation task to copy assets to the `site/` directory and launch a local HTTP server:
+
+    ```sh
+    yarn site
+    ```
+
 1. Do a spot check on the local server to confirm that the site is in order and the version numbers you just released appear in the sidebar.
 1. (If you haven't already) Create a second local check-out of the blueprint git repository at `../blueprint-gh-pages` which is checked out at the `gh-pages` branch
 1. Copy the locally-built docs site to your second git repo checkout:
@@ -63,11 +68,18 @@ Checkout the `develop` branch locally, fast-forward to `origin/develop`.
     cp -r site/docs/ ../blueprint-gh-pages/docs/
     ```
 
-1. Push to the `gh-pages` branch:
+1. Create a commit for the docs update:
 
     ```sh
     cd ../blueprint-gh-pages
+    git add .
     git commit -m "docs v5.x" # replace this with the version of @blueprintjs/core just released
+    ````
+
+
+1. Push to the `gh-pages` branch:
+
+    ```sh
     git push origin gh-pages
     ````
 
