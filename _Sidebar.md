@@ -7,7 +7,11 @@
 - [v4.0 & v5.0 major version semantic swap](https://github.com/palantir/blueprint/wiki/Blueprint-v4.0-&-v5.0-semantic-swap)
 
 # v6.0 migration guides
+
 - [react-day-picker v8 migration](https://github.com/palantir/blueprint/wiki/react-day-picker-8-migration)
+- [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
+- [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
+- [Table 6.0 changes](https://github.com/palantir/blueprint/wiki/Table-6.0-changes)
 
 # v5.0 migration guides
 
@@ -22,11 +26,6 @@
 - [Table 5.0 changes](https://github.com/palantir/blueprint/wiki/Table-5.0-changes)
 - [Toaster 5.0 changes](https://github.com/palantir/blueprint/wiki/Toaster-5.0-changes)
 
-# v6.0 migration guides
-
-- [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
-- [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
-- [Table 6.0 changes](https://github.com/palantir/blueprint/wiki/Table-6.0-changes)
 
 # Development
 
