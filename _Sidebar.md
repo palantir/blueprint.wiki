@@ -6,6 +6,9 @@
 - [4.x Changelog](https://github.com/palantir/blueprint/wiki/4.x-Changelog)
 - [v4.0 & v5.0 major version semantic swap](https://github.com/palantir/blueprint/wiki/Blueprint-v4.0-&-v5.0-semantic-swap)
 
+# v6.0 migration guides
+- [react-day-picker v8 migration](https://github.com/palantir/blueprint/wiki/react-day-picker-8-migration)
+
 # v5.0 migration guides
 
 - [v5.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-5.0)
