@@ -1,0 +1,23 @@
+@blueprintjs/datetime components in Blueprint v6.0 will use [react-day-picker](https://react-day-picker.js.org/) v8.x, which has numerous API breaks from v7.x. To help you prepare for these breaks, @blueprintjs/datetime2 provides next-generation variants of datetime components which use the updated version of react-day-picker. You can migrate your code to use these components alongside Blueprint v5.0 for forwards-compatibility with v6.0.
+
+### react-day-picker v8 changes
+
+Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://react-day-picker.js.org/guides/upgrading).
+
+### Modifiers
+
+react-day-picker has changed how custom modifiers are applied; this now requires more than one prop. Usually you will need to set _both_ `modifiers` and `modifiersClassNames` to style custom modifiers. See the [Custom modifiers documentation](https://react-day-picker.js.org/basics/modifiers#custom-modifiers) for more info.
+
+Due to this API change, we have removed `modifiers` as a top-level prop on datetime components since it is not useful on its own. Instead, you may specify the modifiers object as a property inside `dayPickerProps`, alongside other react-day-picker customizations. The type of the `modifiers` object is now stricter (but mostly backwards-compatible).
+
+```diff
+const isDayOdd = (d: Date) => d.getDate() % 2 === 1;
+
+- <DatePicker modifiers={{ odd: isDayOdd }} />
++ <DatePicker3 dayPickerProps={{ modifiers: { odd: isDayOdd }, modifiersClassNames: { odd: "odd" } }} />
+```
+
+### Locale
+
+The `localeUtils` prop is no longer required or supported. You can simply provide a locale code string to the `locale` prop and the components will automatically load the relevant date-fns Locale and re-render using the relevant i18n strings. Make sure your locale code is supported as one of date-fns' [built-in locales](https://github.com/date-fns/date-fns/tree/main/src/locale).
+
