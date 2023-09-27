@@ -4,6 +4,22 @@
 
 Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://react-day-picker.js.org/guides/upgrading).
 
+```diff
+- <DatePicker
++ <DatePicker3
+  dayPickerProps={{
+-     showWeekNumbers: true,
++     showWeekNumber: true,
+
+-     daysOfWeek: /* ... */,
++     dayOfWeek: /* ... */,
+
+-     firstDayOfWeek: 0,
++     weekStartsOn: 0,
+  }}
+/>
+```
+
 ### Modifiers
 
 react-day-picker has changed how custom modifiers are applied; this now requires more than one prop. Usually you will need to set _both_ `modifiers` and `modifiersClassNames` to style custom modifiers. See the [Custom modifiers documentation](https://react-day-picker.js.org/basics/modifiers#custom-modifiers) for more info.
