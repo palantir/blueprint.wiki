@@ -5,17 +5,23 @@
 Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://react-day-picker.js.org/guides/upgrading).
 
 ```diff
+// used to disable Fridays in date picker
+const fridayMatcher = {
+-     daysOfWeek: [5],
++     dayOfWeek: [5],
+};
+
 - <DatePicker
 + <DatePicker3
-  dayPickerProps={{
+    dayPickerProps={{
 -     showWeekNumbers: true,
 +     showWeekNumber: true,
 
--     daysOfWeek: /* ... */,
-+     dayOfWeek: /* ... */,
-
 -     firstDayOfWeek: 0,
 +     weekStartsOn: 0,
+
+-     disabledDays: fridayMatcher,
++     disabled: fridayMatcher,
   }}
 />
 ```
