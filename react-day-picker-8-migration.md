@@ -1,5 +1,15 @@
 @blueprintjs/datetime components in Blueprint v6.0 will use [react-day-picker](https://react-day-picker.js.org/) v8.x, which has numerous API breaks from v7.x. To help you prepare for these breaks, @blueprintjs/datetime2 provides next-generation variants of datetime components which use the updated version of react-day-picker. You can migrate your code to use these components alongside Blueprint v5.0 for forwards-compatibility with v6.0.
 
+## User-facing UI changes
+
+### `DatePicker3`
+
+![image](https://github.com/palantir/blueprint/assets/723999/3f20c049-7866-42f2-9afb-e6414c5ee15b)
+
+Compared to `DatePicker`, the month navigation layout for this component has changed slightly to align with react-day-picker's native behavior. The "previous month" and "next month" buttons are now adjacent to each other at the top right of the picker. This makes it slightly faster for users to navigate between consecutive months using the buttons.
+
+## Developer-facing API changes
+
 ### react-day-picker v8 changes
 
 Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://react-day-picker.js.org/guides/upgrading).
