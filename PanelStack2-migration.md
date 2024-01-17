@@ -1,4 +1,4 @@
-PanelStack in Blueprint v4.0 features some breaking changes compared to v3.0. To help you migrate to the new component, we've provided a new component called PanelStack2 in `@blueprintjs/core` v3.41.0+.
+PanelStack in Blueprint v6.0 features some breaking changes compared to previous versions. To help you migrate to the new component, we've provided a new component called PanelStack2 in `@blueprintjs/core` v3.41.0+.
 
 ### Requirements
 
