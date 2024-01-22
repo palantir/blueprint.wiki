@@ -2,6 +2,9 @@
 
 ### Notable changes compared to __Overlay__
 
-- The child of `<Overlay2>` _must be a native DOM element_ or utilize [`React.forwardRef()`](https://reactjs.org/docs/forwarding-refs.html) to forward any injected ref to the underlying DOM element.
-- In addition, if you attach your own `ref` to the child, you must pass the same `React.RefObject<HTMLElement>` value to `<Overlay2>`
-via the `childRef` prop (we need this to forward along to `<CSSTransition>`). In this case, you may only supply a _single_ child element (all other children will be ignored).
+- The children of `<Overlay2>` _must be native DOM elements_ or utilize [`React.forwardRef()`](https://reactjs.org/docs/forwarding-refs.html) to forward any injected ref to their underlying DOM element(s).
+- For single-child overlays:
+  - if you attach your own `ref` to the child, you must pass the same `React.RefObject<HTMLElement>` value to `<Overlay2>`
+via the `childRef` prop (we need this to forward along to `<CSSTransition>`).
+- For overlays with multiple child elements:
+  - regardless of whether you need your own `ref` on the child elements, you must enumerate a collection of refs for each of these elements and pass the collection along as a record (keyed by the elements' corresponding React `key` values) to `<Overlay2 childRefs={...}>`.
