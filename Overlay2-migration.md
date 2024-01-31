@@ -16,3 +16,16 @@ These components rely on global state for some focus management and scrolling in
 In Blueprint v5.9+, applications which use overlay-based components are _highly recommended_ to add an [`<OverlaysProvider>`](https://blueprintjs.com/docs/#core/context/overlays-provider) near the root of their application. This is optional (overlays will continue to work without it).
 
 In Blueprint v6.0, [`<OverlaysProvider>`](https://blueprintjs.com/docs/#core/context/overlays-provider) will be _required_ for all users of overlay-based components.
+
+```diff
+ReactDOM.render(
++ <OverlaysProvider>
+    <HotkeysProvider>
+      <App />
+    </HotkeysProvider>
++ </OverlaysProvider>,
+  document.querySelector("#root"),
+)
+```
+
+__Important__: `<OverlaysProvider>` must come first (wrap around) `<HotkeysProvider>` so that the latter context can properly render the global hotkeys dialog which relies on overlays.
