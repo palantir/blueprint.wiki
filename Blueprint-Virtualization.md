@@ -1,5 +1,7 @@
 > This document serves as a RFC to improve Blueprint by having virtualized components, which would improve their performances.
 
+_Last updated: July 2022_
+
 ## Context
 
 Most (all ?) of Blueprint’s component are not virtualized and this affects performance. This RFC aims at improving the performance of Blueprint’s component when displaying large amount of data (list, grid, timeline, tree, ...) by using a virtualization library called **react-window**.
