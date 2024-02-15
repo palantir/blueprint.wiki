@@ -42,9 +42,12 @@ lerna info Looking for changed packages since @blueprintjs/core@5.1.4
   Custom Version
 ```
 
-After this command exits successfully, it will have created a tagged release commit and pushed it to develop, which triggers a CI job to build & publish the libraries to NPM.
+After this command exits successfully, it will have created a tagged release commit and pushed it to `develop`, which triggers a CI job to build & publish the libraries to NPM.
 
-Checkout the `develop` branch locally, fast-forward to `origin/develop`.
+> _Note_: this `git push` works because our current branch protection rules for `develop` do not include "require a pull request before merging". If/when this setting is updated, we will need to adopt an alternative release process (likely using Autorelease Bot).
+> ![image](https://github.com/palantir/blueprint/assets/723999/8a9365de-fd9e-4d99-8c73-bc785374ec57)
+
+Double-check that you pushed successfully by fast-forwarding to `origin/develop` (e.g. `git pull --rebase origin`).
 
 ## 3. Update documentation site
 
