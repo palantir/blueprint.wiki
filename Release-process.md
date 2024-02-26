@@ -24,7 +24,8 @@ yarn lerna version
 
 Lerna will interactively prompt you to select new version numbers. Review the changelog to determine what the new version for each package should be:
 
-- if there are any new features (including icons), use a `Minor` release
+- if there are any new features in the specific package (including new icons), use a `Minor` release
+- `demo-app`, `docs-app`, `docs-data`, and `landing-app` should be kept in sync with the `core` version
 - otherwise, use a `Patch` release
 
 ```sh
@@ -86,3 +87,4 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
     git push origin gh-pages
     ````
 
+1. Update the changelog wiki page (e.g. [5.x Changelog](https://github.com/palantir/blueprint/wiki/5.x-Changelog)) with the version numbers released. No need to document patch releases of packages with no significant changes.
