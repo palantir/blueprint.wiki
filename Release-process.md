@@ -12,8 +12,7 @@ Make sure you're on the latest `develop` commit.
 
 ```sh
 git checkout develop
-git fetch origin
-git rebase origin/develop
+git pull
 ```
 
 Use Lerna to bump version numbers and tag a release.
