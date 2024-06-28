@@ -51,7 +51,7 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
 
 ## 3. Update documentation site
 
-1. After a successful publish to NPM (you can follow the CI job on the "Publish" commit), run the following on `develop` to produce a clean build:
+1. After a successful publish to NPM (you can follow the CI job on the "Publish" commit, or check at https://www.npmjs.com/~blueprintjs), run the following on `develop` to produce a clean build:
 
     ```sh
     yarn clean && yarn compile && yarn dist
