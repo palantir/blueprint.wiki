@@ -87,3 +87,16 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
     ````
 
 1. Update the changelog wiki page (e.g. [5.x Changelog](https://github.com/palantir/blueprint/wiki/5.x-Changelog)) with the version numbers released. No need to document patch releases of packages with no significant changes.
+
+## Troubleshooting
+
+If the release process fails mid-way, your local git repo may end up in a state that prevents it from re-attempting a release. When re-attempting the release, it'll try to create more git tags and another `develop` commit.
+
+One way to fix is to delete all local git tags and re-fetch the tags that exist on GitHub.com
+
+```sh
+git tag -d $(git tag -l)
+git fetch
+```
+
+If your local `develop` branch has additional commits that failed to push, we recommend ensuring `develop` matches `origin/develop` before rerunning `yarn learn version`.
