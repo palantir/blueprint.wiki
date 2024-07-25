@@ -54,7 +54,7 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
 1. After a [successful publish to NPM](https://www.npmjs.com/~blueprintjs) (can also check [`core` package directly here](https://www.npmjs.com/package/@blueprintjs/core), or follow the CI job on the "Publish" commit), run the following on `develop` to produce a clean build:
 
     ```sh
-    yarn clean && yarn compile && yarn dist
+    yarn clean && yarn nx clear-cache && yarn compile && yarn dist
     ```
 
 1. Run the docs preparation task to copy assets to the `site/` directory and launch a local HTTP server:
