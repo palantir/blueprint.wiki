@@ -11,7 +11,7 @@ Install the plugin for your editor of choice. Our [`.editorconfig`](https://gith
 Best of all, it has powerful first-class TypeScript support including full IDE-style autocompletion. We suggest the following extensions to get the most out of Blueprint development:
 
 - [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
-- [stylelint](https://marketplace.visualstudio.com/items?itemName=shinnn.stylelint) & [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) for realtime linting & formatting feedback
+- [stylelint](https://marketplace.visualstudio.com/items?itemName=shinnn.stylelint), [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) & [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) for realtime linting & formatting feedback
 - [vscode-icons](https://marketplace.visualstudio.com/items?itemName=robertohuertasm.vscode-icons) to bring the file explorer to life
 - [Blueprint syntax theme](https://marketplace.visualstudio.com/items?itemName=giladgray.theme-blueprint) to really _embrace_ the ecosystem 😄 
 
