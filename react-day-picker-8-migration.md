@@ -14,7 +14,7 @@ Compared to `DatePicker`, the month navigation layout for this component has cha
 
 ### react-day-picker v8 changes
 
-Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://react-day-picker.js.org/guides/upgrading).
+Many prop names have changed. If you are using `dayPickerProps` on any @blueprintjs/datetime component to customize react-day-picker behavior, you may have to rename certain properties. See rdp's [upgrading from v7 guide](https://daypicker.dev/v8/upgrading).
 
 ```diff
 // used to disable Fridays in date picker
