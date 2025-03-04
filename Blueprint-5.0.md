@@ -86,6 +86,124 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 
 - Removed I-prefixed interfaces (`IMenuContext`, `IContextMenuRenderer`, `IFocusedCellCoordinates`, etc.): [see full list here](https://github.com/palantir/blueprint/blob/42fd01177f9feac4d6dd69cab056cf793f695de2/packages/eslint-plugin/src/rules/no-deprecated-type-references.ts#L138-L157)
 
+## Blueprint `5.17.0` Release
+
+The [`5.17.0`](https://github.com/palantir/blueprint/wiki/5.x-Changelog#february-26-2025) release introduces several API changes affecting multiple components. 
+
+### 1.  Renamed `rightIcon` prop to `endIcon` [#7255](https://github.com/palantir/blueprint/pull/7255)
+
+The `rightIcon` prop is now deprecated and replaced with `endIcon`.
+
+```diff
+<Button
+    ...
+-   rightIcon="cloud"
++   endIcon="cloud"
+/>
+```
+
+This change affects the following components:
+- `<Button>`
+- `<CompoundTag>`
+- `<Tag>`
+
+### 2. Added `size` prop [#7226](https://github.com/palantir/blueprint/pull/7226), [#7228](https://github.com/palantir/blueprint/pull/7228), [#7234](https://github.com/palantir/blueprint/pull/7234)
+
+The `small` and `large` props have been deprecated. They are replaced by a unified `size` prop.
+
+```diff
+<Button
+    ...
+-   small={true}
++   size="small"
+/>
+```
+
+```diff
+<Tag
+    ...
+-   large={true}
++   size="large"
+/>
+```
+
+This change affects the following components:
+- Small and Large
+    - `<Button>`
+    - `<AnchorButton>`
+    - `<ButtonGroup>`
+    - `<FileInput>`
+    - `<InputGroup>`
+    - `<NumericInput>`
+    - `<TextArea>`
+    - `<Menu>`
+    - `<SegmentedControl>`
+- Large only:
+    - `<Checkbox>`
+    - `<CompoundTag>`
+    - `<Radio>`
+    - `<Switch>`
+    - `<Tabs>`
+    - `<Tag>`
+    - `<TagInput>`
+
+### 3. Added `variant` prop [#7197](https://github.com/palantir/blueprint/pull/7197)
+
+The `minimal` and `outlined` props are now deprecated. They have been replaced by `variant="minimal"` and `variant="outlined"`.
+
+```diff
+<Button
+    ...
+-   minimal={true}
++   variant="minimal"
+/>
+```
+
+```diff
+<Button
+    ...
+-   outlined={true}
++   variant="outlined"
+/>
+```
+
+This change affects the following components:
+- `<Button>`
+- `<AnchorButton>`
+- `<ButtonGroup>`
+
+### 4. Updated `Alignment` and new `TextAlignment` type [#7194](https://github.com/palantir/blueprint/pull/7194)
+
+The `Alignment.LEFT` and `Alignment.RIGHT` prop values have been deprecated. They are replaced by `Alignment.START` and `Alignment.END`. Additionally, `TextAlignment` has been introduced to differentiate text alignment from other types of alignment.
+
+```diff
+<Checkbox
+    ...
+-   alignIndicator={Alignment.RIGHT}
++   alignIndicator={Alignment.END}
+/>
+```
+
+```diff
+<Button
+    ...
+-   alignText={Alignment.LEFT}
++   alignText={TextAlignment.START}
+/>
+```
+
+This change affects the following components:
+- `<AnchorButton>`
+- `<Button>`
+- `<ButtonGroup>`
+- `<Checkbox>`
+- `<CheckboxCard>`
+- `<NavbarGroup>`
+- `<Radio>`
+- `<RadioCard>`
+- `<Switch>`
+- `<SwitchCard>`
+
 # Miscellaneous improvements & enhancements
 
 * `<ResizeSensor>` now supports React strict mode, but this means it must be stricter about its children, see [ResizeSensor 5.0 changes](https://github.com/palantir/blueprint/wiki/ResizeSensor-5.0-changes)
