@@ -90,22 +90,30 @@ To prepare for the 5.0 release, you should check out the Migration guides linked
 
 The [`5.17.0`](https://github.com/palantir/blueprint/wiki/5.x-Changelog#february-26-2025) release introduces several API changes affecting multiple components. 
 
-### 1.  Renamed `rightIcon` prop to `endIcon` [#7255](https://github.com/palantir/blueprint/pull/7255)
+### 1. Added `variant` prop [#7197](https://github.com/palantir/blueprint/pull/7197)
 
-The `rightIcon` prop is now deprecated and replaced with `endIcon`.
+The `minimal` and `outlined` props are now deprecated. They have been replaced by `variant="minimal"` and `variant="outlined"`.
 
 ```diff
 <Button
     ...
--   rightIcon="cloud"
-+   endIcon="cloud"
+-   minimal={true}
++   variant="minimal"
+/>
+```
+
+```diff
+<Button
+    ...
+-   outlined={true}
++   variant="outlined"
 />
 ```
 
 This change affects the following components:
 - `<Button>`
-- `<CompoundTag>`
-- `<Tag>`
+- `<AnchorButton>`
+- `<ButtonGroup>`
 
 ### 2. Added `size` prop [#7226](https://github.com/palantir/blueprint/pull/7226), [#7228](https://github.com/palantir/blueprint/pull/7228), [#7234](https://github.com/palantir/blueprint/pull/7234)
 
@@ -147,30 +155,22 @@ This change affects the following components:
     - `<Tag>`
     - `<TagInput>`
 
-### 3. Added `variant` prop [#7197](https://github.com/palantir/blueprint/pull/7197)
+### 3.  Renamed `rightIcon` prop to `endIcon` [#7255](https://github.com/palantir/blueprint/pull/7255)
 
-The `minimal` and `outlined` props are now deprecated. They have been replaced by `variant="minimal"` and `variant="outlined"`.
-
-```diff
-<Button
-    ...
--   minimal={true}
-+   variant="minimal"
-/>
-```
+The `rightIcon` prop is now deprecated and replaced with `endIcon`.
 
 ```diff
 <Button
     ...
--   outlined={true}
-+   variant="outlined"
+-   rightIcon="cloud"
++   endIcon="cloud"
 />
 ```
 
 This change affects the following components:
 - `<Button>`
-- `<AnchorButton>`
-- `<ButtonGroup>`
+- `<CompoundTag>`
+- `<Tag>`
 
 ### 4. Updated `Alignment` and new `TextAlignment` type [#7194](https://github.com/palantir/blueprint/pull/7194)
 
