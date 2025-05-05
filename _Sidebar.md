@@ -8,6 +8,7 @@
 
 # v6.0 migration guides
 
+- [v6.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-6.0)
 - [react-day-picker v8 migration](https://github.com/palantir/blueprint/wiki/react-day-picker-8-migration)
 - [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
 - [PanelStack2 migration](https://github.com/palantir/blueprint/wiki/PanelStack2-migration)
