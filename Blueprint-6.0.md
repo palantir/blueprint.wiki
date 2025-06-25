@@ -1,6 +1,6 @@
 # Blueprint 6.0
 
-Blueprint 6.0 is an upcoming major version bump which focuses on the removal of deprecated and legacy code and the modernization of our codebase.
+Blueprint 6.0 is now available (as of June 2025). It focuses on the removal of deprecated and legacy code and the modernization of our codebase.
 
 ## Breaking changes overview
 
