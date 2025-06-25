@@ -1,6 +1,6 @@
 # Blueprint 6.0
 
-Blueprint 6.0 is now available (as of June 2025). It focuses on the removal of deprecated and legacy code and the modernization of our codebase.
+Blueprint 6.0 is now available (as of June 2025). It focuses on the removal of deprecated and legacy code and the modernization of the codebase.
 
 ## Breaking changes overview
 
