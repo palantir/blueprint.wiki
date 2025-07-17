@@ -4,7 +4,7 @@ _This page is for members of the [palantir/blueprint team](https://github.com/or
 
 Review the list of commits since the last "Publish" commit on `develop`.
 
-Make sure that every meaningful change is documented in the changelog wiki page for the current major version (as of this writing, that's [5.x Changelog](https://github.com/palantir/blueprint/wiki/5.x-Changelog)).
+Make sure that every meaningful change is documented in the changelog wiki page for the current major version (as of this writing, that's [6.x Changelog](https://github.com/palantir/blueprint/wiki/6.x-Changelog)).
 
 ## 2. Create a release commit
 
