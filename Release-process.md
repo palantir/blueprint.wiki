@@ -86,7 +86,7 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
     git push origin gh-pages
     ````
 
-1. Update the changelog wiki page (e.g. [5.x Changelog](https://github.com/palantir/blueprint/wiki/5.x-Changelog)) with the version numbers released. No need to document patch releases of packages with no significant changes.
+1. Update the changelog wiki page (e.g. [6.x Changelog](https://github.com/palantir/blueprint/wiki/6.x-Changelog)) with the version numbers released. No need to document patch releases of packages with no significant changes.
 
 ## Troubleshooting
 
