@@ -76,7 +76,7 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
     ```sh
     cd ../blueprint-gh-pages
     git add .
-    git commit -m "docs v5.x" # replace this with the version of @blueprintjs/core just released
+    git commit -m "docs v6.x" # replace this with the version of @blueprintjs/core just released
     ````
 
 
