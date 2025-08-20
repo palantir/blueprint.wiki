@@ -42,5 +42,5 @@ The rollout follows a phased approach. In **August 2025**, the `$pt-spacing` var
 
 ## References
 
-* Migrate `$pt-grid-size` values to `$pt-spacing` [[#7541](https://github.com/palantir/blueprint/pull/7541)](https://github.com/palantir/blueprint/pull/7541)
-* Add docs around `$pt-spacing` and note deprecation of `$pt-grid-size` [[#7548](https://github.com/palantir/blueprint/pull/7548)](https://github.com/palantir/blueprint/pull/7548)
+* Migrate `$pt-grid-size` values to `$pt-spacing` [#7541](https://github.com/palantir/blueprint/pull/7541)
+* Add docs around `$pt-spacing` and note deprecation of `$pt-grid-size` [#7548](https://github.com/palantir/blueprint/pull/7548)
