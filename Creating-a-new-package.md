@@ -86,7 +86,7 @@ Now we'll setup the `src/` folder.
     +    "@blueprintjs/time-travel": "^0.1.0",
        }
     ```
-3. Run `yarn` from the repository root folder to link `time-travel` to `docs-app`.
+3. Run `pnpm install` from the repository root folder to link `time-travel` to `docs-app`.
 4. Update `/packages/docs-app/src/tags/reactExamples.ts` to include your examples:
     ```diff
      import * as SelectExamples from "../examples/select-examples";
@@ -112,7 +112,7 @@ Now we'll setup the `src/` folder.
 
 # Repo-wide setup
 
-💁 Confirm that things are hooked up by running `yarn verify` from the top-level folder.
+💁 Confirm that things are hooked up by running `pnpm verify` from the top-level folder.
 
 Now that the package itself is setup, there's just a few steps to get it working within the entire Blueprint monorepo.
 
@@ -134,9 +134,9 @@ Lastly you'll want to modify the CircleCI build script to run the package's test
 ```diff
    test-react-16: &test-react
    ...
-             6) yarn lerna run --scope "@blueprintjs/table" test:karma ;; \
-             7) yarn lerna run --scope "@blueprintjs/timezone" test:karma ;; \
-+            8) yarn lerna run --scope "@blueprintjs/time-travel" test:karma ;; \
+             6) pnpm lerna run --scope "@blueprintjs/table" test:karma ;; \
+             7) pnpm lerna run --scope "@blueprintjs/timezone" test:karma ;; \
++            8) pnpm lerna run --scope "@blueprintjs/time-travel" test:karma ;; \
              esac
            when: always
    ...
