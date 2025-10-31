@@ -18,7 +18,7 @@ git pull
 Use Lerna to bump version numbers and tag a release.
 
 ```sh
-yarn lerna version
+pnpm lerna version
 ```
 
 Lerna will interactively prompt you to select new version numbers. Review the changelog to determine what the new version for each package should be:
@@ -54,13 +54,13 @@ Double-check that you pushed successfully by fast-forwarding to `origin/develop`
 1. After a [successful publish to NPM](https://www.npmjs.com/~blueprintjs) (can also check [`core` package directly here](https://www.npmjs.com/package/@blueprintjs/core), or follow the CI job on the "Publish" commit), run the following on `develop` to produce a clean build:
 
     ```sh
-    yarn clean && yarn nx clear-cache && yarn compile && yarn dist
+    pnpm clean && pnpm nx clear-cache && pnpm compile && pnpm dist
     ```
 
 1. Run the docs preparation task to copy assets to the `site/` directory and launch a local HTTP server:
 
     ```sh
-    yarn site
+    pnpm site
     ```
 
 1. Do a spot check on the local server to confirm that the site is in order and the version numbers you just released appear in the sidebar.
@@ -99,4 +99,4 @@ git tag -d $(git tag -l)
 git fetch
 ```
 
-If your local `develop` branch has additional commits that failed to push, we recommend ensuring `develop` matches `origin/develop` before rerunning `yarn learn version`.
+If your local `develop` branch has additional commits that failed to push, we recommend ensuring `develop` matches `origin/develop` before rerunning `pnpm learn version`.
