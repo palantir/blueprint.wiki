@@ -100,3 +100,32 @@ git fetch
 ```
 
 If your local `develop` branch has additional commits that failed to push, we recommend ensuring `develop` matches `origin/develop` before rerunning `pnpm learn version`.
+
+
+### Deploying docs troubleshooting
+
+If you see an error that looks like:
+
+```
+❯ g push origin gh-pages
+...
+remote: error: GH006: Protected branch update failed for refs/heads/gh-pages.
+remote: 
+remote: - Required status check "ci/circleci: build" is expected.
+To https://github.com/palantir/blueprint.git
+ ! [remote rejected]     gh-pages -> gh-pages (protected branch hook declined)
+error: failed to push some refs to 'https://github.com/palantir/blueprint.git'
+```
+
+then try to push to a separate branch to trigger CI:
+
+```
+git push origin gh-pages:refs/heads/gh-pages-ci-trigger 
+```
+
+and then if that passes and CI passes, you can retry pushing and deleting that branch:
+
+```
+git push origin gh-pages 
+git push origin --delete gh-pages-ci-trigger 
+```
