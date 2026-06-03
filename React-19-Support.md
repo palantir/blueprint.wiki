@@ -2,7 +2,7 @@ How to use Blueprint v6 with React 19, and how to migrate off the two components
 
 ## Can I use Blueprint v6 with React 19?
 
-Yes. Blueprint `v6.x` is compatible with React 19, with one requirement: two deprecated components don't work under it and must be replaced before they are removed in `v7`.
+Yes. Blueprint [`v6.14.0`](https://github.com/palantir/blueprint/releases/tag/@blueprintjs/core@6.14.0) is compatible with React 19, with one requirement: two deprecated components don't work under it and must be replaced before they are removed in `v7`.
 
 - Legacy [`Popover`](#migrating-popover--popovernext) → replace with `PopoverNext`
 - Legacy [`Overlay`](#migrating-overlay--overlay2) → replace with `Overlay2`
