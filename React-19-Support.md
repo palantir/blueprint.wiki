@@ -109,7 +109,7 @@ export default tseslint.config({
 
 ## Migrating `Popover` → `PopoverNext`
 
-`PopoverNext` is the modern equivalent of `Popover`, built on [Floating UI](https://floating-ui.com) instead of [Popper.js](https://popper.js.org/docs/v2). Its API is close to the legacy component's, but the positioning props changed with the engine, and a few defaults moved.
+`PopoverNext` is the modern equivalent of `Popover`, built on [Floating UI](https://floating-ui.com) instead of [Popper.js](https://popper.js.org/docs/v2). Its API is close to the legacy component's, but the positioning props changed with the engine, and a few defaults moved (see [migration guide](https://floating-ui.com/docs/migration)).
 
 ### The common case: rendering `<Popover>` directly
 
