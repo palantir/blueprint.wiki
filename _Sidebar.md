@@ -9,8 +9,8 @@
 
 # v6.0 migration guides
 
-- [React 19 Support](https://github.com/palantir/blueprint/wiki/React-19-Support)
 - [v6.0 changes](https://github.com/palantir/blueprint/wiki/Blueprint-6.0)
+- [React 19 Support](https://github.com/palantir/blueprint/wiki/React-19-Support)
 - [Spacing System Migration: 10px to 4px](https://github.com/palantir/blueprint/wiki/Spacing-System-Migration:-10px-to-4px)
 - [react-day-picker v8 migration](https://github.com/palantir/blueprint/wiki/react-day-picker-8-migration)
 - [HotkeysTarget & useHotkeys migration](https://github.com/palantir/blueprint/wiki/HotkeysTarget-&-useHotkeys-migration)
