@@ -2,7 +2,9 @@ How to use Blueprint v6 with React 19, and how to migrate off the two components
 
 ## Can I use Blueprint v6 with React 19?
 
-Yes. Blueprint [`v6.14.0`](https://github.com/palantir/blueprint/releases/tag/@blueprintjs/core@6.14.0) is compatible with React 19, with one requirement: two deprecated components don't work under it and must be replaced before they are removed in `v7`.
+Yes. Blueprint v6 supports React 19. For the cleanest install experience, use Blueprint [`v6.16.0`](https://github.com/palantir/blueprint/releases/tag/@blueprintjs/core@6.16.0) or newer, where the published`@blueprintjs/*` peer dependency ranges include React 19.
+
+There is one application-code requirement: two deprecated components don't work under React 19 and must be replaced before they are removed in `v7`.
 
 - Legacy [`Popover`](#migrating-popover--popovernext) → replace with `PopoverNext`
 - Legacy [`Overlay`](#migrating-overlay--overlay2) → replace with `Overlay2`
@@ -13,7 +15,14 @@ Only code that imports `Popover` or `Overlay` from `@blueprintjs/core` and rende
 
 ## Installing under React 19
 
-Blueprint v6.x is widening its React peer-dependency range to include 19. Once a published version's peer range lists React 19, it installs like any other dependency, with no special handling. Watch the [release notes](https://github.com/palantir/blueprint/releases) for the version that introduces it. Until then, and on any earlier v6 minor, the interim steps below apply.
+Use Blueprint `v6.16.0` or newer and upgrade any other `@blueprintjs/*` packages to the same version range.
+
+```sh
+npm install @blueprintjs/core@^6.16.0
+```
+
+> [!NOTE]
+> Prior to `v6.16.0`, the published v6 peer dependency ranges only listed React 18. Installing those older versions under React 19 can surface a peer-dependency conflict. How it shows up depends on the package manager: npm fails the install with `ERESOLVE`, while Yarn and pnpm only print a warning and install anyway.
 
 <details>
 
@@ -248,5 +257,5 @@ This migration applies only to code that renders `Overlay` directly. The compone
 
 ## Roadmap to v7
 
-- **v6.x** widens the React peer-dependency range to include 19. Legacy `Popover` and `Overlay` remain available but stay deprecated; they are the only parts of Blueprint that don't work under React 19.
+- **v6.16.0+** includes React 19 in the published peer dependency ranges. Legacy `Popover` and `Overlay` remain available but stay deprecated; they are the only parts of Blueprint v6 that don't work under React 19.
 - **v7** removes legacy `Popover` and `Overlay`. At that point the next-generation components take the canonical names (`PopoverNext` becomes `Popover`, `Overlay2` becomes `Overlay`), and React 19 is the supported baseline.
